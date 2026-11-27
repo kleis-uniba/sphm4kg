@@ -1,0 +1,688 @@
+\documentclass[runningheads]{llncs}
+
+
+\renewcommand{\sfdefault}{cmss}
+\renewcommand{\ttdefault}{cmtt}
+\usepackage{rotating}  
+
+
+\usepackage[OT1]{fontenc}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{bm}
+\usepackage{textcomp}
+\usepackage{stmaryrd}
+\usepackage{todonotes}
+\usepackage{comment}
+\usepackage{xcolor}
+\usepackage{xurl}
+\urlstyle{same}   
+\usepackage[colorlinks,urlcolor=blue,citecolor=blue]{hyperref}
+\usepackage{algorithmic}
+\usepackage{tikz}
+\usepackage{booktabs}
+\usepackage{adjustbox}
+\usepackage{multirow}
+
+\renewcommand{\tabcolsep}{.5em}
+
+\usepackage{listings}
+
+
+
+\lstset{ 	  
+basicstyle=\tt,       
+backgroundcolor=\color{orange!10},   
+breakatwhitespace=false,
+breaklines=true,      
+captionpos=b,  
+commentstyle=\color{green!50!gray},   
+deletekeywords={...},        
+escapeinside={(*@}{@*)},     
+mathescape,
+extendedchars=true,         
+frame=single,	              
+keepspaces=true,            
+keywordstyle=\color{gray!50!blue},  
+morekeywords={IF,THEN,ELSE,AND,OR}, 
+numbers=none,                    
+showtabs=false,
+stringstyle=\color{purple},
+inputencoding=utf8,
+frameround=ftff,
+frame=lines,
+framesep=.5pt,
+rulesepcolor=\color{blue!30!black},
+tabsize=4,
+showspaces=false, 
+%    showstringspaces=false,
+breakatwhitespace=false,
+breaklines=true,
+breakautoindent=true,
+columns=fullflexible, 
+keepspaces=true, 
+}
+
+
+
+\newcommand{\bbb}{\mathbb{B}}
+\newcommand{\B}{\mathcal{F}}
+\newcommand{\F}{\mathcal{F}}
+\newcommand{\K}{\mathcal{K}}
+\newcommand{\T}{\mathcal{T}}
+\newcommand{\A}{\mathcal{A}}
+\newcommand{\Ind}{\mathsf{Ind}(\A)}
+\newcommand{\x}{\bm{x}}
+\newcommand{\X}{\mathbf{X}}
+\newcommand{\y}{\bm{y}}
+\newcommand{\z}{\bm{z}}
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\p}{\bm{p}}
+\newcommand{\Tr}{\mathbf{T}}
+\def\cl{\mathrel|\joinrel\sim}
+\newcommand{\argmax}{\mathop{\mathrm{argmax}}}
+%\newcommand{\todo}[1]{\marginpar{\tiny #1}}
+\newcommand{\ber}{\mathrm{Ber}}
+%\newcommand{\bmu}{\boldsymbol{\pi}}
+\newcommand{\bPi}{\mathbf{\Pi}}
+\newcommand{\bmu}{\bm{\mu}}
+\newcommand{\bP}{\bm{P}}
+
+
+
+
+\begin{document}
+
+\sloppy
+
+\title{Learning Interpretable Probabilistic Models and Schema Axioms for Knowledge Graphs} %provvisorio: + Rules?
+
+\titlerunning{Learning Interpretable Probabilistic Models and Schema Axioms for KGs}
+
+\author{Ivan Diliso\orcidID{0009-0007-2942-202X}\thanks{Corresponding author} \and Nicola Fanizzi\orcidID{0000-0001-5319-7933} \and Claudia d'Amato\orcidID{0000-0002-3385-987X}}
+
+\institute{ARA/LACAM -- Dipartimento di Informatica -- University of Bari Aldo Moro\\ \email{i.diliso1@phd.uniba.it, nicola.fanizzi@uniba.it claudia.damato@uniba.it}}
+
+\maketitle
+
+\begin{abstract}
+In the context of knowledge graphs expressed in \textit{Description Logics}, we address the problem of learning simple classifiers as probabilistic graphical models from incomplete data.
+Specifically, we start with a binary encoding of individuals and target Naive Bayes classifiers based on multivariate Bernoullis. Then, we extend these classifiers to two-tier networks that connect classification models to a lower layer consisting of a mixture of Bernoullis.
+We demonstrate how (probabilistic) axioms or rules can be extracted from these models, thereby improving interpretability.
+In addition, these models can be initialized leveraging expert knowledge.
+We present and discuss the results of an empirical evaluation testing the effectiveness of the models on random classification problems across several ontologies.
+\end{abstract}
+
+
+
+
+
+\begin{keywords}
+knowledge graph \and probabilistic graphical model \and interpretability
+\end{keywords}
+
+
+
+
+
+\section{Introduction} 
+
+In the context of \emph{Knowledge Graphs} (KGs)~\cite{hogan2021}, classifying individual entities is a fundamental problem that enables more complex applications. Even in an approximate form, classification is a nontrivial task when overly simplifying assumptions are not allowed so that the original semantics of the knowledge graphs is preserved.
+
+Current research on graph-structured data focuses on \emph{representation learning} methods~\cite{Wang17-survey} that map entities and relations to embedding spaces, where tasks such as classification and link prediction are defined in terms of linear algebra operations.
+The main downsides of these methods are related to the difficulty of incorporating implicit knowledge that can be extracted precisely from the KG through deductive reasoning and the poor interpretability of complex classification models. The embedding spaces turn out to be difficult to relate to the original features, so these models are treated as black boxes whose decisions are hardly explainable.
+
+As an alternative, to improve the interpretability of models and their decisions, simpler yet effective probabilistic models can be used. 
+These models are inferred from data and ultimately defined in terms of Boolean variables. 
+They leverage basic logic features extracted from primitive classes and properties in the ontology~\cite{Fanizzi22sitis,riefolo2024simpleinterpretableprobabilisticclassifiers}.
+Based on neural learning approaches (e.g.~\cite{Tresp97mlj}), simple graphical models can be fitted and converted into probabilistic rules or simplified to generate axioms~\cite{Minervini12sac,Fanizzi22sitis}, ensuring a direct interpretation in terms of the original representation in \emph{Description Logics} (DL)~\cite{DL-HB-07}.
+
+Building on our previous work~\cite{riefolo2024simpleinterpretableprobabilisticclassifiers}, we focus on the problem of fitting \emph{multivariate Bernoulli} models. Importantly, unlike previous studies, we adopt a standard binary setting in which the negative case corresponds to an indeterminate membership. The common simplifying assumption for these models is the conditional independence of the input features given the target feature, which characterizes \textit{Naive Bayes} classifiers. 
+This simplifies the model without compromising its effectiveness~\cite{Domingos97mlj}. 
+We also consider two-tier hierarchical models in which \emph{mixtures of Bernoullis}~\cite{Ghahramani93} are used to cluster the individuals into groups before applying the classifier. 
+Along with the standard fitting method based on an EM procedure, we consider a method based on a Bayesian treatment of the number of mixture components, as well as an online model-fitting procedure based on gradient descent. This procedure allows for incremental training of the model as examples become available over time.
+
+Generative models are especially suitable for cases where the available data for fitting is incomplete, a likely situation when reasoning with an open-world assumption, as is typical with large, distributed KGs expressed in a logic representation. Furthermore, they can be used for various applications, including KG completion and refinement, axiom discovery (e.g., disjointness), clustering, and anomaly detection.
+Unlike more complex models, these classifiers are suitable for easier interpretation, verification and integration by domain experts or any agent that shares the intended semantics of the terminology.
+For example, existing background knowledge in the form of probabilistic rules or axioms could be integrated into these models.
+
+An experiment aimed at testing the feasibility and effectiveness of such models on a number of random classification problems with different Web ontologies is described. 
+%
+As a baseline, we compared our approach against other simple models: logistic regression classifiers and decision trees~\cite{Breiman84}.
+% 
+These models are suitable for producing human-understandable decision rules and supporting structured reasoning; therefore, they are appropriate benchmarks in terms of both performance and interpretability.
+
+
+In this paper, we introduce a Boolean encoding for the individuals in terms of basic features/concepts (Sect.~\ref{sec:basics}). 
+Then, in Sect.~\ref{sec:mb}, a simple model based on multivariate Bernoullis is described, together with details on the probabilistic rules/axioms that can be derived, and its fitting. 
+The model is extended by considering a simple two-tier hierarchy as shown in Sect.~\ref{sec:hbm}.
+An empirical evaluation is described in Sect.~\ref{sec:exp} with a comparison of some instances of these models on a number of classification tasks on real ontologies and a qualitative assessment of extracted axioms. 
+Finally, Sect.~\ref{sec:end} concludes the paper discussing some limitations and possible extensions.
+%
+
+
+\section{Basics}\label{sec:basics}
+
+We assume familiarity with the basic notions and the standard notation of Description Logics, as in the following we will focus on knowledge graphs represented through axioms and ultimately as OWL-DL ontologies. 
+
+Formally, let $\K$ be a DL \emph{knowledge base} $\K=\langle \T,\A \rangle$, where the \emph{TBox} $\T$ is a set of terminological axioms that regard concepts and roles (i.e.\ classes and properties) of the domain of interest, and the \emph{ABox} $\A$ contains assertions, i.e.\ facts\footnote{E.g.\ $C(a)$, $R(b,c)$, easily represented as triples in the context of the KGs.} regarding the individuals whose collection will be indicated with $\Ind$.
+
+
+
+In line with previous works on distances or kernels for these representations~\cite{dAmato08a,Fanizzi12jws,riefolo2024simpleinterpretableprobabilisticclassifiers}, we aim to build models upon a simple encoding of the individuals in a feature space.
+
+However, our approach diverges from previous studies in the way we handle negative membership, especially given the open-world semantics (OWA) of most KGs. Unlike closed-world settings, where the absence of information is interpreted as false, the OWA assumes that information may be missing or incomplete. Therefore, we employ a standard encoding for negative membership, treating the absence of information as indeterminate, rather than as definitively negative. This adjustment is crucial in KGs, where the lack of explicit negative information is common, in addition it plays a key role in guiding the extraction of rule axioms later in the process.
+
+Given an ordered set $\B=\{ F_i \}_{i=1}^D$ of basic features, i.e.\ concepts in the signature of $\K$ or defined in terms of other concepts and roles (classes and properties) therein,\footnote{A set of primitive classes, also including those obtained as restrictions on roles, such as $\exists R.\top$ or $\exists R.C$.} we will consider each individual $\mathtt{a} \in \Ind$ as represented by the Boolean vector $\bm{a}\in \bbb^D$ ($\bbb=\{0,1\}$) with each component, $i \in [1:D]$: $a_i = \mathbb{I}(\K \models F_i(\texttt{a}))$, where $\mathbb{I}(\cdot)$ denotes the indicator function that yields $1$ iff the argument holds true. Basically the bit $a_i$ indicates the definite \emph{membership} of $\mathtt{a}$ in $F_i$. 
+
+
+
+\section{A Multivariate Bernoulli Naive Bayes Model}\label{sec:mb}
+
+
+Given individuals $\texttt{x}$ represented as binary vectors $\x = [x_1,x_2,\ldots,x_D]^T$, and using a binary output variable $ y $ for indicating their membership to the target class $ C $, a \emph{Multivariate Bernoulli Naive Bayes} (MBNB) model, depicted as a probabilistic graph in Fig.~\ref{fig:mb}, defines the joint distribution $P_\bPi(\x,y)$, where $ \bPi = \{\pi,\p\}$ specifies  the parameters of the output \emph{prior} $P(y)$, with $ P(y=1) = \pi$, and of the conditional distribution $P(\x|y)  = \ber(\x|y;\p)$ defined as the product of mutually independent Bernoullis for the features:
+
+\begin{equation}\label{eq:mb}
+P(\x|y=1;\bPi) = \ber(\x|y=1;\p) = \prod_{i=1}^D \ber(x_i|y=1;p_i)   
+\end{equation} 
+with $\ber(x_i=1|y;p_i) =  (p_{i})^{x_i}(1-p_{i})^{1-x_i}$.
+
+
+\begin{figure}[tb]
+	\centering\input{pic1}
+	\caption{Multivariate Bernoulli Naive Bayes Model as a belief network}\label{fig:mb}
+\end{figure}
+
+
+
+
+\subsection{Classification with Multivariate Bernoulli Naive Bayes Model}\label{sec:classification-NB}
+A classification problem amounts to estimating the state of the output $ y $ for an input individual \texttt{x} represented by the Boolean vector $\x$. 
+Given the model with $\bPi$, the posterior can be computed using Bayes' rule and Eq.~\eqref{eq:mb}:
+\begin{equation}\label{eq:classifier-mb}
+	P(y=1|\x) = \frac{P(\x|y=1)P(y=1)}{P(\x)} =  \frac{\pi \prod_{i=1}^D (p_{i})^{x_i}(1-p_{i})^{1-x_i}}{P(\x)}
+\end{equation}
+which yields the probabilistic prediction.
+A 0/1 prediction depends on the more probable case $\hat{y} = \argmax_{b \in \bbb} P(y=b | \x) $ which is equivalent to the decision: 
+
+\begin{center} %\label{eq:decision}
+  \lstinline|IF| $P(y=1|\x) > 1/2$ \lstinline|THEN| $\hat{y}=1$ \lstinline|ELSE| $\hat{y}=0$
+\end{center}
+
+More complex decision procedures can be devised, taking into account the case of \emph{rejection} when the probability is too close to the midpoint value. 
+This can be defined in terms of a cost-sensitive decision made using a different threshold. % $ \theta  \in (\frac{1}{2},1] $.
+
+
+
+\subsection{Rules and Conjunctive Class Definitions}
+\label{subsec:rule_hb}
+
+In line with similar approaches for models based on features with continuous distributions (e.g.\ see~\cite{Tresp97mlj}), 
+a probabilistic \emph{conjunctive rule} for $C$ may be defined as shown in Fig.~\ref{fig:rule}, which can be simplified considering for each $ i\in [1:D] $ the conjunct with higher probability. Due to the OWA underlying our setting, the model only extracts and leverages positively thresholded information.
+
+Note that this generative form of rule allows for a way to sample new individuals (\textit{causal} direction). For classification an inference in the opposite (\textit{abductive}) direction is performed.
+
+
+
+\begin{figure}[bt]
+\begin{lstlisting}[xleftmargin=2.5ex, xrightmargin=2.5ex]
+IF $C(\texttt{x})$ (with prior $\pi$) THEN $\forall i\in [1:D]\ P(x_i|y=1) = \ber(p_{i})$ 
+    AND $F_1(\texttt{x})$ with probability $p_{1}$   
+    AND $F_2(\texttt{x})$ with probability $p_{2}$   
+     (*@\raisebox{-1pt}[0pt][0pt]{$\vdots$}@*)
+    AND $F_D(\texttt{x})$ with probability $p_{D}$ 
+\end{lstlisting}
+\caption{Rule for class $C$ from the model}\label{fig:rule}
+\end{figure} 
+
+
+
+Given a minimal membership threshold $\theta_p$, an approximate logic definition of the target class $C$ can be extracted from the model by considering the set $ \F = \{i \in[1:D] \mid p_{i} > \theta_p\}$  indicating features positively correlated with the membership to $C$. 
+Then it is possible to define the approximate axiom:
+%\todo{def. congiuntiva con $ \sqsubseteq $ ?} 
+$$C_{\text{MB}} \sqsubseteq \bigsqcap_{i\in \F} F_i $$
+which can be proposed to a domain expert for its validation and possible inclusion in the definition of the target class $C$.
+
+Note that only some of the basic features are considered, namely those strongly positively correlated with the membership, with a strength quantified by $\theta_p$, reflecting a principled handling of the OWA and the inherent uncertainty in knowledge graphs.
+
+
+
+
+
+\subsection{Fitting the Model} 
+\label{subsec:fitmb}
+
+We assume the availability of a complete \emph{training set} $\Tr = \langle \X, \y \rangle = \{(\x^t, y^t)\}^N_{t=1} $ where $\x^t$ is the encoding of an individual $ \texttt{x}^t \in \Ind$ and $ y^t \in \bbb$ indicates the actual membership to $C$.
+
+The naive Bayes classifier can be trained by finding the maximum likelihood (or even the maximum a posteriori) estimate for the parameters $ \bPi =\{\pi, \p\} $. To make the  notation more compact, we set $\p_1=\p$ and $\p_0=\mathbf{1}_D-\p$.
+% However, we will also discuss how to compute the full posterior, $ p(\bPi|\Tr) $.
+As the probability for a single example is given by \[ 
+P(\x^t,y^t|\bPi) = P(y^t|\pi_{y^t}) P(\x^t|y^t, \p_{y^t}) = \pi_{y^t} \ber(\x^t|\p_{y^t})
+\]
+then the \emph{log-likelihood} $ \mathcal{L}(\bPi) = \log P(\Tr |\bPi) $ can be written as:
+\begin{align*}
+	\mathcal{L}(\Tr|\bPi)  & = \log\prod_{t=1}^N P(\x^t,y^t|\bPi) = \sum_{b\in\bbb} N_b\log\pi_b + \sum_{b\in\bbb}\sum_{t:y^t=b} \sum_{i=1}^D \log \ber(x_i^t|p_{bi}) 
+\end{align*}
+where $N_b = \sum_t \mathbb{I}(y^t = b)$ are the counts of training examples for either membership case ($b\in \bbb$).
+
+The maximum likelihood estimator (MLE) for the prior proportions $ P(y=b) $ is $\hat{\pi}_b = {N_b}/{N}$.
+Since all input features are Bernoulli distributed conditioned on $y$, i.e.\ $x_i~|~y~\sim~\ber(p_{yi})$, the MLE for the parameters are $\hat{p}_{bi} = {N_{b i}}/{N_b},\ i \in [1:D]$ with $ N_{b i} = \sum_t \mathbb{I}(x^t_i=1 \land y^t=b) $.
+
+
+Actually, one does not expect the features to be independent (conditionally on $ y $) unless they are properly selected (e.g.\ among the primitive concepts). 
+However, as discussed in~\cite{Domingos97mlj}, a \textit{naive bayes} model can still be quite effective, even when this assumption does not hold true. This is because the model has a limited number of parameters, making it less prone to overfitting.
+To better avoid this problem, one may resort to a Bayesian approach considering Beta conjugate priors for the parameters~\cite{Murphy22pml1}.
+
+
+
+
+\section{A Hierarchical Extension}\label{sec:hbm}
+
+In general, the features for a class are likely to be correlated; therefore, a single model describing the instances' distribution may be inadequate when the assumption of conditional independence does not hold, leading to an inaccurate classifier. 
+
+
+This problem can be tackled by considering a distribution modeled as a mixture of (multivariate) Bernoullis.
+Then, introducing an intermediate $K$-dimensional layer $ \z $ of latent binary indicator variables corresponding to the nodes $\{z_k\}_{k\in[1:K]} $, characterized by a distinct Bernoulli $ P_k(\x|z_k) $, a 2-tier model is defined whose structure is depicted in Fig.~\ref{fig:mmb}.
+This network, that will be referred to as \emph{Hierarchical Bernoulli Model} (HBM), combines the mixture of multivariate Bernoullis (bottom-tier) with the former MBNB classifier (top-tier).
+Alternatively, this model can be also described in the form of a \emph{Hierarchical Mixture of Experts}~\cite{Jordan93}.
+
+\begin{figure}[tb]
+	\centering\input{pic2}
+	\caption{Hierarchical Bernoulli Model}
+	\label{fig:mmb}
+\end{figure}
+
+In this case, given the model parameters $ \bPi = \{\pi, \bmu, \bP \} $, where $\mu_k = P(z_k~=~1)$, $\bP = [\p_{k}] \in [0,1]^{K \times D}$ with $\p_k = [p_{k 1},\ldots,p_{k D}]$, 
+we can write: 
+\begin{align}
+	P(\x|\bPi) &= \sum_{k=1}^K P(\x, z_k=1|\bPi) =  \sum_{k} P(z_k=1|\bmu) P_k(\x|z_k=1; \p_k)  \nonumber \\ 
+	& = 
+	 \sum_{k} \mu_{k} \ber(\x | \p_k) \label{eq:hbm}
+\end{align} 
+
+
+The structure depends on the dimensionality of the mixture $K$, whose choice can be made in advance exploiting part of the training data, to maximize a score function, e.g., the \textit{BIC}~\cite{Sch78}.
+
+
+
+\subsection{Classification with Hierarchical Bernoulli Models}
+
+To decide the membership to $C$ for an input individual \texttt{x} with corresponding Boolean vector $\x$, using Eq.~\eqref{eq:hbm}, the posterior is determined as:  
+\begin{eqnarray}\label{eq:classifier-mmb}
+	P(y=1|\x; \bPi) &=&  \frac{P(\x|y=1; \bPi) 
+    P(y=1)}{P(\x | \bPi)}    
+    =
+    \frac{\pi_1 \sum_{k=1}^K \mu_{k}  \ber(\x | \p_{k})}{P(\x | \bPi)}
+\end{eqnarray}
+
+The decision procedure is analogous to the one shown in Subsect.~\ref{sec:classification-NB}.
+Alternatively we could use disjunctive and conjunctive classification rules translating the hierarchical model.
+
+
+
+\subsection{Disjunctive Axioms and Rules}\label{sec:hbmm-rules} 
+
+Given a HBM, and under the same OWA setting and positive-thresholding approach described previously, an axiom for class $C$ may be extracted by defining the class in terms of the components: 
+$$
+C \sqsubseteq \bigsqcup_{\substack{k = 1,\ldots, K \\ z_k = 1}} C_k
+$$
+which can be specified probabilistically indicating the class prior $ \pi $ and $ \mu_{k} $ such that $z_k=1$
+or, alternatively, also as a \emph{disjunctive classification rule} for $C$ and a set of probabilistic rules for the $C_k$'s as shown in Fig.~\ref{fig:rule2}. %(for $k\in I_1$): 
+
+\begin{figure}[bt]
+\begin{lstlisting}[xleftmargin=.1\textwidth, xrightmargin=.1\textwidth]
+IF $C(\texttt{x})$ (with prior $\pi$) THEN $C_k(\texttt{x})$ with $P(z_k = 1 | y=1) = \mu_k$
+
+IF $C_k(\texttt{x})$ THEN  
+        $F_1(\texttt{x})$ (with probability $p_{k 1}$)  
+    AND $F_2(\texttt{x})$ (with probability $p_{k 2}$)    
+    ...
+    AND $F_D(\texttt{x})$ (with probability $p_{k D}$)  
+\end{lstlisting}
+\caption{Rules extracted for $C$ from the Hierarchical Model for $k \in [1:K]$}\label{fig:rule2}	
+\end{figure}
+
+
+Given a minimal cluster activation threshold $\theta_\mu$ an approximate logic definition of target class $C$ can be extracted from the model by considering the set $\K = \{j \in[1:k] \mid \mu_j > \theta_\mu\}$ indicating clusters positively correlated with the memberships to $C$ and $ \F_j = \{i \in[1:D] \mid p_{ji} > \theta_p\}$ indicating features positively correlated with cluster $C_j$. The approximate axiom is defined as:
+$$C \sqsubseteq \bigsqcup_{j\in \K} C_j =  \bigsqcup_{j\in \K} \bigsqcap_{i\in \F_j} F_i$$
+This corresponds to an axiom defined as a disjunction of activated clusters, each represented by a conjunction of features positively correlated with it.
+
+
+\subsection{Fitting the Hierarchical Model} 
+
+The network parameters can be determined using a \emph{training set} $\Tr = \langle \X, \y  \rangle$. 
+The two tiers can be trained separately: the bottom one tackles an unsupervised learning task, while the top tier is essentially a MBNB classifier. 
+
+As regards the bottom-tier of the structure, latent variables and the parameters of the mixture model $\mu_j$ can be learned through a EM~procedure.
+
+In this case, the complete log-likelihood to be maximized is:
+
+\begin{eqnarray}
+	\mathcal{L}(\bPi,\Z|\X)  =  \log \prod_{t=1}^N P(\x^t | \bPi) = \sum_{t=1}^N \log \left[ \sum_{k=1}^K \mu_k  \ber(\x^t|\p_k) \right] 
+\end{eqnarray}
+
+Note that it also targets the latent variables $ \z$.
+
+
+
+The EM steps can be defined as follows:
+\begin{itemize}
+	\item \textsf{E-step}: the responsibility of each component of the mixture is estimated as:
+	\begin{align*}\label{eq.e-step2}
+		\hat{P}(z_k^t|\x^t) \gets  \frac{\hat{\mu}_{k}  P_k(\x^t| \hat{\p}_{k})}{\sum_{h=1}^K \hat{\mu}_{h} P_h(\x^t| \hat{\p}_{h})};
+	\end{align*}
+
+	\item \textsf{M-step}: the parameters values are updated on the ground of the new estimates for $ \hat{P}(z^t_k|\x^t) $ along the following rules:
+	\begin{eqnarray*}\label{eq.m-step2}
+	\hat{\p}_{k} \gets \frac{\sum_{t=1}^N \hat{P}(z_k^t|\x^t) \x^t}{\sum_{t=1}^N \hat{P}(z_k^t|\x^t)}; \qquad 
+	\hat{\mu}_{k} \gets \frac{1}{N} \sum_{t=1}^{N} \frac{\hat{P}(z_k^t | \x^t)}{\sum_{h=1}^K \hat{P}(z_{h}^t |\x^t)}.  
+	\end{eqnarray*}
+\end{itemize}
+
+
+In this work, we implement and compare three distinct approaches to learning the model parameters. The first is the classic Expectation-Maximization (EM) algorithm, which is detailed above and computes point estimates for the parameters iteratively. The second approach is a fully variational Bayesian method, which learns the posterior distribution for the parameters by placing Dirichlet priors over the mixture weights $\mu_k$ and Beta priors over the Bernoulli parameters $\p_k = [p_{k 1},\ldots,p_{k D}]$. The third method is based on stochastic gradient descent (SGD), which has been recognized as a form of approximate inference \cite{mandt2017stochastic}. This approach uses direct optimization, whereby the Bernoulli parameters are passed through a sigmoid activation and the mixture weights are determined by a softmax layer to ensure they remain valid probabilities. This approach has the additional advantage of scalability with respect to the extent of the knowledge graphs (KGs) and the complexity of the model. This solution also enables incremental learning of the model, which is viable for distributed KGs.
+
+
+
+\section{Empirical Evaluation} 
+\label{sec:exp}
+
+First, we offer some details on how the models have been implemented. Subsequently, a detailed exposition of the experimental setup is provided, encompassing the datasets, target concepts and the configuration of hyperparameters. Finally, the results of this empirical evaluation are discussed.
+
+\subsection{Implementation}
+
+The prototypes of the models are implemented based on various facilities provided by Python libraries.
+\textsf{Owlready2},\footnote{\url{https://pypi.org/project/Owlready2/}} intended for ontology-oriented programming, was used to manage the KGs, including loading and storage. It relies on an embedded version of \textsf{Pellet} for reasoning services that are mainly used to initialize the binary encoding of the individuals in each ontology. \textsf{PyTorch}\footnote{\url{https://pypi.org/project/torch/}} was used for gradient descent based models, offering automatic differentiation for the parameters and various activation functions. \textsf{Scikit-Learn}\footnote{\url{https://pypi.org/project/scikit-learn/}} and \textsf{SkLearn-Bayes}\footnote{\url{https://github.com/AmazaspShumik/sklearn-bayes}} libraries offer various implemented models that can be extended, as well as facilities for organizing the experiments (e.g., measures, cross-validation) as described in the following. 
+
+
+All the models have been implemented in the \textsf{Scikit-Learn} framework, providing compatibility with its training and evaluation utilities. Specifically the \textrm{MBNB} model was implemented from scratch, following the training procedure provided in Subsect.~\ref{subsec:fitmb}. A general implementation of the Hierarchical Model is provided, using a generic Mixture as input for the unsupervised learning part (bottom tier of the hierarchical model, as described in Sect.~\ref{sec:hbm}). 
+Three variants have been proposed: \textrm{HB\textsubscript{EM}}, \textrm{HB\textsubscript{VB}} and \textrm{HB\textsubscript{GD}}, differing in the procedure used to estimate the parameters: Expectation Maximization, Variational Bayes, and Gradient Descent, respectively.
+
+
+\subsection{Setup}
+
+\subsubsection{Baselines}
+We compare our approach against three well-established simple classifiers to provide a broader context for the experimental results. 
+We consider the classic \textit{logistic regression} classifier~\cite{McLachlan92} (LogReg) as an alternative to the MBNB model which is less interpretable being based on a linear combination of the features (including a regularization term). Then we use it also as an alternative top-tier for the presented hierarchical model (HLogReg).
+The third is a \textit{decision tree classifier}~\cite{Breiman84} (Tree), constrained to a maximum depth of 3 and a minimum of 10 samples per leaf to limit model complexity, enhance interpretability and ensure a fair comparison with probabilistic models' expressivity. 
+Note that we will use an implementation that learns trees usable as probabilistic classifiers. 
+ 
+
+\subsubsection{Datasets} The KGs of four ontologies were selected to create  problems and related datasets employed as a testbed: \textsc{KRKZeroOne} (a small ontology derived from a well-known UCI dataset), \textsc{New Testament Names} (\textsc{NTNames}), \textsc{Financial}, and an ontology that was generated using the \textsc{Lehigh University Benchmark} (\textsc{LUBM}). 
+Ontologies, target classes, code and output files of the experiments are publicly available in the project repository.\footnote{\url{https://github.com/ivandiliso/sphm4kg}}
+
+
+\subsubsection{Features} For each ontology, basic features (minimal classes in the subsumption hierarchy) have been extracted, then classes formed as existential restrictions were also included, each involving one of the available object properties.
+However, to define the final set $\F$ and the encoding of the individuals for each dataset, a preliminary univariate \emph{feature selection} phase was performed to pick the most informative ones, i.e.\ those that exhibited a higher variance, with respect to a cutoff threshold.  
+Tab.~\ref{tab:numbers} reports the numbers of classes and object properties selected per KG as well as the numbers of (generated/selected) features that were considered in the experiments. 
+
+
+
+\begin{table}[tb]
+	\caption{Numbers of defined classes and object properties per knowledge graph, generated and selected features, individuals}\label{tab:numbers}
+	\centering 
+	\begin{tabular}{@{ }rrrrrr@{ }}
+		\hline
+		\textbf{KGs} & \textit{classes} & \textit{obj.\ props.} & \textit{valid fts.} & \textit{selected fts.}  & \textit{individuals} \\
+		\hline
+        
+		\textsc{KRKZeroOne}
+		& 7  & 37 & 81 & 28 & 420 \\
+		
+		\textsc{NTNames}
+		& 47  & 27 & 74 & 19 & 676 \\ 
+		
+		\textsc{Financial}
+		& 59  & 16 & 75 & 13 & 1000 \\
+		
+		\textsc{LUBM}
+		& 43  & 25 & 68 & 13 & 1156 \\
+		
+		\hline
+	\end{tabular} 
+\end{table}
+
+\subsubsection{Learning Problems} 
+Artificial learning problems have been randomly created defining 10 new target classes for each ontology, based on their respective signatures. 
+Two categories of target classes\footnote{Another category was also preliminarily considered that consisted exclusively of conjunctive classes. However,  they proved to be quite easy to learn perfectly with all models.} of different complexity have been considered. 
+The first, simpler category consists of 5 target classes, each defined as a disjunction of atomic concepts and existential restrictions. 
+The second category comprises 5 target classes, that are are defined as a disjunction of conjunctive classes and is intended for harder problems. 
+To avoid trivial and imbalanced learning problems, we designed each target class to partition the set of individuals into meaningful subsets. 
+%
+Specifically, we sought to create splits that were as balanced as possible between instances with either label. The ground truth labels, i.e.\ the reference classification of all individuals in the ontology with respect to each problem\footnote{Note that all problems were run independently, hence all individuals were exploited as examples in each experiment, with the class-label depending on the target class.} was determined using the reasoner and encoded in the respective target columns. Further details on the specific parameters used in the class creation, including the number of conjunctive and disjunctive terms used, the precise split thresholds and the OWL formalization of all the target classes for each ontology, are available in the project repository.
+
+\subsubsection{Training and Evaluation}
+For each problem, a \emph{5-fold cross validation} was performed randomly splitting the examples (individuals labeled with 1 or 0 w.r.t.\ the target class) in a \emph{stratified} fashion to preserve the proportions in each fold. The metrics that were measured are \emph{precision}, \emph{recall},  \emph{F\textsubscript{1}-measure}, and \emph{Area Under the Curve} on binary problems.
+
+
+\subsubsection{Hyperparameters}
+The number of components for the Bernoulli mixture model was fixed to 5. In the subsequent axiom extraction phase, we introduced two additional hyperparameters: $\theta_\mu$, the threshold for including clusters in the disjunctive axiom, and $\theta_p$, the threshold to determine which features participate in each cluster's rule based on their associated probability (this parameter is also used in the MBNB model rule extraction phase). These parameters were optimized for each model using a grid search with range $[0.1, 0.9]$. For the remaining implementation-specific parameters (see the \textsf{Scikit-Learn}), we adopted a conservative setup, e.g., limiting the number of random restarts to 10, as a trade-off between model effectiveness and training efficiency. A detailed list of all settings can be found in the project repository.\footnote{\url{https://github.com/ivandiliso/sphm4kg}}
+
+
+\subsection{Results}
+
+The outcomes of the tests in terms of the measures averaged over the various problems per KG are summarized in Tab.~\ref{tab:results}. More details and logs of each experiment on each fold and target are made available in the repository. As stated, each entry in the table represents the evaluation metric averaged across the 5 cross-validation folds and over the 10 artificial target concepts, summing up to a total of 800 different training phases (4 models, 4 datasets, 5 folds, 10 targets). 
+
+
+\begin{table}[!tb]
+    \caption{Outcomes of the experiments with the models fitted using the various procedures, and evaluated with metrics: \emph{Precision}~(P), \emph{Recall}~(R), \emph{F\textsubscript{1}-measure}~(F\textsubscript{1}) and \emph{Area Under the Curve}~(AUC) ± standard deviation averaged over all the artificial classification problems per KG. In bold, the best results for each dataset and metric.} 
+    \label{tab:results}
+    \centering
+    \resizebox{\textwidth}{!}{
+    \begin{tabular}{l l r | c | c | c | c |}
+        \hline
+        \hline
+        \multirow[b]{2}{*}{\textbf{Models}} & \multirow[b]{2}{*}{\textbf{Type}} & \multirow[b]{2}{*}{\textbf{Metric}} & \multicolumn{4}{c|}{\textbf{KGs}} \\
+        \cline{4-7}
+        & & & \textsc{KRKZeroOne} & \textsc{NTNames} & \textsc{Financial} & \textsc{LUBM} \\
+        \hline
+
+        \multirow{8}{*}{MBNB} 
+        &  \multirow{4}{0.5cm}{Prob} 
+        & P & 0.878 ± 0.060 & 0.932 ± 0.034 & 0.974 ± 0.039 & 0.942 ± 0.049 \\
+        & & R & 0.849 ± 0.076 & 0.924 ± 0.034 & 0.969 ± 0.047 & 0.938 ± 0.051 \\
+        & & F\textsubscript{1} & 0.843 ± 0.080 & 0.924 ± 0.035 & 0.968 ± 0.049 & 0.937 ± 0.051 \\
+        & & AUC & 0.978 ± 0.014 & 0.987 ± 0.023 & 0.995 ± 0.008 & 0.994 ± 0.009 \\
+        \cline{2-7}
+        &  \multirow{4}{0.5cm}{Axiom} 
+        & P & 0.861 ± 0.079 & 0.909 ± 0.067 & 0.874 ± 0.057 & 0.902 ± 0.032 \\
+        & & R & 0.811 ± 0.147 & 0.874 ± 0.101 & 0.811 ± 0.122 & 0.873 ± 0.053 \\
+        & & F\textsubscript{1} & 0.793 ± 0.185 & 0.866 ± 0.110 & 0.790 ± 0.160 & 0.870 ± 0.055 \\
+        & & AUC & 0.816 ± 0.131 & 0.863 ± 0.108 & 0.806 ± 0.113 & 0.868 ± 0.046 \\
+        \hline
+
+        \multirow{8}{*}{HB\textsubscript{VB}} 
+        &  \multirow{4}{*}{Prob}
+        & P & 0.975 ± 0.016 & 0.984 ± 0.014 & 0.981 ± 0.025 & 0.989 ± 0.018 \\
+        & & R & 0.975 ± 0.017 & 0.984 ± 0.014 & 0.979 ± 0.028 & 0.988 ± 0.019 \\
+        & & F\textsubscript{1} & 0.974 ± 0.017 & 0.984 ± 0.014 & 0.979 ± 0.028 & 0.988 ± 0.019 \\
+        & & AUC & 0.995 ± 0.004 & \textbf{0.997 ± 0.002} & 0.996 ± 0.005 & \textbf{0.999 ± 0.002} \\
+        \cline{2-7}
+        &  \multirow{4}{*}{Axiom}          
+        & P & 0.922 ± 0.053 & 0.974 ± 0.026 & 0.977 ± 0.022 & 0.960 ± 0.034 \\
+        & & R & 0.908 ± 0.067 & 0.971 ± 0.032 & 0.974 ± 0.025 & 0.954 ± 0.040 \\
+        & & F\textsubscript{1} & 0.907 ± 0.069 & 0.970 ± 0.033 & 0.974 ± 0.025 & 0.953 ± 0.041 \\
+        & & AUC & 0.910 ± 0.066 & 0.969 ± 0.034 & 0.974 ± 0.024 & 0.948 ± 0.045 \\
+        \hline
+
+        \multirow{8}{*}{HB\textsubscript{EM}} 
+        &  \multirow{4}{*}{Prob}        
+        & P & \textbf{0.981 ± 0.016} & \textbf{0.986 ± 0.013} & 0.981 ± 0.024 & \textbf{0.992 ± 0.015} \\
+        & & R & \textbf{0.980 ± 0.016} & \textbf{0.986 ± 0.014} & 0.979 ± 0.027 &  \textbf{0.991 ± 0.017} \\
+        & & F\textsubscript{1} & \textbf{0.980 ± 0.016} & \textbf{0.986 ± 0.014} & 0.979 ± 0.028 & \textbf{0.991 ± 0.017} \\
+        & & AUC & \textbf{0.997 ± 0.003} & 0.997 ± 0.003 & \textbf{0.996 ± 0.005} & \textbf{0.999 ± 0.002} \\
+        \cline{2-7}
+        &  \multirow{4}{*}{Axiom}          
+        & P & 0.918 ± 0.047 & 0.971 ± 0.032 & 0.979 ± 0.022 & 0.958 ± 0.035 \\
+        & & R & 0.904 ± 0.057 & 0.967 ± 0.042 & 0.977 ± 0.026 & 0.952 ± 0.043 \\
+        & & F\textsubscript{1} & 0.903 ± 0.058 & 0.966 ± 0.044 & 0.977 ± 0.026 & 0.951 ± 0.044 \\
+        & & AUC & 0.905 ± 0.055 & 0.966 ± 0.043 & 0.977 ± 0.025 & 0.946 ± 0.047 \\
+        \hline
+
+        \multirow{8}{*}{HB\textsubscript{GD}} 
+        &  \multirow{4}{*}{Prob}         
+        & P & 0.978 ± 0.016 & 0.981 ± 0.022 & 0.979 ± 0.027 & 0.991 ± 0.016 \\
+        & & R & 0.978 ± 0.016 & 0.980 ± 0.024 & 0.977 ± 0.031 & 0.990 ± 0.017 \\
+        & & F\textsubscript{1} & 0.978 ± 0.016 & 0.980 ± 0.024 & 0.976 ± 0.031 & 0.990 ± 0.017 \\
+        & & AUC & 0.996 ± 0.004 & 0.997 ± 0.004 & \textbf{0.996 ± 0.005} & 0.998 ± 0.005 \\
+        \cline{2-7}
+        &  \multirow{4}{*}{Axiom}          
+        & P & 0.930 ± 0.037 & 0.969 ± 0.032 & 0.979 ± 0.025 & 0.961 ± 0.040 \\
+        & & R & 0.916 ± 0.046 & 0.964 ± 0.042 & 0.976 ± 0.029 & 0.954 ± 0.048 \\
+        & & F\textsubscript{1} & 0.915 ± 0.048 & 0.964 ± 0.043 & 0.976 ± 0.029 & 0.953 ± 0.049 \\
+        & & AUC & 0.917 ± 0.046 & 0.964 ± 0.043 & 0.976 ± 0.028 & 0.948 ± 0.053 \\
+        \hline
+
+        \multirow{4}{*}{Tree}
+        & & P & 0.975 ± 0.020 &  0.982 ± 0.022 & \textbf{0.982 ± 0.023} & 0.988 ± 0.017 \\
+        & & R & 0.974 ± 0.022 &  0.980 ± 0.026 & \textbf{0.980 ± 0.026} & 0.987 ± 0.019 \\
+        & & F\textsubscript{1} & 0.973 ± 0.022 &  0.980 ± 0.026 & \textbf{0.980 ± 0.026} & 0.987 ± 0.019  \\
+        & & AUC & 0.973 ± 0.023 &  0.981 ± 0.026 & 0.980 ± 0.026 & 0.985 ± 0.023 \\
+        \hline
+
+        \multirow{4}{*}{LogReg} 
+        & & P & 0.751 ± 0.002 &   0.848 ± 0.114 & 0.901 ± 0.038 & 0.915 ± 0.022 \\
+        & & R & 0.524 ± 0.027 &  0.733 ± 0.209 &  0.871 ± 0.058 & 0.898 ± 0.032 \\
+        & & F\textsubscript{1} &  0.361 ± 0.031 & 0.639 ± 0.286 & 0.861 ± 0.070 & 0.895 ± 0.035  \\
+        & & AUC &  0.500 ± 0.000 &  0.695 ± 0.239 & 0.908 ± 0.037 & 0.930 ± 0.026 \\
+        \hline
+
+        \multirow{4}{*}{HLogReg} 
+        & & P & 0.751 ± 0.002 & 0.757 ± 0.009 & 0.912 ± 0.052 & 0.896 ± 0.033 \\
+        & & R & 0.518 ± 0.024 & 0.551 ± 0.043 & 0.873 ± 0.107 & 0.864 ± 0.057 \\
+        & & F\textsubscript{1} & 0.354 ± 0.028 & 0.395 ± 0.053 & 0.856 ± 0.146 & 0.851 ± 0.075 \\
+        & & AUC &  0.500 ± 0.000 & 0.516 ± 0.033 & 0.881 ± 0.111 & 0.898 ± 0.034 \\
+        \hline
+        \hline
+    \end{tabular}
+    }
+\end{table}
+
+
+
+
+The ``type'' column in the table indicates the prediction model used for evaluating instance membership with respect to the target classes. The value ``prob'' denotes that the probabilistic model was directly used to compute the likelihood of membership. In contrast, the value ``axiom'' indicates a two-step process: deterministic axioms were extracted from the trained models using the previously described procedure (Subects.~\ref{subsec:rule_hb} and \ref{sec:hbmm-rules}) based on thresholds $\theta_\mu$ and $\theta_p$. We then applied reasoning over these axioms to derive the set of individuals that satisfy them. The predicted membership was obtained from this inferred set and compared against the ground-truth labels to compute the evaluation metrics.
+
+\subsubsection{Model Performance}
+
+Across all datasets and metrics, probabilistic models (Prob) generally show superior performance compared to their logic counterparts (Axiom). This is especially true for the hierarchical model (HB) which maintains high precision, recall and F\textsubscript{1} scores, with near perfect AUCs. The stability of their performance (reflected in low standard deviations) further supports their robustness.
+This confirms that  hierarchical probabilistic strategies, when used in their native probabilistic form, are highly effective in modeling complex concepts in KGs. 
+
+MBNB models also demonstrate solid performance, albeit lower than HB variants. This can be attributed to their simpler  structure, which models target classes as conjunctions of concepts. Nevertheless, the high AUC indicates strong predictive performance and suggests that the decision boundary is less sharp compared to the HB models.
+
+A steeper drop is observed when moving to axiom-based evaluation, particularly for MBNB. The decrease in F\textsubscript{1} and AUC (along with increased standard deviations) suggests that the deterministic nature of the extracted rules may oversimplify the underlying probabilistic model. 
+
+This is particularly evident for target classes defined as disjunctions of conjunctions since the axioms extracted from MBNBs are inherently mismatched in terms of expressiveness. Consequently, the performance of axioms from MBNBs is inferior to the HB models, which can capture such structures more accurately.
+
+The performance of the baseline models (Trees, LogReg and Hierachical LogReg) is notably weaker compared to the probabilistic models, particularly in terms of F\textsubscript{1} and AUC scores. While all models achieve competitive precision, their other metrics decrese  significantly, especially on smaller datasets such as \textsc{KRKZEROONE} and \textsc{NTNames}. This suggests a tendency to overfit when training data is scarce, due to the limited expressiveness of these models. Interestingly, performance improves considerably on larger datasets like \textsc{Financial} and \textsc{Lubm} where the LogReg model achieves stronger performances. Overall, while the baseline models show improved performance with more data, they fall short in generalizing across different knowledge graphs and target classes. This reinforces the advantage of using hierarchical probabilistic models that combine performances, interpretability and robustness, particularly in scenarios where data is limited or complexity of the target class is high.
+
+\subsubsection{Axiom Extraction and Interpretability}
+
+The effectiveness of axiom extraction hinges on the expressivity of the axiom format and the complexity of the target class. For MBNB, extracted axioms are inherently limited to conjunctions of atomic concepts, that are equivalent to HB models with a single cluster. While this format aligns well with some of the simpler target classes, it fails to capture more complex concept definitions. This structural mismatch results in lower average scores and higher variance.
+
+By contrast, HB models can extract rules in the form of disjunction of conjunctions, making them more expressive and better aligned with the structure of the target classes. This is evident in the relatively small gap between the performance of the probabilistic models and the extracted axioms.
+
+As a general observation on interpretability, the axioms are ultimately constructed from the Boolean features extracted from each KG (see Tab \ref{tab:numbers}). These features correspond to nodes in the input layer of the models and therefore comprise the vocabulary from which any axiom can be formed. The number of features $D$ bounds the number of unique atomic units that can appear in any axiom. Thus, interpretability is directly linked to feature selection and representation. This highlights the importance of feature engineering, not just for predictive performance, but also for the quality and usability of symbolic outputs. This trend indicates that these models benefit substantially from more abundant training data, partially mitigating their inability to generalize from sparse observations. However, the high variance observed across metrics (especially in HLogReg) reflects a lack of robustness, and supports the hypothesis that these models are sensitive to data quantity and distribution.
+
+
+
+
+
+\begin{figure}[tb]
+{\scriptsize
+\begin{align*}
+\texttt{SeniorAcademic} &   \equiv (\texttt{FullProfessor} \sqcap \exists\, \texttt{tenured}.\top) \\
+& \quad \sqcup (\texttt{AssociateProfessor} \sqcap \exists\, \texttt{worksFor}.\texttt{Department}) \\
+& \quad \sqcup (\texttt{Chair} \sqcap \exists\, \texttt{headOf}.\texttt{Department}) \\
+\texttt{SeniorAcademic}_{\texttt{MB}} & \sqsubseteq \texttt{Professor} \sqcap \exists\, \texttt{doctoralDegreeFrom}.\texttt{University} \\
+& \quad \sqcap \exists\, \texttt{memberOf}.\top \sqcap \exists\, \texttt{teacherOf}.\texttt{Course} \\ 
+& \quad \sqcap \texttt{worksFor}.\texttt{Department} \\
+\texttt{SeniorAcademic}_{\texttt{HB}} & \sqsubseteq \texttt{AssociateProfessor} \sqcap \exists\, \texttt{doctoralDegreeFrom}.\texttt{University} \\
+& \quad \sqcap \exists\, \texttt{memberOf}.\top \sqcap \exists\, \texttt{teacherOf}.\texttt{Course} \\ 
+& \quad \sqcap \texttt{worksFor}.\texttt{Department} \\
+% \end{align*}
+\\ 
+% \begin{align*}
+\texttt{DegreeHolder} &   \equiv (\texttt{Person} \sqcap \exists\, \texttt{undergraduateDegreeFrom}.\texttt{University}) \\
+& \quad \sqcup (\texttt{Person} \sqcap \exists\, \texttt{masterDegreeFrom}.\texttt{University}) \\
+& \quad \sqcup (\texttt{Person} \sqcap \exists\, \texttt{doctoralDegreeFrom}.\texttt{University}) \\
+\texttt{DegreeHolder}_{\texttt{MB}} & \sqsubseteq \texttt{Person} \sqcap \exists\, \texttt{undergraduateDegreeFrom}.\texttt{University} \\
+& \quad \sqcap \exists\, \texttt{memberOf}.\top \\
+\texttt{DegreeHolder}_{\texttt{HB}} & \sqsubseteq  (\texttt{Employee} \sqcap \exists\, \texttt{doctoralDegreeFrom}.\texttt{University} \\
+& \quad\quad \sqcap \exists\, \texttt{memberOf}.\top \sqcap \exists\, \texttt{teacherOf}.\texttt{Course} \\ 
+& \quad\quad \sqcap \exists\, \texttt{worksFor}.\texttt{Department}) \\
+& \quad \sqcup (\texttt{GraduateStudent} \sqcap \exists\, \texttt{advisor}.\texttt{Professor} \sqcap \exists\, \texttt{memberOf}.\top \\
+& \quad\quad \sqcap \exists\, \texttt{takesCourse}.\texttt{Course})\\
+% \end{align*}
+\\
+% \begin{align*}
+\texttt{TeachingStaff} &  \equiv (\texttt{Lecturer} \sqcap \exists\, \texttt{teacherOf}.\texttt{Course}) \\
+& \quad \sqcup (\texttt{Professor} \sqcap \exists\, \texttt{teacherOf}.\texttt{Course}) \\
+& \quad \sqcup (\texttt{TeachingAssistant} \sqcap \exists\, \texttt{teachingAssistantOf}.\texttt{Course}) \\
+\texttt{TeachingStaff}_{\texttt{MB}} & \sqsubseteq \texttt{Employee} \sqcap \exists\, \texttt{doctoralDegreeFrom}.\texttt{University}\sqcap \exists\, \texttt{teacherOf}.\texttt{Course}  \\
+& \quad \sqcap \exists\, \texttt{memberOf}.\top  \sqcap \exists\, \texttt{worksFor}.\texttt{Department}  \\
+\texttt{TeachingStaff}_{\texttt{HB}} & \sqsubseteq (\texttt{Lecturer} \sqcap \exists\, \texttt{doctoralDegreeFrom}.\texttt{University} \sqcap \exists\, \texttt{memberOf}.\top \\
+& \quad \quad \sqcap \exists\, \texttt{worksFor}.\texttt{Department} \sqcap \exists\, \texttt{teacherOf}.\texttt{Course})\\ 
+& \quad \sqcup (\texttt{GraduateStudent} \sqcap \texttt{TeachingAssistant} \sqcap \exists\, \texttt{teachingAssistantOf}.\texttt{Course} \\
+& \quad \quad \sqcap \exists\, \texttt{advisor}.\texttt{Professor} \sqcap \exists\, \texttt{memberOf}.\top \sqcap \exists\, \texttt{takesCourse}.\texttt{Course})
+\end{align*}
+} % \scriptsize
+\caption{Samples of extracted axioms for LUBM problems}\label{fig:sample-axm}
+\end{figure}
+
+
+\subsubsection{Sample Axioms}
+
+In Fig.~\ref{fig:sample-axm} we report sample approximated class definitions extracted from the hierarchical models for some realistic real-world targets generated for the LUBM ontology. In particular, we show the target concept $C$ and its extracted approximations, denoted as $C_{MB}$ when extracted using the Multivariate Bernoulli model, and $C_{HB}$ when extracted using the Hierarchical Mixture Bernoulli model (in this example, trained using Variational Bayes). 
+
+Considering the first case, we observe how the model adapts to the data patterns of individuals, which is reflected in the predicted axioms. Although the original definition is logically valid, there are no individuals in the dataset which are both \texttt{FullProfessor} and participate in relation \texttt{tenured}. There is only one instance of \texttt{Chair} who is also the subject of a \texttt{headOf} relation. However, there are several \texttt{AssociateProfessor} individuals who \texttt{workFor} a department. This pattern explains the axiom extracted by the HB model: it correctly includes \texttt{AssociateProfessor} and the \texttt{worksFor} relation`, while also adding other constraints that do not affect the resulting set of individuals. For example, in the dataset, all \texttt{AssociateProfessor} individuals hold a doctoral degree and all teach at least one course. With this axiom (excluding the single \texttt{Chair} individual) the axiom covers correctly the $99.5\%$ of individuals in the dataset. 
+
+Analyzing the second target, a similar analysis can be performed. Examining the dataset, all individuals with a \texttt{masterDegreeFrom} relation also have a \texttt{doctoralDegreeFrom} relation, while most \texttt{GraduateStudent} individuals are linked via the \texttt{advisor} relation to some \texttt{Professor}. For this reason, in the axiom extracted from the \texttt{HB} model, the disjunction involving individuals with a \texttt{masterDegreeFrom} relation is omitted.
+
+The case is different for the \texttt{MB} model, which, allowing conjunctive axioms only, includes solely the class with the majority of individuals, those in the \texttt{undergraduateDegreeFrom} relation. Nevertheless, it still achieves good results, as individuals with a \texttt{doctoralDegreeFrom} or \texttt{masterDegreeFrom} relation also have an \texttt{undergraduateDegreeFrom} relation.
+
+These results suggest that with a larger and more populated dataset (where each concept contains a richer and more diverse set of individuals) it becomes possible to learn more complete and accurate definitions. This trend is also reflected in the evaluation, where we observe an increased performance for predictions with axioms in ontologies with greater numbers of individuals.
+
+\subsection{Additional Experimental Validation}
+
+To validate the performance of our models on large-scale, real-world datasets, we conducted experiments on subsets of the \textsc{DBpedia} and \textsc{YAGO} ontologies (24k and 90k individuals, respectively). The results for these datasets were consistent with the existing patterns. Additionally, to assess the statistical significance of the observed differences between the models, we performed non-parametric Friedman tests, followed by Nemenyi post-hoc analyses, on all metrics across all datasets. The Friedman test yielded p-values below 0.05 for all metrics and datasets, indicating overall significant differences among model distributions. Subsequent Nemenyi tests revealed that our models exhibited statistically significant differences from the LogRegand HLogReg baselines more often than those from the Tree baseline.
+The complete statistical test outputs (including analysis of the large-scale datasets), comparisons across all models and full evaluation tables for all datasets are available in the project repository.\footnote{\url{https://github.com/ivandiliso/sphm4kg}}
+
+\section{Conclusions and Possible Extensions}
+\label{sec:end}
+
+In order to better address the inherent incompleteness of the DL knowledge graphs, we extended the methods to generate simple probabilistic classifiers that leverage the semantics of basic logic features regarded as binary random variables. 
+These models are especially suitable for problems related to incomplete data, which is the case of the DL KGs. Additionally, they can be converted into probabilistic rules or axioms  with a straightforward interpretation in terms of the terminology employed by the KG, thereby enhancing the model interpretability.
+An experiment testing the effectiveness of these generative models, compared to a baseline of simple probabilistic  classifiers, proved their effectiveness and potential for further investigation.
+
+% LIMITATIONS
+
+A number of limitations would require further attention.
+Knowledge graphs containing many classes and properties may provide numerous features for the initial, unsupervised feature selection phase. Supervised methods can then be used to identify a small subset of important features.
+Complex concept definitions may turn out to be harder to learn, especially when nested restrictions are considered, though such definitions are more rarely found in KGs.
+In its current implementation, the hierarchical model would require a more careful search for optimal values of other hyperparameters. This also calls for experiments involving larger datasets in terms of the number of individuals.
+
+% PERSPECTIVE
+Based on related work on similar models, various extensions are possible along different lines. For example, one could incorporate existing rules or axioms into probabilistic models, consider different classification settings (including decision procedures that allow for rejection cases to better align with the original semantics), or use the proposed models in transductive semi-supervised approaches. Another possibility is integrating continuous (Gaussian) features to include restrictions on numerical data types in the model.
+Probabilistic models could be applied to various other tasks, such as KG \emph{debugging}, e.g.\ for anomaly detection, and \emph{knowledge refinement}, e.g.\ using these models for axiom discovery.
+
+
+
+
+% ACK 
+\subsubsection*{Acknowledgments.}
+This work was partially supported by the project FAIR - Future
+AI Research (PE00000013), spoke 6 - Symbiotic AI (https://futureai-
+research.it/) and the PRIN project HypeKG - Hybrid Prediction
+and Explanation with Knowledge Graphs (Prot. 2022Y34XNM, CUP
+H53D23003700006) under the PNRR MUR program funded by the
+European Union - NextGenerationEU.
+
+
+
+%\newpage
+\bibliographystyle{splncs04}
+\bibliography{biblio}
+
+
+
+\end{document}

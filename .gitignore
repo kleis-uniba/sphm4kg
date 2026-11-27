@@ -1,6 +1,7 @@
 
 yago-wd-facts.nt
 yago_individuals_uri.bin
+data/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -418,3 +419,13 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# --- journal refactoring ---------------------------------------------------
+# parsed/vectorised KGs (rebuilt by src/preprocess.py) and SQLite quadstores
+data/cache/
+*.sqlite3
+# per-target checkpoints and logs of the experiments (folds.csv / summaries are kept)
+out/*/*/per_target/
+out/train_evaluate_*.log
+# JDSet OWL files are up to ~570 MB (GitHub rejects files > 100 MB):
+# distribute them via the KG-SaF / JDSet release instead
+data/jdset/*.owl

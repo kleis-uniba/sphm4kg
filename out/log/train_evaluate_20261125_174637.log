@@ -1,0 +1,46 @@
+17:46:37 INFO    train_evaluate: Command: src/train_evaluate.py --datasets arco_20 --models HB_VB --run-name pilot_vb_beta1
+17:46:37 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/arco_20
+17:46:37 INFO    MBM.pipeline: KG 'arco_20': 16168 individuals, 818 features {'class': 334, 'some': 484, 'some_inv': 0, 'some_data': 0}, 213212 memberships, non-empty features: 285
+17:46:37 INFO    MBM.features: Feature selection: {'all': 818, 'kinds': 818, 'support': 178, 'deduplicated': 124, 'selected': 124}
+17:46:37 INFO    train_evaluate: [arco_20] X = (16168, 124) after variable reduction (jdset), 20 targets
+17:46:37 INFO    train_evaluate: [arco_20] Simple_Class_01: 4/4 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Simple_Class_02: 3/3 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Simple_Class_03: 3/3 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Simple_Class_04: 3/3 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Simple_Class_05: 2/3 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Simple_Class_06: 2/3 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Simple_Class_07: 3/3 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Simple_Class_08: 4/4 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Simple_Class_09: 4/5 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Simple_Class_10: 5/5 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Hard_Class_01: 7/7 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Hard_Class_02: 7/7 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Hard_Class_03: 8/8 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Hard_Class_04: 6/6 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Hard_Class_05: 5/5 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Hard_Class_06: 7/7 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Hard_Class_07: 5/6 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Hard_Class_08: 8/8 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Hard_Class_09: 8/8 target literals in the model input
+17:46:37 INFO    train_evaluate: [arco_20] Hard_Class_10: 6/7 target literals in the model input
+17:46:41 INFO    train_evaluate: [arco_20] Simple_Class_01 done (4s elapsed)
+17:46:44 INFO    train_evaluate: [arco_20] Simple_Class_02 done (7s elapsed)
+17:46:47 INFO    train_evaluate: [arco_20] Simple_Class_03 done (10s elapsed)
+17:46:51 INFO    train_evaluate: [arco_20] Simple_Class_04 done (14s elapsed)
+17:46:57 INFO    train_evaluate: [arco_20] Simple_Class_05 done (20s elapsed)
+17:46:59 INFO    train_evaluate: [arco_20] Simple_Class_06 done (23s elapsed)
+17:47:02 INFO    train_evaluate: [arco_20] Simple_Class_07 done (26s elapsed)
+17:47:06 INFO    train_evaluate: [arco_20] Simple_Class_08 done (29s elapsed)
+17:47:10 INFO    train_evaluate: [arco_20] Simple_Class_09 done (33s elapsed)
+17:47:13 INFO    train_evaluate: [arco_20] Simple_Class_10 done (36s elapsed)
+17:47:16 INFO    train_evaluate: [arco_20] Hard_Class_01 done (39s elapsed)
+17:47:22 INFO    train_evaluate: [arco_20] Hard_Class_02 done (45s elapsed)
+17:47:26 INFO    train_evaluate: [arco_20] Hard_Class_03 done (49s elapsed)
+17:47:30 INFO    train_evaluate: [arco_20] Hard_Class_04 done (53s elapsed)
+17:47:35 INFO    train_evaluate: [arco_20] Hard_Class_05 done (58s elapsed)
+17:47:38 INFO    train_evaluate: [arco_20] Hard_Class_06 done (61s elapsed)
+17:47:42 INFO    train_evaluate: [arco_20] Hard_Class_07 done (65s elapsed)
+17:47:47 INFO    train_evaluate: [arco_20] Hard_Class_08 done (70s elapsed)
+17:47:51 INFO    train_evaluate: [arco_20] Hard_Class_09 done (74s elapsed)
+17:47:56 INFO    train_evaluate: [arco_20] Hard_Class_10 done (79s elapsed)
+17:47:56 INFO    train_evaluate: [arco_20] results in /Users/navis/Sviluppo/spmjournal/sphm4kg/out/arco_20/pilot_vb_beta1

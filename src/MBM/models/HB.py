@@ -69,15 +69,24 @@ def _e_log_beta(c0, d0, c, d):
 
 
 def _get_classes(X):
-    """Finds number of unique elements in matrix"""
+    """Finds number of unique elements in matrix
+
+    [journal refactoring] (i) BUG FIX: for a sparse matrix with no implicit
+    zeros `V` was undefined (UnboundLocalError); (ii) for dense non-negative
+    integer matrices a bincount (O(n)) replaces np.unique (O(n log n) sort of
+    the whole N x D matrix, called at every fit/predict).
+    """
     if isspmatrix(X):
         v = X.data
         if len(v) < X.shape[0] * X.shape[1]:
             v = np.hstack((v, np.zeros(1)))
-            V = np.unique(v)
-    else:
-        V = np.unique(X)
-    return V
+        return np.unique(v)
+    X = np.asarray(X)
+    if X.size and (X.dtype == bool or np.issubdtype(X.dtype, np.integer)):
+        mn, mx = X.min(), X.max()
+        if mn >= 0 and mx < 256:
+            return np.flatnonzero(np.bincount(X.ravel().astype(np.int64), minlength=1)).astype(X.dtype)
+    return np.unique(X)
 
 
 # ==================================================================================#
@@ -257,7 +266,11 @@ class BernoulliMixtureVB(GeneralMixtureModelExponential):
         init_params=None,
         compute_score=False,
         verbose=False,
+        random_state=None,
     ):
+        # [journal refactoring] `random_state` added: the initialisation used the
+        # global, never seeded, `np.random` -> results were not reproducible.
+        self.random_state = random_state
         super(BernoulliMixtureVB, self).__init__(
             n_components,
             n_iter,
@@ -284,7 +297,9 @@ class BernoulliMixtureVB(GeneralMixtureModelExponential):
                     "model accepts data with only 2".format(n)
                 )
             )
-        return 1 * (X == self.classes_[1])
+        # [journal refactoring] float64 instead of int64: same values, but the
+        # products below use BLAS (integer matmul in numpy does not).
+        return 1.0 * (X == self.classes_[1])
 
     def _check_X_test(self, X):
         """Preprocesses & check validity of test data"""
@@ -303,7 +318,7 @@ class BernoulliMixtureVB(GeneralMixtureModelExponential):
             )
             # check whether these are the same classes as in training
         if classes_[0] == self.classes_[0] and classes_[1] == self.classes_[1]:
-            return 1 * (X == self.classes_[1])
+            return 1.0 * (X == self.classes_[1])
         else:
             raise ValueError(
                 (
@@ -312,7 +327,7 @@ class BernoulliMixtureVB(GeneralMixtureModelExponential):
                 )
             )
 
-    def _fit(self, X):
+    def _fit(self, X, rng):
         """
         Performs single run of VBBMM
         """
@@ -325,16 +340,32 @@ class BernoulliMixtureVB(GeneralMixtureModelExponential):
         # These are the parameters of the beta distribution for each feature and for each cluster
         # aka components
         # use initial values of hyperparameter as starting point
-        c = self.c * np.random.random([n_features, self.n_components])
-        d = self.d * np.random.random([n_features, self.n_components])
+        c = self.c * rng.random_sample([n_features, self.n_components])
+        d = self.d * rng.random_sample([n_features, self.n_components])
 
-        c_old, d_old = c, d
+        # [journal refactoring] BUG FIX -- prior vs. initialisation.
+        # The code inherited from sklearn-bayes used the RANDOM INITIAL values as
+        # the priors: the Dirichlet update was alpha_K = alpha_init_random + N_k
+        # and the ELBO compared the posteriors with (c_init, d_init, alpha_init).
+        # Hence the hyper-parameter alpha0 had (almost) no effect, and the
+        # automatic pruning of the superfluous components, i.e. the reason for a
+        # Bayesian treatment of the number of components (paper, Sect. 4), was
+        # not controlled. Now:
+        #   * the priors are the hyper-parameters: Dir(alpha0) on the weights,
+        #     Beta(c, d) on the Bernoulli parameters;
+        #   * only the STARTING POINT of the variational parameters is random.
+        # With alpha0 < 1 the prior favours sparse weights: n_components becomes
+        # an upper bound K_max and the unnecessary components get weight ≈ 0.
+        c_old = np.full_like(c, self.c)   # Beta prior (used in the ELBO)
+        d_old = np.full_like(d, self.d)
         c_prev, d_prev = c, d
 
         # These are the parameters of the dirichlet distribution
         # we need to break symmetry for mixture weights
-        alphaK = self.alpha0 * np.random.random(self.n_components)
-        alphaK_old = alphaK
+        # random starting point, independent of the prior (same distribution as
+        # the old code with the default alpha0 = 1)
+        alphaK = rng.random_sample(self.n_components)
+        alphaK_old = np.full(self.n_components, float(self.alpha0))  # Dirichlet prior
         alphaK_prev = alphaK
 
         for i in range(self.n_iter):
@@ -391,6 +422,12 @@ class BernoulliMixtureVB(GeneralMixtureModelExponential):
     def get_probs(self):
         return self.weights_, self.means_
 
+    def effective_components(self, threshold: float = 0.01) -> int:
+        """[journal refactoring] Number of components with mixing weight above
+        `threshold`, i.e. those not pruned by the Dirichlet prior."""
+        check_is_fitted(self, "weights_")
+        return int(np.sum(self.weights_ > threshold))
+
     # SCORE COMPUTATION FOR ELBO
 
     def _compute_score(self, delta_log_like, alpha_init, alphaK, c_old, d_old, c, d):
@@ -420,12 +457,15 @@ class BernoulliMixtureVB(GeneralMixtureModelExponential):
         """
         HERE K IS THE SPECIFIC CLUSTER (SELECTED COMPONENT)
         """
-        log_resps = np.asarray(
-            [
-                self._update_logresp_cluster(X, k, log_weights, *args)
-                for k in range(clusters)
-            ]
-        ).T
+        # [journal refactoring] all the K clusters at once with one matrix
+        # product, instead of K matrix-vector products in a Python loop. The
+        # result is identical to stacking _update_logresp_cluster(X, k, ...).
+        c, d = args
+        log_resps = (
+            safe_sparse_dot(X, psi(c) - psi(d))
+            + np.sum(psi(d) - psi(c + d), axis=0)
+            + log_weights[:clusters]
+        )
         log_like = np.copy(log_resps)
 
         # NORMALIZZO SU SCALA LOGARITMICA
@@ -468,7 +508,7 @@ class BernoulliMixtureVB(GeneralMixtureModelExponential):
         d = self.d + (Nk - XR)
         return c, d
 
-    def fit(self, X):
+    def fit(self, X, y=None):
         """
         Fits Variational Bayesian Bernoulli Mixture Model
 
@@ -495,12 +535,13 @@ class BernoulliMixtureVB(GeneralMixtureModelExponential):
         # refit & choose best model (log of lower bound is used)
         score_old = [-np.inf]
         alpha_, c_, d_ = 0, 0, 0
+        rng = np.random.RandomState(self.random_state)
 
         for j in range(self.n_init):
             if self.verbose:
                 print("New Initialisation, restart number {0} \n".format(j))
 
-            alphaK, c, d, score = self._fit(X)
+            alphaK, c, d, score = self._fit(X, rng)
             if score[-1] > score_old[-1]:
                 alpha_, c_, d_ = alphaK, c, d
                 score_old = score
@@ -619,16 +660,14 @@ class BernoulliMixtureEM(BaseEstimator, ClusterMixin):
 
         n_samples, n_features = X.shape
 
-        log_prob = np.zeros((n_samples, self.n_components))
-
-        for k in range(self.n_components):
-
-            # Bernoulli log likelihood for each feature
-
-            log_bernoulli = X * np.log(self.theta_[k] + 1e-10) + (1 - X) * np.log(
-                1 - self.theta_[k] + 1e-10
-            )
-            log_prob[:, k] = np.sum(log_bernoulli, axis=1) + np.log(self.pi_[k] + 1e-10)
+        # [journal refactoring] vectorised over the K components with two matrix
+        # products (same formula and epsilons as the old per-component loop).
+        X = np.asarray(X, dtype=float)
+        log_prob = (
+            X @ np.log(self.theta_ + 1e-10).T
+            + (1 - X) @ np.log(1 - self.theta_ + 1e-10).T
+            + np.log(self.pi_ + 1e-10)
+        )
 
         # Normalize to get responsibilities
 
@@ -670,7 +709,7 @@ class BernoulliMixtureEM(BaseEstimator, ClusterMixin):
 
     def fit(self, X, y=None):
 
-        X = self._check_X_train(X)
+        X = 1.0 * self._check_X_train(X)  # float for BLAS products
 
         self._initialize_parameters(X)
 
@@ -684,17 +723,18 @@ class BernoulliMixtureEM(BaseEstimator, ClusterMixin):
 
             # Compute log likelihood to check convergence
 
-            log_prob = np.zeros((X.shape[0], self.n_components))
+            log_prob = (
+                X @ np.log(self.theta_).T
+                + (1 - X) @ np.log(1 - self.theta_).T
+                + np.log(self.pi_)
+            )
 
-            for k in range(self.n_components):
-
-                log_bernoulli = X * np.log(self.theta_[k]) + (1 - X) * np.log(
-                    1 - self.theta_[k]
-                )
-
-                log_prob[:, k] = np.sum(log_bernoulli, axis=1) + np.log(self.pi_[k])
-
-                log_likelihood = np.sum(np.log(np.exp(log_prob).sum(axis=1)))
+            # [journal refactoring] BUG FIX: the log-likelihood was computed
+            # (i) inside the loop over k, on a partially filled matrix, and
+            # (ii) as log(sum(exp(.))), which underflows to log(0) = -inf with
+            # many features: then |(-inf) - (-inf)| = nan < tol is False and EM
+            # always ran until max_iter. log-sum-exp is the stable equivalent.
+            log_likelihood = np.sum(logsumexp(log_prob, axis=1))
 
             if abs(log_likelihood - lower_bound) < self.tol:
                 break
@@ -936,7 +976,9 @@ class BernoulliMixtureSGD(BaseEstimator, ClusterMixin):
 
         Output shape: (n_features, n_components), matching VB version.
         """
-        return (self.theta_ >= threshold).int().cpu().numpy()
+        # [journal refactoring] BUG FIX: `self.theta_` does not exist in this class
+        # (parameters are stored as logits). Unused by the experiments.
+        return (torch.sigmoid(self.theta_logits_) >= threshold).int().cpu().numpy()
 
 
 # Hierarchical Model
@@ -946,11 +988,70 @@ class BernoulliMixtureSGD(BaseEstimator, ClusterMixin):
 from scipy.special import logsumexp
 
 
+def l1_logistic_regression(C=0.01, max_iter=200, random_state=None):
+    """L1 logistic regression (saga), written so that it works across sklearn
+    versions: `penalty` is deprecated from 1.8 (use l1_ratio=1) and removed in 1.10."""
+    import sklearn
+    from sklearn.utils.fixes import parse_version
+
+    if parse_version(sklearn.__version__) >= parse_version("1.8"):
+        return LogisticRegression(C=C, l1_ratio=1.0, solver="saga", max_iter=max_iter,
+                                  random_state=random_state)
+    return LogisticRegression(C=C, penalty="l1", solver="saga", max_iter=max_iter,
+                              random_state=random_state)
+
+
+def _merge_params(bottom_tier_params, kwargs):
+    """Support both the new explicit `bottom_tier_params` dict and the old
+    **kwargs call style. NOTE: when no kwargs are given the very same object is
+    stored, as required by sklearn.clone (it checks parameter identity)."""
+    if not kwargs:
+        return bottom_tier_params
+    merged = dict(bottom_tier_params or {})
+    merged.update(kwargs)
+    return merged
+
+
+def _seeded(model_cls, params, n_components, seed):
+    """Instantiate a bottom-tier model, passing a seed if it accepts one."""
+    params = dict(params or {})
+    if seed is not None and "random_state" not in params:
+        import inspect
+
+        if "random_state" in inspect.signature(model_cls.__init__).parameters:
+            params["random_state"] = seed
+    return model_cls(n_components=n_components, **params)
+
+
 class HierachicalBernoulliMixture(BaseEstimator, ClusterMixin):
-    def __init__(self, bottom_tier_model, n_components, **kwargs):
+    """Hierarchical Bernoulli Model (paper, Sect. 4): one Bernoulli mixture per
+    class (bottom tier) + Bayes rule (top tier).
+
+    [journal refactoring] BUG FIX -- hyper-parameters lost by sklearn.clone:
+    the old signature was `__init__(self, bottom_tier_model, n_components, **kwargs)`
+    with `self.bottom_tier_args = kwargs`. sklearn's `get_params()` ignores
+    **kwargs, so `clone(model)` -- called by train_evaluate.py for EVERY target --
+    returned a model WITHOUT them, i.e. the bottom tiers silently used their
+    class defaults:
+        HB_VB: n_iter=100            (instead of 200)
+        HB_EM: max_iter=100, tol=1e-4 (instead of 200, 1e-3)
+        HB_GD: max_iter=1000, lr=0.1, batch_size=128, tol=1e-4
+               (instead of 200, 1e-4, full batch, 1e-3)
+    The hyper-parameters are now an explicit, clonable dict `bottom_tier_params`
+    (the old **kwargs style is still accepted). `random_state` seeds the two
+    bottom-tier mixtures.
+    """
+
+    def __init__(self, bottom_tier_model, n_components=5, bottom_tier_params=None,
+                 random_state=None, **kwargs):
         self.bottom_tier_model = bottom_tier_model
-        self.bottom_tier_args = kwargs
         self.n_components = n_components
+        self.bottom_tier_params = _merge_params(bottom_tier_params, kwargs)
+        self.random_state = random_state
+
+    @property
+    def bottom_tier_args(self):  # backward compatibility with the old attribute
+        return dict(self.bottom_tier_params or {})
 
     def fit(self, X, y):
         X, y = check_X_y(X, y)
@@ -967,17 +1068,17 @@ class HierachicalBernoulliMixture(BaseEstimator, ClusterMixin):
 
         # 3. Fit one VBBMM per class to learn the class-conditional parameters
         # This model learns the parameters for P(x | y=0)
-        self.model_0_ = self.bottom_tier_model(
-            n_components=self.n_components, **self.bottom_tier_args
-        )
+        rs = np.random.RandomState(self.random_state)
+        seed0, seed1 = (None, None) if self.random_state is None else rs.randint(0, 2**31 - 1, 2)
+        self.model_0_ = _seeded(self.bottom_tier_model, self.bottom_tier_params,
+                                self.n_components, seed0)
         self.model_0_.fit(X0)
         # self.model_0_.weights_ are the {mu_{k|y=0}}
         # self.model_0_.means_ are the {p_{k|y=0}}
 
         # This model learns the parameters for P(x | y=1)
-        self.model_1_ = self.bottom_tier_model(
-            n_components=self.n_components, **self.bottom_tier_args
-        )
+        self.model_1_ = _seeded(self.bottom_tier_model, self.bottom_tier_params,
+                                self.n_components, seed1)
         self.model_1_.fit(X1)
         # self.model_1_.weights_ are the {mu_{k|y=1}}
         # self.model_1_.means_ are the {p_{k|y=1}}
@@ -985,7 +1086,16 @@ class HierachicalBernoulliMixture(BaseEstimator, ClusterMixin):
         self.is_fitted_ = True
         return self
 
+    def extract_rule_dnf(self, theta_clusters=0.20, theta_classes=0.5):
+        """Disjunctive axiom C ⊑ ⊔_{k: μ_k > θ_μ} ⊓_{i: p_ki > θ_p} F_i as a list of
+        conjunctions of feature indices (same thresholding as `extract_rule`)."""
+        mixing_factors, feature_probs = self.model_1_.get_probs()
+        cluster_mask = mixing_factors > theta_clusters
+        feature_mask = feature_probs > theta_classes
+        return [np.flatnonzero(col).tolist() for col in feature_mask[:, cluster_mask].T]
+
     def extract_rule(self, classes, theta_clusters=0.20, theta_classes=0.5):
+        from owlready2 import And, Or
 
         cls = np.array(classes)
 
@@ -1080,10 +1190,25 @@ class HierachicalBernoulliMixture(BaseEstimator, ClusterMixin):
 
 
 class TwoTierMixture(BaseEstimator, ClusterMixin):
-    def __init__(self, bottom_tier_model, n_components, **kwargs):
+    """HLogReg baseline: an (unsupervised) Bernoulli mixture fitted on all the
+    training individuals, then a logistic regression on the K responsibilities.
+
+    [journal refactoring] same clone fix as HierachicalBernoulliMixture;
+    `C` exposed (was hard-coded to 0.01); `multi_class="multinomial"` removed
+    (deprecated in sklearn 1.5, removed in 1.7; for a binary target with
+    solver saga it is equivalent to the default).
+    NOTE: with K=5 inputs and C=0.01 + L1 the regression is extremely
+    regularised and often predicts a constant (AUC 0.5 in the conference
+    tables, e.g. KRKZeroOne): consider tuning C (see doc/REFACTORING_NOTES.md).
+    """
+
+    def __init__(self, bottom_tier_model, n_components=5, bottom_tier_params=None,
+                 C=0.01, random_state=None, **kwargs):
         self.bottom_tier_model = bottom_tier_model
-        self.bottom_tier_args = kwargs
         self.n_components = n_components
+        self.bottom_tier_params = _merge_params(bottom_tier_params, kwargs)
+        self.C = C
+        self.random_state = random_state
 
     def fit(self, X, y):
         X, y = check_X_y(X, y)
@@ -1092,14 +1217,11 @@ class TwoTierMixture(BaseEstimator, ClusterMixin):
         self.classes_, counts = np.unique(y, return_counts=True)
 
         # This model learns the parameters for P(x | y=1)
-        self.model_1_ = self.bottom_tier_model(
-            n_components=self.n_components, **self.bottom_tier_args
-        )
+        self.model_1_ = _seeded(self.bottom_tier_model, self.bottom_tier_params,
+                                self.n_components, self.random_state)
         self.model_1_.fit(X)
 
-        self.clss_model = LogisticRegression(
-            C=0.01, penalty="l1", multi_class="multinomial", solver="saga", max_iter=200
-        )
+        self.clss_model = l1_logistic_regression(C=self.C, random_state=self.random_state)
 
         self.clss_model.fit(self.model_1_.predict_proba(X), y)
 

@@ -1,0 +1,27 @@
+18:44:47 INFO    train_evaluate: Command: src/train_evaluate.py --datasets yago4_20 --n-jobs 2 --run-name full_evaluation
+18:44:47 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/yago4_20
+18:44:47 INFO    MBM.pipeline: KG 'yago4_20': 91904 individuals, 1533 features {'class': 1463, 'some': 70, 'some_inv': 0, 'some_data': 0}, 643366 memberships, non-empty features: 1530
+18:44:47 INFO    MBM.features: Feature selection: {'all': 1533, 'kinds': 1533, 'support': 509, 'deduplicated': 497, 'max_features': 256, 'selected': 256}
+18:44:47 INFO    train_evaluate: [yago4_20] X = (91904, 256) after variable reduction (jdset), 20 targets
+18:44:47 INFO    train_evaluate: [yago4_20] Simple_Class_01: 3/3 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Simple_Class_02: 4/4 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Simple_Class_03: 3/3 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Simple_Class_04: 2/2 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Simple_Class_05: 3/3 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Simple_Class_06: 3/3 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Simple_Class_07: 3/4 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Simple_Class_08: 3/3 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Simple_Class_09: 3/3 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Simple_Class_10: 2/2 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Hard_Class_01: 8/8 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Hard_Class_02: 5/5 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Hard_Class_03: 7/7 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Hard_Class_04: 7/7 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Hard_Class_05: 4/4 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Hard_Class_06: 4/4 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Hard_Class_07: 4/4 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Hard_Class_08: 4/4 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Hard_Class_09: 4/4 target literals in the model input
+18:44:47 INFO    train_evaluate: [yago4_20] Hard_Class_10: 4/4 target literals in the model input
+18:49:24 INFO    train_evaluate: [yago4_20] Simple_Class_02 done (276s elapsed)
+18:49:33 INFO    train_evaluate: [yago4_20] Simple_Class_01 done (286s elapsed)

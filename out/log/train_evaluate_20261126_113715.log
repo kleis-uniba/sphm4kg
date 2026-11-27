@@ -1,0 +1,787 @@
+11:37:15 INFO    train_evaluate: Command: src/train_evaluate.py --datasets dbpedia_100k --n-jobs 2 --run-name full_evaluation
+11:37:15 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/dbpedia_100k
+11:37:15 INFO    MBM.pipeline: KG 'dbpedia_100k': 96367 individuals, 884 features {'class': 475, 'some': 409, 'some_inv': 0, 'some_data': 0}, 1232574 memberships, non-empty features: 877
+11:37:16 INFO    MBM.features: Feature selection: {'all': 884, 'kinds': 884, 'support': 630, 'deduplicated': 489, 'max_features': 256, 'selected': 256}
+11:37:16 INFO    train_evaluate: [dbpedia_100k] X = (96367, 256) after variable reduction (jdset), 20 targets
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Simple_Class_01: 3/4 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Simple_Class_02: 0/3 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Simple_Class_03: 2/4 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Simple_Class_04: 3/3 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Simple_Class_05: 1/3 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Simple_Class_06: 4/5 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Simple_Class_07: 1/2 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Simple_Class_08: 1/4 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Simple_Class_09: 1/2 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Simple_Class_10: 2/4 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Hard_Class_01: 3/5 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Hard_Class_02: 5/5 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Hard_Class_03: 2/4 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Hard_Class_04: 2/4 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Hard_Class_05: 4/4 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Hard_Class_06: 5/6 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Hard_Class_07: 3/4 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Hard_Class_08: 5/6 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Hard_Class_09: 6/8 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] Hard_Class_10: 5/6 target literals in the model input
+11:37:16 INFO    train_evaluate: [dbpedia_100k] training 20 targets x 7 models x 5 folds (2 jobs in parallel); progress is logged per model and fold
+11:37:17 INFO    experiment: [dbpedia_100k] Simple_Class_02: started (96367 individuals, 256 features, 23339 positives)
+11:37:17 INFO    experiment: [dbpedia_100k] Simple_Class_01: started (96367 individuals, 256 features, 9594 positives)
+11:37:18 INFO    experiment: [dbpedia_100k] Simple_Class_01 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.552 AP 0.990 | axiom F1 0.781 (0.0s)
+11:37:18 INFO    experiment: [dbpedia_100k] Simple_Class_02 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.873 AP 0.999 | axiom F1 0.705 (0.1s)
+11:37:18 INFO    experiment: [dbpedia_100k] Simple_Class_01 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.557 AP 0.992 | axiom F1 0.778 (0.0s)
+11:37:18 INFO    experiment: [dbpedia_100k] Simple_Class_02 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.875 AP 0.999 | axiom F1 0.701 (0.1s)
+11:37:18 INFO    experiment: [dbpedia_100k] Simple_Class_01 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.558 AP 0.993 | axiom F1 0.762 (0.0s)
+11:37:18 INFO    experiment: [dbpedia_100k] Simple_Class_02 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.869 AP 0.999 | axiom F1 0.701 (0.1s)
+11:37:18 INFO    experiment: [dbpedia_100k] Simple_Class_01 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.552 AP 0.989 | axiom F1 0.771 (0.0s)
+11:37:18 INFO    experiment: [dbpedia_100k] Simple_Class_02 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.876 AP 0.999 | axiom F1 0.702 (0.1s)
+11:37:18 INFO    experiment: [dbpedia_100k] Simple_Class_01 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.554 AP 0.990 | axiom F1 0.778 (0.0s)
+11:37:18 INFO    experiment: [dbpedia_100k] Simple_Class_02 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.876 AP 0.999 | axiom F1 0.710 (0.1s)
+11:37:33 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_VB   fold 1/5 | fit    14.2s | prob F1 0.922 AP 0.978 | axiom F1 0.781 (0.2s)
+11:37:38 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_VB   fold 1/5 | fit    19.5s | prob F1 0.954 AP 0.996 | axiom F1 0.919 (0.2s)
+11:37:52 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_VB   fold 2/5 | fit    19.3s | prob F1 0.930 AP 0.985 | axiom F1 0.778 (0.2s)
+11:37:58 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_VB   fold 2/5 | fit    19.0s | prob F1 0.954 AP 0.996 | axiom F1 0.945 (0.4s)
+11:38:09 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_VB   fold 3/5 | fit    15.8s | prob F1 0.933 AP 0.982 | axiom F1 0.762 (0.2s)
+11:38:16 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_VB   fold 3/5 | fit    18.2s | prob F1 0.952 AP 0.996 | axiom F1 0.915 (0.2s)
+11:38:25 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_VB   fold 4/5 | fit    16.5s | prob F1 0.930 AP 0.982 | axiom F1 0.771 (0.3s)
+11:38:37 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_VB   fold 4/5 | fit    20.8s | prob F1 0.951 AP 0.995 | axiom F1 0.916 (0.2s)
+11:38:43 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_VB   fold 5/5 | fit    17.2s | prob F1 0.821 AP 0.977 | axiom F1 0.778 (0.2s)
+11:38:52 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_VB   fold 5/5 | fit    14.2s | prob F1 0.949 AP 0.997 | axiom F1 0.921 (0.2s)
+11:38:56 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_EM   fold 1/5 | fit    12.4s | prob F1 0.809 AP 0.980 | axiom F1 0.958 (0.5s)
+11:39:02 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_EM   fold 1/5 | fit     9.9s | prob F1 0.985 AP 0.998 | axiom F1 0.875 (0.3s)
+11:39:03 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_EM   fold 2/5 | fit     6.0s | prob F1 0.798 AP 0.979 | axiom F1 0.946 (0.5s)
+11:39:10 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_EM   fold 3/5 | fit     6.7s | prob F1 0.790 AP 0.982 | axiom F1 0.863 (0.3s)
+11:39:10 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_EM   fold 2/5 | fit     7.5s | prob F1 0.984 AP 0.997 | axiom F1 0.882 (0.3s)
+11:39:17 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_EM   fold 3/5 | fit     6.4s | prob F1 0.987 AP 0.998 | axiom F1 0.877 (0.4s)
+11:39:18 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_EM   fold 4/5 | fit     7.3s | prob F1 0.795 AP 0.977 | axiom F1 0.957 (0.5s)
+11:39:25 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_EM   fold 4/5 | fit     7.2s | prob F1 0.986 AP 0.998 | axiom F1 0.883 (0.4s)
+11:39:27 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_EM   fold 5/5 | fit     8.9s | prob F1 0.802 AP 0.970 | axiom F1 0.955 (0.5s)
+11:39:30 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_GD   fold 1/5 | fit     2.6s | prob F1 0.549 AP 0.966 | axiom F1 0.781 (0.1s)
+11:39:30 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_EM   fold 5/5 | fit     5.1s | prob F1 0.985 AP 0.998 | axiom F1 0.881 (0.2s)
+11:39:32 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_GD   fold 2/5 | fit     1.4s | prob F1 0.628 AP 0.979 | axiom F1 0.778 (0.1s)
+11:39:33 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_GD   fold 1/5 | fit     2.1s | prob F1 0.950 AP 0.994 | axiom F1 0.685 (0.1s)
+11:39:34 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_GD   fold 3/5 | fit     1.6s | prob F1 0.627 AP 0.980 | axiom F1 0.762 (0.1s)
+11:39:34 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_GD   fold 2/5 | fit     1.4s | prob F1 0.949 AP 0.993 | axiom F1 0.674 (0.1s)
+11:39:35 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_GD   fold 4/5 | fit     1.3s | prob F1 0.615 AP 0.978 | axiom F1 0.771 (0.1s)
+11:39:36 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_GD   fold 3/5 | fit     1.4s | prob F1 0.949 AP 0.994 | axiom F1 0.701 (0.1s)
+11:39:37 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HB_GD   fold 5/5 | fit     1.4s | prob F1 0.740 AP 0.979 | axiom F1 0.778 (0.1s)
+11:39:37 INFO    experiment: [dbpedia_100k] Simple_Class_01 | Tree    fold 1/5 | fit     0.4s | prob F1 0.962 AP 0.935
+11:39:38 INFO    experiment: [dbpedia_100k] Simple_Class_01 | Tree    fold 2/5 | fit     0.3s | prob F1 0.962 AP 0.934
+11:39:38 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_GD   fold 4/5 | fit     1.5s | prob F1 0.949 AP 0.990 | axiom F1 0.752 (0.2s)
+11:39:38 INFO    experiment: [dbpedia_100k] Simple_Class_01 | Tree    fold 3/5 | fit     0.3s | prob F1 0.963 AP 0.936
+11:39:38 INFO    experiment: [dbpedia_100k] Simple_Class_01 | Tree    fold 4/5 | fit     0.3s | prob F1 0.963 AP 0.935
+11:39:39 INFO    experiment: [dbpedia_100k] Simple_Class_01 | Tree    fold 5/5 | fit     0.3s | prob F1 0.962 AP 0.934
+11:39:39 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HB_GD   fold 5/5 | fit     1.4s | prob F1 0.946 AP 0.992 | axiom F1 0.771 (0.2s)
+11:39:40 INFO    experiment: [dbpedia_100k] Simple_Class_02 | Tree    fold 1/5 | fit     0.3s | prob F1 1.000 AP 1.000
+11:39:40 INFO    experiment: [dbpedia_100k] Simple_Class_02 | Tree    fold 2/5 | fit     0.3s | prob F1 1.000 AP 1.000
+11:39:40 INFO    experiment: [dbpedia_100k] Simple_Class_02 | Tree    fold 3/5 | fit     0.3s | prob F1 1.000 AP 1.000
+11:39:41 INFO    experiment: [dbpedia_100k] Simple_Class_02 | Tree    fold 4/5 | fit     0.3s | prob F1 1.000 AP 1.000
+11:39:41 INFO    experiment: [dbpedia_100k] Simple_Class_02 | Tree    fold 5/5 | fit     0.3s | prob F1 1.000 AP 1.000
+11:40:03 INFO    experiment: [dbpedia_100k] Simple_Class_01 | LogReg  fold 1/5 | fit    24.7s | prob F1 1.000 AP 1.000
+11:40:06 INFO    experiment: [dbpedia_100k] Simple_Class_02 | LogReg  fold 1/5 | fit    24.4s | prob F1 1.000 AP 1.000
+11:40:29 INFO    experiment: [dbpedia_100k] Simple_Class_02 | LogReg  fold 2/5 | fit    23.1s | prob F1 1.000 AP 1.000
+11:40:29 INFO    experiment: [dbpedia_100k] Simple_Class_01 | LogReg  fold 2/5 | fit    25.6s | prob F1 1.000 AP 1.000
+11:40:54 INFO    experiment: [dbpedia_100k] Simple_Class_02 | LogReg  fold 3/5 | fit    25.1s | prob F1 1.000 AP 1.000
+11:40:55 INFO    experiment: [dbpedia_100k] Simple_Class_01 | LogReg  fold 3/5 | fit    25.3s | prob F1 1.000 AP 1.000
+11:41:19 INFO    experiment: [dbpedia_100k] Simple_Class_02 | LogReg  fold 4/5 | fit    24.8s | prob F1 1.000 AP 1.000
+11:41:20 INFO    experiment: [dbpedia_100k] Simple_Class_01 | LogReg  fold 4/5 | fit    25.0s | prob F1 1.000 AP 1.000
+11:41:44 INFO    experiment: [dbpedia_100k] Simple_Class_02 | LogReg  fold 5/5 | fit    25.3s | prob F1 1.000 AP 1.000
+11:41:45 INFO    experiment: [dbpedia_100k] Simple_Class_01 | LogReg  fold 5/5 | fit    25.6s | prob F1 1.000 AP 1.000
+11:42:06 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HLogReg fold 1/5 | fit    21.5s | prob F1 0.392 AP 0.609
+11:42:12 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HLogReg fold 1/5 | fit    26.2s | prob F1 0.000 AP 0.517
+11:42:34 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HLogReg fold 2/5 | fit    21.9s | prob F1 0.000 AP 0.513
+11:42:34 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HLogReg fold 2/5 | fit    28.1s | prob F1 0.396 AP 0.611
+11:42:57 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HLogReg fold 3/5 | fit    23.4s | prob F1 0.000 AP 0.496
+11:42:57 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HLogReg fold 3/5 | fit    23.4s | prob F1 0.400 AP 0.607
+11:43:19 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HLogReg fold 4/5 | fit    21.1s | prob F1 0.000 AP 0.512
+11:43:20 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HLogReg fold 4/5 | fit    22.6s | prob F1 0.403 AP 0.625
+11:43:41 INFO    experiment: [dbpedia_100k] Simple_Class_01 | HLogReg fold 5/5 | fit    22.1s | prob F1 0.000 AP 0.517
+11:43:41 INFO    experiment: [dbpedia_100k] Simple_Class_01: finished in 383s
+11:43:41 INFO    train_evaluate: [dbpedia_100k] Simple_Class_01 saved -- 1/20 targets done, 6 min elapsed, ~122 min left
+11:43:41 INFO    experiment: [dbpedia_100k] Simple_Class_03: started (96367 individuals, 256 features, 45068 positives)
+11:43:41 INFO    experiment: [dbpedia_100k] Simple_Class_03 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.970 AP 1.000 | axiom F1 0.798 (0.1s)
+11:43:41 INFO    experiment: [dbpedia_100k] Simple_Class_03 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.971 AP 1.000 | axiom F1 0.797 (0.1s)
+11:43:42 INFO    experiment: [dbpedia_100k] Simple_Class_03 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.972 AP 1.000 | axiom F1 0.799 (0.1s)
+11:43:42 INFO    experiment: [dbpedia_100k] Simple_Class_03 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.971 AP 1.000 | axiom F1 0.800 (0.1s)
+11:43:42 INFO    experiment: [dbpedia_100k] Simple_Class_03 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.972 AP 1.000 | axiom F1 0.801 (0.1s)
+11:43:46 INFO    experiment: [dbpedia_100k] Simple_Class_02 | HLogReg fold 5/5 | fit    25.8s | prob F1 0.387 AP 0.616
+11:43:46 INFO    experiment: [dbpedia_100k] Simple_Class_02: finished in 389s
+11:43:46 INFO    train_evaluate: [dbpedia_100k] Simple_Class_02 saved -- 2/20 targets done, 7 min elapsed, ~59 min left
+11:43:46 INFO    experiment: [dbpedia_100k] Simple_Class_04: started (96367 individuals, 256 features, 10193 positives)
+11:43:47 INFO    experiment: [dbpedia_100k] Simple_Class_04 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.622 AP 0.999 | axiom F1 0.666 (0.1s)
+11:43:47 INFO    experiment: [dbpedia_100k] Simple_Class_04 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.616 AP 0.999 | axiom F1 0.686 (0.1s)
+11:43:47 INFO    experiment: [dbpedia_100k] Simple_Class_04 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.623 AP 0.998 | axiom F1 0.686 (0.1s)
+11:43:47 INFO    experiment: [dbpedia_100k] Simple_Class_04 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.612 AP 0.998 | axiom F1 0.693 (0.1s)
+11:43:47 INFO    experiment: [dbpedia_100k] Simple_Class_04 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.614 AP 0.999 | axiom F1 0.682 (0.1s)
+11:44:02 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_VB   fold 1/5 | fit    19.7s | prob F1 0.974 AP 0.999 | axiom F1 0.974 (0.3s)
+11:44:06 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_VB   fold 1/5 | fit    18.2s | prob F1 0.980 AP 1.000 | axiom F1 0.959 (0.2s)
+11:44:20 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_VB   fold 2/5 | fit    13.8s | prob F1 0.978 AP 0.999 | axiom F1 0.957 (0.1s)
+11:44:23 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_VB   fold 2/5 | fit    20.4s | prob F1 0.973 AP 0.999 | axiom F1 0.975 (0.3s)
+11:44:38 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_VB   fold 3/5 | fit    17.5s | prob F1 0.966 AP 0.999 | axiom F1 0.957 (0.2s)
+11:44:43 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_VB   fold 3/5 | fit    19.7s | prob F1 0.976 AP 0.999 | axiom F1 0.975 (0.3s)
+11:44:52 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_VB   fold 4/5 | fit    14.0s | prob F1 0.977 AP 0.998 | axiom F1 0.957 (0.1s)
+11:45:02 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_VB   fold 4/5 | fit    18.6s | prob F1 0.976 AP 0.999 | axiom F1 0.976 (0.3s)
+11:45:11 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_VB   fold 5/5 | fit    18.3s | prob F1 0.965 AP 1.000 | axiom F1 0.923 (0.2s)
+11:45:17 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_EM   fold 1/5 | fit     5.6s | prob F1 0.993 AP 0.992 | axiom F1 1.000 (0.2s)
+11:45:21 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_EM   fold 2/5 | fit     4.1s | prob F1 0.997 AP 0.998 | axiom F1 1.000 (0.2s)
+11:45:26 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_VB   fold 5/5 | fit    22.8s | prob F1 0.977 AP 0.999 | axiom F1 0.975 (0.3s)
+11:45:27 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_EM   fold 3/5 | fit     5.6s | prob F1 0.993 AP 0.996 | axiom F1 1.000 (0.2s)
+11:45:32 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_EM   fold 4/5 | fit     4.6s | prob F1 0.995 AP 0.998 | axiom F1 1.000 (0.3s)
+11:45:35 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_EM   fold 1/5 | fit     9.0s | prob F1 0.994 AP 1.000 | axiom F1 0.946 (0.4s)
+11:45:40 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_EM   fold 5/5 | fit     7.3s | prob F1 0.983 AP 0.995 | axiom F1 1.000 (0.2s)
+11:45:41 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_EM   fold 2/5 | fit     5.7s | prob F1 0.996 AP 1.000 | axiom F1 0.948 (0.3s)
+11:45:42 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_GD   fold 1/5 | fit     2.0s | prob F1 0.890 AP 0.974 | axiom F1 0.861 (0.1s)
+11:45:44 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_GD   fold 2/5 | fit     1.5s | prob F1 0.871 AP 0.972 | axiom F1 0.862 (0.1s)
+11:45:46 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_GD   fold 3/5 | fit     1.7s | prob F1 0.805 AP 0.985 | axiom F1 0.619 (0.1s)
+11:45:49 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_GD   fold 4/5 | fit     2.5s | prob F1 0.595 AP 0.913 | axiom F1 0.858 (0.1s)
+11:45:50 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HB_GD   fold 5/5 | fit     1.7s | prob F1 0.881 AP 0.975 | axiom F1 0.865 (0.1s)
+11:45:50 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_EM   fold 3/5 | fit     8.6s | prob F1 0.995 AP 1.000 | axiom F1 0.948 (0.4s)
+11:45:51 INFO    experiment: [dbpedia_100k] Simple_Class_04 | Tree    fold 1/5 | fit     0.2s | prob F1 0.959 AP 0.956
+11:45:51 INFO    experiment: [dbpedia_100k] Simple_Class_04 | Tree    fold 2/5 | fit     0.2s | prob F1 0.958 AP 0.959
+11:45:51 INFO    experiment: [dbpedia_100k] Simple_Class_04 | Tree    fold 3/5 | fit     0.2s | prob F1 0.957 AP 0.955
+11:45:51 INFO    experiment: [dbpedia_100k] Simple_Class_04 | Tree    fold 4/5 | fit     0.2s | prob F1 0.957 AP 0.953
+11:45:52 INFO    experiment: [dbpedia_100k] Simple_Class_04 | Tree    fold 5/5 | fit     0.2s | prob F1 0.960 AP 0.960
+11:45:58 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_EM   fold 4/5 | fit     6.9s | prob F1 0.994 AP 1.000 | axiom F1 0.948 (0.4s)
+11:46:04 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_EM   fold 5/5 | fit     5.5s | prob F1 0.995 AP 1.000 | axiom F1 0.948 (0.5s)
+11:46:06 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_GD   fold 1/5 | fit     1.9s | prob F1 0.925 AP 0.983 | axiom F1 0.838 (0.2s)
+11:46:08 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_GD   fold 2/5 | fit     1.6s | prob F1 0.908 AP 0.979 | axiom F1 0.797 (0.1s)
+11:46:10 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_GD   fold 3/5 | fit     1.5s | prob F1 0.909 AP 0.992 | axiom F1 0.812 (0.1s)
+11:46:12 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_GD   fold 4/5 | fit     1.7s | prob F1 0.945 AP 0.993 | axiom F1 0.829 (0.1s)
+11:46:13 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HB_GD   fold 5/5 | fit     1.4s | prob F1 0.891 AP 0.980 | axiom F1 0.801 (0.1s)
+11:46:14 INFO    experiment: [dbpedia_100k] Simple_Class_03 | Tree    fold 1/5 | fit     0.3s | prob F1 0.954 AP 0.953
+11:46:14 INFO    experiment: [dbpedia_100k] Simple_Class_03 | Tree    fold 2/5 | fit     0.3s | prob F1 0.954 AP 0.953
+11:46:14 INFO    experiment: [dbpedia_100k] Simple_Class_03 | Tree    fold 3/5 | fit     0.3s | prob F1 0.953 AP 0.952
+11:46:15 INFO    experiment: [dbpedia_100k] Simple_Class_03 | Tree    fold 4/5 | fit     0.3s | prob F1 0.954 AP 0.953
+11:46:15 INFO    experiment: [dbpedia_100k] Simple_Class_03 | Tree    fold 5/5 | fit     0.3s | prob F1 0.955 AP 0.954
+11:46:23 INFO    experiment: [dbpedia_100k] Simple_Class_04 | LogReg  fold 1/5 | fit    31.7s | prob F1 1.000 AP 1.000
+11:46:46 INFO    experiment: [dbpedia_100k] Simple_Class_03 | LogReg  fold 1/5 | fit    30.9s | prob F1 1.000 AP 1.000
+11:46:53 INFO    experiment: [dbpedia_100k] Simple_Class_04 | LogReg  fold 2/5 | fit    29.7s | prob F1 1.000 AP 1.000
+11:47:15 INFO    experiment: [dbpedia_100k] Simple_Class_03 | LogReg  fold 2/5 | fit    28.9s | prob F1 1.000 AP 1.000
+11:47:21 INFO    experiment: [dbpedia_100k] Simple_Class_04 | LogReg  fold 3/5 | fit    27.8s | prob F1 1.000 AP 1.000
+11:47:44 INFO    experiment: [dbpedia_100k] Simple_Class_03 | LogReg  fold 3/5 | fit    28.7s | prob F1 1.000 AP 1.000
+11:47:50 INFO    experiment: [dbpedia_100k] Simple_Class_04 | LogReg  fold 4/5 | fit    28.5s | prob F1 1.000 AP 1.000
+11:48:14 INFO    experiment: [dbpedia_100k] Simple_Class_03 | LogReg  fold 4/5 | fit    29.5s | prob F1 1.000 AP 1.000
+11:48:18 INFO    experiment: [dbpedia_100k] Simple_Class_04 | LogReg  fold 5/5 | fit    28.8s | prob F1 1.000 AP 1.000
+11:48:38 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HLogReg fold 1/5 | fit    19.4s | prob F1 0.000 AP 0.309
+11:48:43 INFO    experiment: [dbpedia_100k] Simple_Class_03 | LogReg  fold 5/5 | fit    29.8s | prob F1 1.000 AP 1.000
+11:49:03 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HLogReg fold 1/5 | fit    18.9s | prob F1 0.650 AP 0.609
+11:49:03 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HLogReg fold 2/5 | fit    24.5s | prob F1 0.000 AP 0.302
+11:49:20 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HLogReg fold 2/5 | fit    17.2s | prob F1 0.651 AP 0.596
+11:49:22 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HLogReg fold 3/5 | fit    19.4s | prob F1 0.000 AP 0.207
+11:49:42 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HLogReg fold 3/5 | fit    22.1s | prob F1 0.652 AP 0.614
+11:49:44 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HLogReg fold 4/5 | fit    21.4s | prob F1 0.000 AP 0.296
+11:50:00 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HLogReg fold 4/5 | fit    17.5s | prob F1 0.651 AP 0.612
+11:50:07 INFO    experiment: [dbpedia_100k] Simple_Class_04 | HLogReg fold 5/5 | fit    23.1s | prob F1 0.000 AP 0.297
+11:50:07 INFO    experiment: [dbpedia_100k] Simple_Class_04: finished in 380s
+11:50:07 INFO    experiment: [dbpedia_100k] Simple_Class_05: started (96367 individuals, 256 features, 27712 positives)
+11:50:07 INFO    train_evaluate: [dbpedia_100k] Simple_Class_04 saved -- 3/20 targets done, 13 min elapsed, ~73 min left
+11:50:07 INFO    experiment: [dbpedia_100k] Simple_Class_05 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.892 AP 1.000 | axiom F1 0.906 (0.1s)
+11:50:07 INFO    experiment: [dbpedia_100k] Simple_Class_05 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.892 AP 1.000 | axiom F1 0.912 (0.1s)
+11:50:07 INFO    experiment: [dbpedia_100k] Simple_Class_05 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.905 AP 1.000 | axiom F1 0.908 (0.1s)
+11:50:08 INFO    experiment: [dbpedia_100k] Simple_Class_05 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.909 AP 1.000 | axiom F1 0.908 (0.1s)
+11:50:08 INFO    experiment: [dbpedia_100k] Simple_Class_05 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.906 AP 1.000 | axiom F1 0.905 (0.1s)
+11:50:18 INFO    experiment: [dbpedia_100k] Simple_Class_03 | HLogReg fold 5/5 | fit    18.4s | prob F1 0.651 AP 0.610
+11:50:18 INFO    experiment: [dbpedia_100k] Simple_Class_03: finished in 397s
+11:50:18 INFO    experiment: [dbpedia_100k] Simple_Class_06: started (96367 individuals, 256 features, 28966 positives)
+11:50:18 INFO    train_evaluate: [dbpedia_100k] Simple_Class_03 saved -- 4/20 targets done, 13 min elapsed, ~52 min left
+11:50:18 INFO    experiment: [dbpedia_100k] Simple_Class_06 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.863 AP 1.000 | axiom F1 0.838 (0.1s)
+11:50:19 INFO    experiment: [dbpedia_100k] Simple_Class_06 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.868 AP 1.000 | axiom F1 0.844 (0.1s)
+11:50:19 INFO    experiment: [dbpedia_100k] Simple_Class_06 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.864 AP 1.000 | axiom F1 0.837 (0.1s)
+11:50:19 INFO    experiment: [dbpedia_100k] Simple_Class_06 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.866 AP 1.000 | axiom F1 0.839 (0.1s)
+11:50:19 INFO    experiment: [dbpedia_100k] Simple_Class_06 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.866 AP 1.000 | axiom F1 0.842 (0.1s)
+11:50:36 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_VB   fold 1/5 | fit    28.0s | prob F1 0.991 AP 1.000 | axiom F1 1.000 (0.3s)
+11:50:38 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_VB   fold 1/5 | fit    18.2s | prob F1 0.980 AP 0.998 | axiom F1 0.838 (0.3s)
+11:50:50 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_VB   fold 2/5 | fit    13.9s | prob F1 0.988 AP 1.000 | axiom F1 1.000 (0.3s)
+11:51:01 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_VB   fold 2/5 | fit    22.7s | prob F1 0.979 AP 0.998 | axiom F1 0.844 (0.3s)
+11:51:13 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_VB   fold 3/5 | fit    22.5s | prob F1 0.992 AP 1.000 | axiom F1 1.000 (0.3s)
+11:51:27 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_VB   fold 3/5 | fit    25.4s | prob F1 0.979 AP 0.998 | axiom F1 0.837 (0.2s)
+11:51:35 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_VB   fold 4/5 | fit    20.7s | prob F1 0.988 AP 1.000 | axiom F1 1.000 (0.3s)
+11:51:44 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_VB   fold 4/5 | fit    17.1s | prob F1 0.981 AP 0.998 | axiom F1 0.839 (0.3s)
+11:51:56 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_VB   fold 5/5 | fit    20.7s | prob F1 0.990 AP 1.000 | axiom F1 1.000 (0.3s)
+11:52:05 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_VB   fold 5/5 | fit    20.3s | prob F1 0.978 AP 0.997 | axiom F1 0.842 (0.3s)
+11:52:07 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_EM   fold 1/5 | fit    11.0s | prob F1 0.986 AP 1.000 | axiom F1 0.965 (0.4s)
+11:52:15 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_EM   fold 2/5 | fit     7.0s | prob F1 0.986 AP 1.000 | axiom F1 0.965 (0.4s)
+11:52:15 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_EM   fold 1/5 | fit     9.4s | prob F1 0.978 AP 0.999 | axiom F1 0.940 (0.3s)
+11:52:21 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_EM   fold 2/5 | fit     5.8s | prob F1 0.981 AP 0.999 | axiom F1 0.954 (0.4s)
+11:52:25 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_EM   fold 3/5 | fit     9.9s | prob F1 0.997 AP 1.000 | axiom F1 0.963 (0.4s)
+11:52:31 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_EM   fold 3/5 | fit     9.1s | prob F1 0.978 AP 0.999 | axiom F1 0.958 (0.5s)
+11:52:36 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_EM   fold 4/5 | fit    10.0s | prob F1 0.986 AP 0.999 | axiom F1 0.961 (0.4s)
+11:52:42 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_EM   fold 4/5 | fit    10.2s | prob F1 0.980 AP 0.999 | axiom F1 0.958 (0.4s)
+11:52:46 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_EM   fold 5/5 | fit     9.9s | prob F1 0.986 AP 1.000 | axiom F1 0.962 (0.4s)
+11:52:48 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_GD   fold 1/5 | fit     1.4s | prob F1 0.805 AP 0.976 | axiom F1 0.906 (0.2s)
+11:52:50 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_GD   fold 2/5 | fit     1.5s | prob F1 0.810 AP 0.997 | axiom F1 0.912 (0.1s)
+11:52:50 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_EM   fold 5/5 | fit     7.6s | prob F1 0.978 AP 0.999 | axiom F1 0.955 (0.3s)
+11:52:51 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_GD   fold 3/5 | fit     1.3s | prob F1 0.965 AP 0.995 | axiom F1 0.908 (0.1s)
+11:52:51 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_GD   fold 1/5 | fit     1.3s | prob F1 0.854 AP 0.991 | axiom F1 0.838 (0.1s)
+11:52:53 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_GD   fold 4/5 | fit     1.3s | prob F1 0.816 AP 0.998 | axiom F1 0.908 (0.1s)
+11:52:53 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_GD   fold 2/5 | fit     1.3s | prob F1 0.859 AP 0.992 | axiom F1 0.844 (0.1s)
+11:52:54 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HB_GD   fold 5/5 | fit     1.2s | prob F1 0.815 AP 0.992 | axiom F1 0.905 (0.1s)
+11:52:54 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_GD   fold 3/5 | fit     1.3s | prob F1 0.855 AP 0.992 | axiom F1 0.837 (0.1s)
+11:52:54 INFO    experiment: [dbpedia_100k] Simple_Class_05 | Tree    fold 1/5 | fit     0.3s | prob F1 1.000 AP 1.000
+11:52:55 INFO    experiment: [dbpedia_100k] Simple_Class_05 | Tree    fold 2/5 | fit     0.3s | prob F1 1.000 AP 1.000
+11:52:55 INFO    experiment: [dbpedia_100k] Simple_Class_05 | Tree    fold 3/5 | fit     0.3s | prob F1 1.000 AP 1.000
+11:52:55 INFO    experiment: [dbpedia_100k] Simple_Class_05 | Tree    fold 4/5 | fit     0.3s | prob F1 1.000 AP 1.000
+11:52:56 INFO    experiment: [dbpedia_100k] Simple_Class_05 | Tree    fold 5/5 | fit     0.3s | prob F1 1.000 AP 1.000
+11:52:56 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_GD   fold 4/5 | fit     1.5s | prob F1 0.857 AP 0.992 | axiom F1 0.839 (0.1s)
+11:52:58 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HB_GD   fold 5/5 | fit     1.5s | prob F1 0.859 AP 0.991 | axiom F1 0.842 (0.1s)
+11:52:58 INFO    experiment: [dbpedia_100k] Simple_Class_06 | Tree    fold 1/5 | fit     0.2s | prob F1 0.859 AP 0.931
+11:52:58 INFO    experiment: [dbpedia_100k] Simple_Class_06 | Tree    fold 2/5 | fit     0.2s | prob F1 0.850 AP 0.929
+11:52:58 INFO    experiment: [dbpedia_100k] Simple_Class_06 | Tree    fold 3/5 | fit     0.2s | prob F1 0.856 AP 0.930
+11:52:59 INFO    experiment: [dbpedia_100k] Simple_Class_06 | Tree    fold 4/5 | fit     0.2s | prob F1 0.854 AP 0.930
+11:52:59 INFO    experiment: [dbpedia_100k] Simple_Class_06 | Tree    fold 5/5 | fit     0.2s | prob F1 0.856 AP 0.931
+11:53:24 INFO    experiment: [dbpedia_100k] Simple_Class_05 | LogReg  fold 1/5 | fit    28.2s | prob F1 1.000 AP 1.000
+11:53:28 INFO    experiment: [dbpedia_100k] Simple_Class_06 | LogReg  fold 1/5 | fit    28.9s | prob F1 1.000 AP 1.000
+11:53:52 INFO    experiment: [dbpedia_100k] Simple_Class_05 | LogReg  fold 2/5 | fit    28.3s | prob F1 1.000 AP 1.000
+11:53:57 INFO    experiment: [dbpedia_100k] Simple_Class_06 | LogReg  fold 2/5 | fit    28.9s | prob F1 1.000 AP 1.000
+11:54:20 INFO    experiment: [dbpedia_100k] Simple_Class_05 | LogReg  fold 3/5 | fit    27.6s | prob F1 1.000 AP 1.000
+11:54:21 INFO    experiment: [dbpedia_100k] Simple_Class_06 | LogReg  fold 3/5 | fit    24.5s | prob F1 1.000 AP 1.000
+11:54:50 INFO    experiment: [dbpedia_100k] Simple_Class_05 | LogReg  fold 4/5 | fit    30.1s | prob F1 1.000 AP 1.000
+11:54:52 INFO    experiment: [dbpedia_100k] Simple_Class_06 | LogReg  fold 4/5 | fit    30.6s | prob F1 1.000 AP 1.000
+11:55:16 INFO    experiment: [dbpedia_100k] Simple_Class_05 | LogReg  fold 5/5 | fit    26.2s | prob F1 1.000 AP 1.000
+11:55:19 INFO    experiment: [dbpedia_100k] Simple_Class_06 | LogReg  fold 5/5 | fit    26.8s | prob F1 1.000 AP 1.000
+11:55:39 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HLogReg fold 1/5 | fit    20.3s | prob F1 0.833 AP 0.905
+11:55:40 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HLogReg fold 1/5 | fit    23.5s | prob F1 0.727 AP 0.743
+11:55:59 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HLogReg fold 2/5 | fit    19.2s | prob F1 0.616 AP 0.709
+11:56:03 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HLogReg fold 2/5 | fit    24.0s | prob F1 0.839 AP 0.913
+11:56:20 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HLogReg fold 3/5 | fit    20.3s | prob F1 0.735 AP 0.751
+11:56:25 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HLogReg fold 3/5 | fit    21.9s | prob F1 0.833 AP 0.906
+11:56:41 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HLogReg fold 4/5 | fit    21.3s | prob F1 0.737 AP 0.751
+11:56:50 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HLogReg fold 4/5 | fit    24.5s | prob F1 0.834 AP 0.910
+11:57:05 INFO    experiment: [dbpedia_100k] Simple_Class_05 | HLogReg fold 5/5 | fit    23.1s | prob F1 0.732 AP 0.744
+11:57:05 INFO    experiment: [dbpedia_100k] Simple_Class_05: finished in 418s
+11:57:05 INFO    experiment: [dbpedia_100k] Simple_Class_07: started (96367 individuals, 256 features, 7586 positives)
+11:57:05 INFO    train_evaluate: [dbpedia_100k] Simple_Class_05 saved -- 5/20 targets done, 20 min elapsed, ~59 min left
+11:57:05 INFO    experiment: [dbpedia_100k] Simple_Class_07 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.732 AP 0.999 | axiom F1 0.732 (0.0s)
+11:57:05 INFO    experiment: [dbpedia_100k] Simple_Class_07 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.716 AP 1.000 | axiom F1 0.717 (0.0s)
+11:57:05 INFO    experiment: [dbpedia_100k] Simple_Class_07 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.724 AP 1.000 | axiom F1 0.724 (0.0s)
+11:57:05 INFO    experiment: [dbpedia_100k] Simple_Class_07 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.727 AP 1.000 | axiom F1 0.727 (0.0s)
+11:57:05 INFO    experiment: [dbpedia_100k] Simple_Class_07 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.713 AP 1.000 | axiom F1 0.714 (0.0s)
+11:57:12 INFO    experiment: [dbpedia_100k] Simple_Class_06 | HLogReg fold 5/5 | fit    22.0s | prob F1 0.838 AP 0.916
+11:57:12 INFO    experiment: [dbpedia_100k] Simple_Class_06: finished in 414s
+11:57:12 INFO    experiment: [dbpedia_100k] Simple_Class_08: started (96367 individuals, 256 features, 22477 positives)
+11:57:12 INFO    train_evaluate: [dbpedia_100k] Simple_Class_06 saved -- 6/20 targets done, 20 min elapsed, ~47 min left
+11:57:12 INFO    experiment: [dbpedia_100k] Simple_Class_08 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.989 AP 1.000 | axiom F1 0.859 (0.1s)
+11:57:12 INFO    experiment: [dbpedia_100k] Simple_Class_08 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.989 AP 1.000 | axiom F1 0.856 (0.1s)
+11:57:13 INFO    experiment: [dbpedia_100k] Simple_Class_08 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.989 AP 1.000 | axiom F1 0.860 (0.1s)
+11:57:13 INFO    experiment: [dbpedia_100k] Simple_Class_08 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.987 AP 1.000 | axiom F1 0.851 (0.1s)
+11:57:13 INFO    experiment: [dbpedia_100k] Simple_Class_08 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.989 AP 1.000 | axiom F1 0.858 (0.1s)
+11:57:25 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_VB   fold 1/5 | fit    11.6s | prob F1 0.979 AP 0.999 | axiom F1 0.859 (0.2s)
+11:57:25 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_VB   fold 1/5 | fit    19.4s | prob F1 0.730 AP 0.996 | axiom F1 0.732 (0.1s)
+11:57:44 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_VB   fold 2/5 | fit    18.2s | prob F1 0.983 AP 1.000 | axiom F1 0.856 (0.3s)
+11:57:46 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_VB   fold 2/5 | fit    21.1s | prob F1 0.721 AP 0.997 | axiom F1 0.717 (0.1s)
+11:57:58 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_VB   fold 3/5 | fit    14.1s | prob F1 0.979 AP 0.999 | axiom F1 0.860 (0.2s)
+11:58:05 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_VB   fold 3/5 | fit    18.3s | prob F1 0.723 AP 0.998 | axiom F1 0.724 (0.1s)
+11:58:13 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_VB   fold 4/5 | fit    14.9s | prob F1 0.981 AP 0.999 | axiom F1 0.851 (0.3s)
+11:58:25 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_VB   fold 4/5 | fit    19.9s | prob F1 0.730 AP 0.998 | axiom F1 0.727 (0.1s)
+11:58:28 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_VB   fold 5/5 | fit    14.0s | prob F1 0.982 AP 0.999 | axiom F1 0.858 (0.2s)
+11:58:35 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_EM   fold 1/5 | fit     6.6s | prob F1 0.999 AP 0.999 | axiom F1 0.864 (0.2s)
+11:58:41 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_VB   fold 5/5 | fit    15.6s | prob F1 0.714 AP 0.999 | axiom F1 0.714 (0.1s)
+11:58:42 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_EM   fold 2/5 | fit     6.9s | prob F1 0.999 AP 1.000 | axiom F1 0.856 (0.5s)
+11:58:48 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_EM   fold 3/5 | fit     5.7s | prob F1 0.998 AP 0.999 | axiom F1 0.868 (0.2s)
+11:58:52 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_EM   fold 1/5 | fit    10.2s | prob F1 0.735 AP 0.997 | axiom F1 0.756 (0.3s)
+11:58:57 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_EM   fold 4/5 | fit     8.0s | prob F1 0.998 AP 1.000 | axiom F1 0.867 (0.2s)
+11:59:00 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_EM   fold 2/5 | fit     8.4s | prob F1 0.725 AP 0.999 | axiom F1 0.732 (0.3s)
+11:59:07 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_EM   fold 3/5 | fit     6.0s | prob F1 0.747 AP 0.999 | axiom F1 0.724 (0.2s)
+11:59:08 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_EM   fold 5/5 | fit    11.0s | prob F1 0.998 AP 1.000 | axiom F1 0.858 (0.5s)
+11:59:10 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_GD   fold 1/5 | fit     1.6s | prob F1 0.956 AP 0.999 | axiom F1 0.859 (0.1s)
+11:59:12 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_GD   fold 2/5 | fit     1.6s | prob F1 0.966 AP 0.999 | axiom F1 0.856 (0.1s)
+11:59:14 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_GD   fold 3/5 | fit     1.9s | prob F1 0.945 AP 0.999 | axiom F1 0.860 (0.1s)
+11:59:15 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_EM   fold 4/5 | fit     7.5s | prob F1 0.744 AP 1.000 | axiom F1 0.716 (0.2s)
+11:59:16 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_GD   fold 4/5 | fit     1.8s | prob F1 0.954 AP 0.999 | axiom F1 0.851 (0.1s)
+11:59:18 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HB_GD   fold 5/5 | fit     1.9s | prob F1 0.959 AP 0.999 | axiom F1 0.858 (0.1s)
+11:59:19 INFO    experiment: [dbpedia_100k] Simple_Class_08 | Tree    fold 1/5 | fit     0.2s | prob F1 0.928 AP 0.946
+11:59:19 INFO    experiment: [dbpedia_100k] Simple_Class_08 | Tree    fold 2/5 | fit     0.2s | prob F1 0.925 AP 0.944
+11:59:19 INFO    experiment: [dbpedia_100k] Simple_Class_08 | Tree    fold 3/5 | fit     0.2s | prob F1 0.928 AP 0.947
+11:59:19 INFO    experiment: [dbpedia_100k] Simple_Class_08 | Tree    fold 4/5 | fit     0.2s | prob F1 0.925 AP 0.945
+11:59:20 INFO    experiment: [dbpedia_100k] Simple_Class_08 | Tree    fold 5/5 | fit     0.2s | prob F1 0.927 AP 0.945
+11:59:22 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_EM   fold 5/5 | fit     7.2s | prob F1 0.736 AP 1.000 | axiom F1 0.722 (0.3s)
+11:59:25 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_GD   fold 1/5 | fit     2.2s | prob F1 0.727 AP 0.990 | axiom F1 0.732 (0.1s)
+11:59:28 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_GD   fold 2/5 | fit     3.0s | prob F1 0.703 AP 0.990 | axiom F1 0.717 (0.1s)
+11:59:30 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_GD   fold 3/5 | fit     2.0s | prob F1 0.720 AP 0.988 | axiom F1 0.724 (0.0s)
+11:59:32 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_GD   fold 4/5 | fit     1.9s | prob F1 0.725 AP 0.992 | axiom F1 0.727 (0.0s)
+11:59:35 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HB_GD   fold 5/5 | fit     2.2s | prob F1 0.704 AP 0.984 | axiom F1 0.714 (0.1s)
+11:59:35 INFO    experiment: [dbpedia_100k] Simple_Class_07 | Tree    fold 1/5 | fit     0.3s | prob F1 1.000 AP 1.000
+11:59:36 INFO    experiment: [dbpedia_100k] Simple_Class_07 | Tree    fold 2/5 | fit     0.2s | prob F1 1.000 AP 1.000
+11:59:36 INFO    experiment: [dbpedia_100k] Simple_Class_07 | Tree    fold 3/5 | fit     0.2s | prob F1 1.000 AP 1.000
+11:59:36 INFO    experiment: [dbpedia_100k] Simple_Class_07 | Tree    fold 4/5 | fit     0.2s | prob F1 1.000 AP 1.000
+11:59:36 INFO    experiment: [dbpedia_100k] Simple_Class_07 | Tree    fold 5/5 | fit     0.3s | prob F1 1.000 AP 1.000
+11:59:53 INFO    experiment: [dbpedia_100k] Simple_Class_08 | LogReg  fold 1/5 | fit    32.9s | prob F1 1.000 AP 1.000
+12:00:04 INFO    experiment: [dbpedia_100k] Simple_Class_07 | LogReg  fold 1/5 | fit    27.2s | prob F1 1.000 AP 1.000
+12:00:21 INFO    experiment: [dbpedia_100k] Simple_Class_08 | LogReg  fold 2/5 | fit    28.2s | prob F1 1.000 AP 1.000
+12:00:30 INFO    experiment: [dbpedia_100k] Simple_Class_07 | LogReg  fold 2/5 | fit    26.4s | prob F1 1.000 AP 1.000
+12:00:48 INFO    experiment: [dbpedia_100k] Simple_Class_08 | LogReg  fold 3/5 | fit    27.0s | prob F1 1.000 AP 1.000
+12:00:55 INFO    experiment: [dbpedia_100k] Simple_Class_07 | LogReg  fold 3/5 | fit    25.1s | prob F1 1.000 AP 1.000
+12:01:12 INFO    experiment: [dbpedia_100k] Simple_Class_07 | LogReg  fold 4/5 | fit    16.9s | prob F1 1.000 AP 1.000
+12:01:14 INFO    experiment: [dbpedia_100k] Simple_Class_08 | LogReg  fold 4/5 | fit    25.9s | prob F1 1.000 AP 1.000
+12:01:36 INFO    experiment: [dbpedia_100k] Simple_Class_07 | LogReg  fold 5/5 | fit    24.0s | prob F1 1.000 AP 1.000
+12:01:40 INFO    experiment: [dbpedia_100k] Simple_Class_08 | LogReg  fold 5/5 | fit    25.9s | prob F1 1.000 AP 1.000
+12:01:55 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HLogReg fold 1/5 | fit    18.3s | prob F1 0.000 AP 0.826
+12:02:05 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HLogReg fold 1/5 | fit    25.2s | prob F1 0.000 AP 0.382
+12:02:19 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HLogReg fold 2/5 | fit    24.0s | prob F1 0.000 AP 0.792
+12:02:28 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HLogReg fold 2/5 | fit    22.2s | prob F1 0.000 AP 0.377
+12:02:40 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HLogReg fold 3/5 | fit    20.6s | prob F1 0.000 AP 0.855
+12:02:53 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HLogReg fold 3/5 | fit    25.5s | prob F1 0.755 AP 0.884
+12:02:57 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HLogReg fold 4/5 | fit    17.1s | prob F1 0.000 AP 0.814
+12:03:13 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HLogReg fold 4/5 | fit    19.2s | prob F1 0.750 AP 0.894
+12:03:22 INFO    experiment: [dbpedia_100k] Simple_Class_07 | HLogReg fold 5/5 | fit    25.1s | prob F1 0.000 AP 0.809
+12:03:22 INFO    experiment: [dbpedia_100k] Simple_Class_07: finished in 378s
+12:03:22 INFO    experiment: [dbpedia_100k] Simple_Class_09: started (96367 individuals, 256 features, 46539 positives)
+12:03:22 INFO    train_evaluate: [dbpedia_100k] Simple_Class_07 saved -- 7/20 targets done, 26 min elapsed, ~48 min left
+12:03:22 INFO    experiment: [dbpedia_100k] Simple_Class_09 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.996 AP 1.000 | axiom F1 0.925 (0.1s)
+12:03:23 INFO    experiment: [dbpedia_100k] Simple_Class_09 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.996 AP 1.000 | axiom F1 0.922 (0.1s)
+12:03:23 INFO    experiment: [dbpedia_100k] Simple_Class_09 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.995 AP 1.000 | axiom F1 0.927 (0.1s)
+12:03:23 INFO    experiment: [dbpedia_100k] Simple_Class_09 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.995 AP 1.000 | axiom F1 0.924 (0.1s)
+12:03:23 INFO    experiment: [dbpedia_100k] Simple_Class_09 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.995 AP 1.000 | axiom F1 0.923 (0.1s)
+12:03:32 INFO    experiment: [dbpedia_100k] Simple_Class_08 | HLogReg fold 5/5 | fit    19.2s | prob F1 0.000 AP 0.377
+12:03:32 INFO    experiment: [dbpedia_100k] Simple_Class_08: finished in 380s
+12:03:32 INFO    experiment: [dbpedia_100k] Simple_Class_10: started (96367 individuals, 256 features, 14397 positives)
+12:03:32 INFO    train_evaluate: [dbpedia_100k] Simple_Class_08 saved -- 8/20 targets done, 26 min elapsed, ~39 min left
+12:03:32 INFO    experiment: [dbpedia_100k] Simple_Class_10 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.962 AP 1.000 | axiom F1 0.158 (0.1s)
+12:03:32 INFO    experiment: [dbpedia_100k] Simple_Class_10 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.960 AP 0.999 | axiom F1 0.141 (0.0s)
+12:03:32 INFO    experiment: [dbpedia_100k] Simple_Class_10 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.964 AP 0.999 | axiom F1 0.136 (0.0s)
+12:03:33 INFO    experiment: [dbpedia_100k] Simple_Class_10 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.959 AP 0.999 | axiom F1 0.216 (0.0s)
+12:03:33 INFO    experiment: [dbpedia_100k] Simple_Class_10 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.966 AP 0.999 | axiom F1 0.218 (0.0s)
+12:03:45 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_VB   fold 1/5 | fit    21.2s | prob F1 0.999 AP 1.000 | axiom F1 0.990 (0.3s)
+12:03:50 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_VB   fold 1/5 | fit    16.8s | prob F1 0.919 AP 0.980 | axiom F1 0.975 (0.4s)
+12:04:03 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_VB   fold 2/5 | fit    17.8s | prob F1 0.999 AP 1.000 | axiom F1 0.990 (0.5s)
+12:04:06 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_VB   fold 2/5 | fit    15.4s | prob F1 0.926 AP 0.982 | axiom F1 0.969 (0.4s)
+12:04:19 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_VB   fold 3/5 | fit    14.8s | prob F1 0.999 AP 1.000 | axiom F1 0.992 (0.3s)
+12:04:23 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_VB   fold 3/5 | fit    16.3s | prob F1 0.926 AP 0.983 | axiom F1 0.969 (0.4s)
+12:04:33 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_VB   fold 4/5 | fit    14.1s | prob F1 0.999 AP 1.000 | axiom F1 0.992 (0.2s)
+12:04:42 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_VB   fold 4/5 | fit    17.8s | prob F1 0.922 AP 0.984 | axiom F1 0.970 (0.4s)
+12:04:52 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_VB   fold 5/5 | fit    18.8s | prob F1 1.000 AP 1.000 | axiom F1 0.990 (0.3s)
+12:04:56 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_VB   fold 5/5 | fit    13.9s | prob F1 0.919 AP 0.981 | axiom F1 0.970 (0.5s)
+12:05:03 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_EM   fold 1/5 | fit     9.7s | prob F1 0.999 AP 1.000 | axiom F1 0.990 (0.4s)
+12:05:11 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_EM   fold 1/5 | fit    14.1s | prob F1 0.964 AP 0.990 | axiom F1 0.975 (0.5s)
+12:05:14 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_EM   fold 2/5 | fit    10.7s | prob F1 0.999 AP 1.000 | axiom F1 0.990 (0.4s)
+12:05:22 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_EM   fold 2/5 | fit    10.9s | prob F1 0.959 AP 0.990 | axiom F1 0.969 (0.4s)
+12:05:26 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_EM   fold 3/5 | fit    11.2s | prob F1 0.999 AP 1.000 | axiom F1 0.992 (0.4s)
+12:05:33 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_EM   fold 3/5 | fit    10.4s | prob F1 0.968 AP 0.991 | axiom F1 0.878 (0.4s)
+12:05:35 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_EM   fold 4/5 | fit     9.2s | prob F1 0.999 AP 1.000 | axiom F1 0.992 (0.4s)
+12:05:44 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_EM   fold 4/5 | fit     9.8s | prob F1 0.967 AP 0.993 | axiom F1 0.970 (0.4s)
+12:05:47 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_EM   fold 5/5 | fit    11.0s | prob F1 1.000 AP 1.000 | axiom F1 0.990 (0.3s)
+12:05:49 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_GD   fold 1/5 | fit     1.9s | prob F1 0.993 AP 1.000 | axiom F1 0.936 (0.1s)
+12:05:51 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_GD   fold 2/5 | fit     1.8s | prob F1 0.998 AP 1.000 | axiom F1 0.932 (0.1s)
+12:05:53 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_GD   fold 3/5 | fit     1.8s | prob F1 0.998 AP 1.000 | axiom F1 0.935 (0.1s)
+12:05:55 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_GD   fold 4/5 | fit     1.6s | prob F1 0.998 AP 1.000 | axiom F1 0.931 (0.1s)
+12:05:55 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_EM   fold 5/5 | fit    11.1s | prob F1 0.961 AP 0.990 | axiom F1 0.970 (0.4s)
+12:05:57 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HB_GD   fold 5/5 | fit     1.6s | prob F1 0.998 AP 1.000 | axiom F1 0.923 (0.1s)
+12:05:57 INFO    experiment: [dbpedia_100k] Simple_Class_09 | Tree    fold 1/5 | fit     0.2s | prob F1 1.000 AP 1.000
+12:05:57 INFO    experiment: [dbpedia_100k] Simple_Class_09 | Tree    fold 2/5 | fit     0.2s | prob F1 1.000 AP 1.000
+12:05:57 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_GD   fold 1/5 | fit     2.0s | prob F1 0.879 AP 0.951 | axiom F1 0.856 (0.1s)
+12:05:58 INFO    experiment: [dbpedia_100k] Simple_Class_09 | Tree    fold 3/5 | fit     0.2s | prob F1 1.000 AP 1.000
+12:05:58 INFO    experiment: [dbpedia_100k] Simple_Class_09 | Tree    fold 4/5 | fit     0.2s | prob F1 1.000 AP 1.000
+12:05:58 INFO    experiment: [dbpedia_100k] Simple_Class_09 | Tree    fold 5/5 | fit     0.2s | prob F1 1.000 AP 1.000
+12:05:59 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_GD   fold 2/5 | fit     1.4s | prob F1 0.663 AP 0.947 | axiom F1 0.784 (0.1s)
+12:06:01 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_GD   fold 3/5 | fit     1.7s | prob F1 0.820 AP 0.939 | axiom F1 0.136 (0.0s)
+12:06:03 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_GD   fold 4/5 | fit     1.8s | prob F1 0.707 AP 0.931 | axiom F1 0.776 (0.1s)
+12:06:05 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HB_GD   fold 5/5 | fit     1.4s | prob F1 0.838 AP 0.947 | axiom F1 0.218 (0.0s)
+12:06:05 INFO    experiment: [dbpedia_100k] Simple_Class_10 | Tree    fold 1/5 | fit     0.3s | prob F1 0.975 AP 0.959
+12:06:05 INFO    experiment: [dbpedia_100k] Simple_Class_10 | Tree    fold 2/5 | fit     0.3s | prob F1 0.969 AP 0.949
+12:06:06 INFO    experiment: [dbpedia_100k] Simple_Class_10 | Tree    fold 3/5 | fit     0.3s | prob F1 0.969 AP 0.949
+12:06:06 INFO    experiment: [dbpedia_100k] Simple_Class_10 | Tree    fold 4/5 | fit     0.3s | prob F1 0.970 AP 0.950
+12:06:06 INFO    experiment: [dbpedia_100k] Simple_Class_10 | Tree    fold 5/5 | fit     0.3s | prob F1 0.970 AP 0.951
+12:06:26 INFO    experiment: [dbpedia_100k] Simple_Class_09 | LogReg  fold 1/5 | fit    27.6s | prob F1 1.000 AP 1.000
+12:06:34 INFO    experiment: [dbpedia_100k] Simple_Class_10 | LogReg  fold 1/5 | fit    27.3s | prob F1 1.000 AP 1.000
+12:06:52 INFO    experiment: [dbpedia_100k] Simple_Class_09 | LogReg  fold 2/5 | fit    26.4s | prob F1 1.000 AP 1.000
+12:07:00 INFO    experiment: [dbpedia_100k] Simple_Class_10 | LogReg  fold 2/5 | fit    26.5s | prob F1 1.000 AP 1.000
+12:07:17 INFO    experiment: [dbpedia_100k] Simple_Class_10 | LogReg  fold 3/5 | fit    17.1s | prob F1 1.000 AP 1.000
+12:07:18 INFO    experiment: [dbpedia_100k] Simple_Class_09 | LogReg  fold 3/5 | fit    25.8s | prob F1 1.000 AP 1.000
+12:07:43 INFO    experiment: [dbpedia_100k] Simple_Class_10 | LogReg  fold 4/5 | fit    25.9s | prob F1 1.000 AP 1.000
+12:07:44 INFO    experiment: [dbpedia_100k] Simple_Class_09 | LogReg  fold 4/5 | fit    25.5s | prob F1 1.000 AP 1.000
+12:08:09 INFO    experiment: [dbpedia_100k] Simple_Class_09 | LogReg  fold 5/5 | fit    25.5s | prob F1 1.000 AP 1.000
+12:08:09 INFO    experiment: [dbpedia_100k] Simple_Class_10 | LogReg  fold 5/5 | fit    25.8s | prob F1 1.000 AP 1.000
+12:08:30 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HLogReg fold 1/5 | fit    20.4s | prob F1 0.992 AP 0.998
+12:08:31 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HLogReg fold 1/5 | fit    21.3s | prob F1 0.565 AP 0.631
+12:08:48 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HLogReg fold 2/5 | fit    18.1s | prob F1 0.991 AP 0.998
+12:08:49 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HLogReg fold 2/5 | fit    18.6s | prob F1 0.576 AP 0.633
+12:09:09 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HLogReg fold 3/5 | fit    21.0s | prob F1 0.993 AP 0.998
+12:09:09 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HLogReg fold 3/5 | fit    19.8s | prob F1 0.555 AP 0.625
+12:09:28 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HLogReg fold 4/5 | fit    18.9s | prob F1 0.992 AP 0.998
+12:09:34 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HLogReg fold 4/5 | fit    24.9s | prob F1 0.580 AP 0.636
+12:09:50 INFO    experiment: [dbpedia_100k] Simple_Class_09 | HLogReg fold 5/5 | fit    21.7s | prob F1 0.992 AP 0.998
+12:09:50 INFO    experiment: [dbpedia_100k] Simple_Class_09: finished in 388s
+12:09:50 INFO    experiment: [dbpedia_100k] Hard_Class_01: started (96367 individuals, 256 features, 12788 positives)
+12:09:50 INFO    train_evaluate: [dbpedia_100k] Simple_Class_09 saved -- 9/20 targets done, 33 min elapsed, ~40 min left
+12:09:50 INFO    experiment: [dbpedia_100k] Hard_Class_01 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.611 AP 0.805 | axiom F1 0.843 (0.1s)
+12:09:50 INFO    experiment: [dbpedia_100k] Hard_Class_01 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.612 AP 0.814 | axiom F1 0.837 (0.1s)
+12:09:51 INFO    experiment: [dbpedia_100k] Hard_Class_01 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.614 AP 0.815 | axiom F1 0.839 (0.1s)
+12:09:51 INFO    experiment: [dbpedia_100k] Hard_Class_01 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.614 AP 0.813 | axiom F1 0.841 (0.1s)
+12:09:51 INFO    experiment: [dbpedia_100k] Hard_Class_01 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.608 AP 0.801 | axiom F1 0.831 (0.1s)
+12:09:55 INFO    experiment: [dbpedia_100k] Simple_Class_10 | HLogReg fold 5/5 | fit    20.3s | prob F1 0.574 AP 0.613
+12:09:55 INFO    experiment: [dbpedia_100k] Simple_Class_10: finished in 383s
+12:09:55 INFO    experiment: [dbpedia_100k] Hard_Class_02: started (96367 individuals, 256 features, 24572 positives)
+12:09:55 INFO    train_evaluate: [dbpedia_100k] Simple_Class_10 saved -- 10/20 targets done, 33 min elapsed, ~33 min left
+12:09:55 INFO    experiment: [dbpedia_100k] Hard_Class_02 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.797 AP 0.916 | axiom F1 0.844 (0.0s)
+12:09:55 INFO    experiment: [dbpedia_100k] Hard_Class_02 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.794 AP 0.914 | axiom F1 0.847 (0.0s)
+12:09:55 INFO    experiment: [dbpedia_100k] Hard_Class_02 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.797 AP 0.915 | axiom F1 0.841 (0.0s)
+12:09:56 INFO    experiment: [dbpedia_100k] Hard_Class_02 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.789 AP 0.916 | axiom F1 0.842 (0.1s)
+12:09:56 INFO    experiment: [dbpedia_100k] Hard_Class_02 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.800 AP 0.919 | axiom F1 0.851 (0.0s)
+12:10:07 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_VB   fold 1/5 | fit    16.1s | prob F1 0.883 AP 0.996 | axiom F1 0.952 (0.1s)
+12:10:20 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_VB   fold 1/5 | fit    23.6s | prob F1 0.961 AP 0.988 | axiom F1 0.982 (0.1s)
+12:10:27 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_VB   fold 2/5 | fit    19.1s | prob F1 0.892 AP 0.997 | axiom F1 0.958 (0.1s)
+12:10:41 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_VB   fold 2/5 | fit    21.4s | prob F1 0.958 AP 0.986 | axiom F1 0.983 (0.1s)
+12:10:48 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_VB   fold 3/5 | fit    21.1s | prob F1 0.946 AP 0.997 | axiom F1 0.961 (0.1s)
+12:11:02 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_VB   fold 3/5 | fit    20.1s | prob F1 0.952 AP 0.988 | axiom F1 0.992 (0.2s)
+12:11:08 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_VB   fold 4/5 | fit    20.2s | prob F1 0.930 AP 0.997 | axiom F1 0.957 (0.1s)
+12:11:20 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_VB   fold 4/5 | fit    17.8s | prob F1 0.957 AP 0.988 | axiom F1 0.983 (0.1s)
+12:11:25 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_VB   fold 5/5 | fit    16.9s | prob F1 0.897 AP 0.997 | axiom F1 0.961 (0.1s)
+12:11:35 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_EM   fold 1/5 | fit     9.0s | prob F1 0.975 AP 0.999 | axiom F1 0.952 (0.1s)
+12:11:39 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_EM   fold 2/5 | fit     4.3s | prob F1 0.981 AP 1.000 | axiom F1 0.958 (0.1s)
+12:11:39 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_VB   fold 5/5 | fit    19.3s | prob F1 0.965 AP 0.987 | axiom F1 0.991 (0.2s)
+12:11:45 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_EM   fold 3/5 | fit     5.0s | prob F1 0.981 AP 0.999 | axiom F1 0.961 (0.2s)
+12:11:51 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_EM   fold 1/5 | fit    11.4s | prob F1 0.962 AP 0.990 | axiom F1 0.991 (0.3s)
+12:11:55 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_EM   fold 4/5 | fit    10.5s | prob F1 0.979 AP 0.999 | axiom F1 0.957 (0.1s)
+12:12:00 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_EM   fold 2/5 | fit     8.4s | prob F1 0.957 AP 0.989 | axiom F1 0.990 (0.3s)
+12:12:02 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_EM   fold 5/5 | fit     6.8s | prob F1 0.981 AP 1.000 | axiom F1 0.961 (0.1s)
+12:12:05 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_GD   fold 1/5 | fit     1.9s | prob F1 0.685 AP 0.955 | axiom F1 0.952 (0.1s)
+12:12:06 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_GD   fold 2/5 | fit     1.7s | prob F1 0.825 AP 0.989 | axiom F1 0.988 (0.1s)
+12:12:08 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_GD   fold 3/5 | fit     1.6s | prob F1 0.690 AP 0.967 | axiom F1 0.961 (0.1s)
+12:12:10 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_EM   fold 3/5 | fit     9.4s | prob F1 0.959 AP 0.988 | axiom F1 0.992 (0.2s)
+12:12:11 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_GD   fold 4/5 | fit     1.9s | prob F1 0.687 AP 0.959 | axiom F1 0.957 (0.1s)
+12:12:13 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HB_GD   fold 5/5 | fit     1.9s | prob F1 0.791 AP 0.980 | axiom F1 0.961 (0.1s)
+12:12:13 INFO    experiment: [dbpedia_100k] Hard_Class_01 | Tree    fold 1/5 | fit     0.3s | prob F1 0.965 AP 0.982
+12:12:13 INFO    experiment: [dbpedia_100k] Hard_Class_01 | Tree    fold 2/5 | fit     0.3s | prob F1 0.969 AP 0.983
+12:12:14 INFO    experiment: [dbpedia_100k] Hard_Class_01 | Tree    fold 3/5 | fit     0.3s | prob F1 0.963 AP 0.980
+12:12:14 INFO    experiment: [dbpedia_100k] Hard_Class_01 | Tree    fold 4/5 | fit     0.3s | prob F1 0.967 AP 0.982
+12:12:14 INFO    experiment: [dbpedia_100k] Hard_Class_01 | Tree    fold 5/5 | fit     0.3s | prob F1 0.967 AP 0.982
+12:12:18 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_EM   fold 4/5 | fit     8.0s | prob F1 0.957 AP 0.989 | axiom F1 0.991 (0.3s)
+12:12:25 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_EM   fold 5/5 | fit     6.3s | prob F1 0.970 AP 0.991 | axiom F1 0.991 (0.2s)
+12:12:27 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_GD   fold 1/5 | fit     1.8s | prob F1 0.956 AP 0.980 | axiom F1 0.991 (0.1s)
+12:12:29 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_GD   fold 2/5 | fit     1.8s | prob F1 0.915 AP 0.996 | axiom F1 0.990 (0.1s)
+12:12:31 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_GD   fold 3/5 | fit     1.5s | prob F1 0.954 AP 0.978 | axiom F1 0.992 (0.1s)
+12:12:33 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_GD   fold 4/5 | fit     1.8s | prob F1 0.950 AP 0.978 | axiom F1 0.991 (0.1s)
+12:12:34 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HB_GD   fold 5/5 | fit     1.4s | prob F1 0.915 AP 0.996 | axiom F1 0.991 (0.1s)
+12:12:35 INFO    experiment: [dbpedia_100k] Hard_Class_02 | Tree    fold 1/5 | fit     0.2s | prob F1 0.962 AP 0.980
+12:12:35 INFO    experiment: [dbpedia_100k] Hard_Class_02 | Tree    fold 2/5 | fit     0.2s | prob F1 0.961 AP 0.980
+12:12:35 INFO    experiment: [dbpedia_100k] Hard_Class_02 | Tree    fold 3/5 | fit     0.2s | prob F1 0.959 AP 0.978
+12:12:35 INFO    experiment: [dbpedia_100k] Hard_Class_02 | Tree    fold 4/5 | fit     0.2s | prob F1 0.962 AP 0.980
+12:12:36 INFO    experiment: [dbpedia_100k] Hard_Class_02 | Tree    fold 5/5 | fit     0.2s | prob F1 0.961 AP 0.980
+12:12:43 INFO    experiment: [dbpedia_100k] Hard_Class_01 | LogReg  fold 1/5 | fit    28.9s | prob F1 1.000 AP 1.000
+12:13:05 INFO    experiment: [dbpedia_100k] Hard_Class_02 | LogReg  fold 1/5 | fit    29.1s | prob F1 1.000 AP 0.999
+12:13:11 INFO    experiment: [dbpedia_100k] Hard_Class_01 | LogReg  fold 2/5 | fit    27.3s | prob F1 1.000 AP 1.000
+12:13:34 INFO    experiment: [dbpedia_100k] Hard_Class_02 | LogReg  fold 2/5 | fit    28.7s | prob F1 1.000 AP 1.000
+12:13:37 INFO    experiment: [dbpedia_100k] Hard_Class_01 | LogReg  fold 3/5 | fit    26.6s | prob F1 1.000 AP 1.000
+12:14:01 INFO    experiment: [dbpedia_100k] Hard_Class_02 | LogReg  fold 3/5 | fit    27.5s | prob F1 1.000 AP 1.000
+12:14:03 INFO    experiment: [dbpedia_100k] Hard_Class_01 | LogReg  fold 4/5 | fit    26.1s | prob F1 1.000 AP 1.000
+12:14:28 INFO    experiment: [dbpedia_100k] Hard_Class_02 | LogReg  fold 4/5 | fit    27.0s | prob F1 1.000 AP 1.000
+12:14:29 INFO    experiment: [dbpedia_100k] Hard_Class_01 | LogReg  fold 5/5 | fit    25.8s | prob F1 1.000 AP 1.000
+12:14:47 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HLogReg fold 1/5 | fit    17.1s | prob F1 0.000 AP 0.266
+12:14:57 INFO    experiment: [dbpedia_100k] Hard_Class_02 | LogReg  fold 5/5 | fit    28.8s | prob F1 1.000 AP 0.998
+12:15:04 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HLogReg fold 2/5 | fit    17.1s | prob F1 0.000 AP 0.273
+12:15:21 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HLogReg fold 1/5 | fit    23.5s | prob F1 0.777 AP 0.853
+12:15:25 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HLogReg fold 3/5 | fit    21.3s | prob F1 0.000 AP 0.565
+12:15:39 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HLogReg fold 2/5 | fit    18.2s | prob F1 0.781 AP 0.756
+12:15:43 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HLogReg fold 4/5 | fit    18.1s | prob F1 0.000 AP 0.273
+12:16:02 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HLogReg fold 3/5 | fit    22.3s | prob F1 0.773 AP 0.844
+12:16:05 INFO    experiment: [dbpedia_100k] Hard_Class_01 | HLogReg fold 5/5 | fit    21.7s | prob F1 0.000 AP 0.270
+12:16:05 INFO    experiment: [dbpedia_100k] Hard_Class_01: finished in 375s
+12:16:05 INFO    experiment: [dbpedia_100k] Hard_Class_03: started (96367 individuals, 256 features, 34258 positives)
+12:16:05 INFO    train_evaluate: [dbpedia_100k] Hard_Class_01 saved -- 11/20 targets done, 39 min elapsed, ~32 min left
+12:16:06 INFO    experiment: [dbpedia_100k] Hard_Class_03 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.857 AP 0.940 | axiom F1 0.684 (0.1s)
+12:16:06 INFO    experiment: [dbpedia_100k] Hard_Class_03 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.853 AP 0.939 | axiom F1 0.687 (0.1s)
+12:16:06 INFO    experiment: [dbpedia_100k] Hard_Class_03 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.854 AP 0.936 | axiom F1 0.687 (0.1s)
+12:16:06 INFO    experiment: [dbpedia_100k] Hard_Class_03 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.856 AP 0.940 | axiom F1 0.692 (0.1s)
+12:16:06 INFO    experiment: [dbpedia_100k] Hard_Class_03 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.855 AP 0.943 | axiom F1 0.691 (0.1s)
+12:16:21 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_VB   fold 1/5 | fit    14.3s | prob F1 0.970 AP 0.992 | axiom F1 0.998 (0.3s)
+12:16:32 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HLogReg fold 4/5 | fit    29.9s | prob F1 0.775 AP 0.764
+12:16:36 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_VB   fold 2/5 | fit    13.9s | prob F1 0.971 AP 0.993 | axiom F1 0.998 (0.3s)
+12:16:49 INFO    experiment: [dbpedia_100k] Hard_Class_02 | HLogReg fold 5/5 | fit    16.9s | prob F1 0.788 AP 0.772
+12:16:49 INFO    experiment: [dbpedia_100k] Hard_Class_02: finished in 414s
+12:16:49 INFO    experiment: [dbpedia_100k] Hard_Class_04: started (96367 individuals, 256 features, 13392 positives)
+12:16:49 INFO    train_evaluate: [dbpedia_100k] Hard_Class_02 saved -- 12/20 targets done, 40 min elapsed, ~26 min left
+12:16:49 INFO    experiment: [dbpedia_100k] Hard_Class_04 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.915 AP 0.988 | axiom F1 0.913 (0.1s)
+12:16:49 INFO    experiment: [dbpedia_100k] Hard_Class_04 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.914 AP 0.990 | axiom F1 0.915 (0.1s)
+12:16:49 INFO    experiment: [dbpedia_100k] Hard_Class_04 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.916 AP 0.989 | axiom F1 0.919 (0.1s)
+12:16:49 INFO    experiment: [dbpedia_100k] Hard_Class_04 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.918 AP 0.988 | axiom F1 0.917 (0.1s)
+12:16:50 INFO    experiment: [dbpedia_100k] Hard_Class_04 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.920 AP 0.990 | axiom F1 0.918 (0.1s)
+12:16:52 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_VB   fold 3/5 | fit    16.3s | prob F1 0.969 AP 0.993 | axiom F1 0.998 (0.3s)
+12:17:06 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_VB   fold 1/5 | fit    16.3s | prob F1 0.924 AP 0.988 | axiom F1 0.985 (0.1s)
+12:17:12 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_VB   fold 4/5 | fit    19.5s | prob F1 0.971 AP 0.994 | axiom F1 0.998 (0.3s)
+12:17:27 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_VB   fold 2/5 | fit    20.3s | prob F1 0.923 AP 0.987 | axiom F1 0.988 (0.1s)
+12:17:30 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_VB   fold 5/5 | fit    17.3s | prob F1 0.972 AP 0.991 | axiom F1 0.998 (0.3s)
+12:17:40 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_EM   fold 1/5 | fit     9.1s | prob F1 0.988 AP 0.998 | axiom F1 0.993 (0.4s)
+12:17:44 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_VB   fold 3/5 | fit    17.3s | prob F1 0.920 AP 0.991 | axiom F1 0.988 (0.1s)
+12:17:50 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_EM   fold 2/5 | fit    10.0s | prob F1 0.988 AP 0.998 | axiom F1 0.994 (0.4s)
+12:18:01 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_EM   fold 3/5 | fit     9.7s | prob F1 0.988 AP 0.998 | axiom F1 0.994 (0.4s)
+12:18:02 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_VB   fold 4/5 | fit    17.2s | prob F1 0.923 AP 0.987 | axiom F1 0.987 (0.1s)
+12:18:09 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_EM   fold 4/5 | fit     8.1s | prob F1 0.989 AP 0.998 | axiom F1 0.994 (0.3s)
+12:18:20 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_VB   fold 5/5 | fit    17.8s | prob F1 0.924 AP 0.988 | axiom F1 0.989 (0.1s)
+12:18:21 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_EM   fold 5/5 | fit    11.5s | prob F1 0.990 AP 0.997 | axiom F1 0.994 (0.4s)
+12:18:24 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_GD   fold 1/5 | fit     1.9s | prob F1 0.890 AP 0.981 | axiom F1 0.990 (0.2s)
+12:18:26 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_GD   fold 2/5 | fit     1.9s | prob F1 0.947 AP 0.994 | axiom F1 0.991 (0.1s)
+12:18:27 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_GD   fold 3/5 | fit     1.5s | prob F1 0.882 AP 0.980 | axiom F1 0.991 (0.1s)
+12:18:29 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_GD   fold 4/5 | fit     1.7s | prob F1 0.952 AP 0.994 | axiom F1 0.991 (0.2s)
+12:18:30 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_EM   fold 1/5 | fit    10.2s | prob F1 0.984 AP 0.998 | axiom F1 0.985 (0.1s)
+12:18:31 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HB_GD   fold 5/5 | fit     1.4s | prob F1 0.948 AP 0.994 | axiom F1 0.991 (0.1s)
+12:18:32 INFO    experiment: [dbpedia_100k] Hard_Class_03 | Tree    fold 1/5 | fit     0.3s | prob F1 0.939 AP 0.956
+12:18:32 INFO    experiment: [dbpedia_100k] Hard_Class_03 | Tree    fold 2/5 | fit     0.3s | prob F1 0.939 AP 0.958
+12:18:32 INFO    experiment: [dbpedia_100k] Hard_Class_03 | Tree    fold 3/5 | fit     0.3s | prob F1 0.940 AP 0.958
+12:18:33 INFO    experiment: [dbpedia_100k] Hard_Class_03 | Tree    fold 4/5 | fit     0.3s | prob F1 0.941 AP 0.959
+12:18:33 INFO    experiment: [dbpedia_100k] Hard_Class_03 | Tree    fold 5/5 | fit     0.3s | prob F1 0.938 AP 0.957
+12:18:36 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_EM   fold 2/5 | fit     5.2s | prob F1 0.981 AP 0.995 | axiom F1 0.988 (0.1s)
+12:18:46 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_EM   fold 3/5 | fit     9.6s | prob F1 0.981 AP 0.999 | axiom F1 0.988 (0.1s)
+12:18:52 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_EM   fold 4/5 | fit     6.2s | prob F1 0.981 AP 0.993 | axiom F1 0.990 (0.2s)
+12:18:59 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_EM   fold 5/5 | fit     6.9s | prob F1 0.983 AP 0.996 | axiom F1 0.989 (0.1s)
+12:19:01 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_GD   fold 1/5 | fit     1.8s | prob F1 0.905 AP 0.982 | axiom F1 0.913 (0.1s)
+12:19:03 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_GD   fold 2/5 | fit     1.8s | prob F1 0.920 AP 0.993 | axiom F1 0.998 (0.1s)
+12:19:05 INFO    experiment: [dbpedia_100k] Hard_Class_03 | LogReg  fold 1/5 | fit    31.6s | prob F1 1.000 AP 1.000
+12:19:05 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_GD   fold 3/5 | fit     1.8s | prob F1 0.911 AP 0.985 | axiom F1 0.919 (0.1s)
+12:19:07 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_GD   fold 4/5 | fit     1.6s | prob F1 0.905 AP 0.979 | axiom F1 0.917 (0.1s)
+12:19:09 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HB_GD   fold 5/5 | fit     1.5s | prob F1 0.871 AP 0.986 | axiom F1 0.918 (0.1s)
+12:19:09 INFO    experiment: [dbpedia_100k] Hard_Class_04 | Tree    fold 1/5 | fit     0.3s | prob F1 0.924 AP 0.975
+12:19:09 INFO    experiment: [dbpedia_100k] Hard_Class_04 | Tree    fold 2/5 | fit     0.3s | prob F1 0.925 AP 0.977
+12:19:10 INFO    experiment: [dbpedia_100k] Hard_Class_04 | Tree    fold 3/5 | fit     0.3s | prob F1 0.929 AP 0.977
+12:19:10 INFO    experiment: [dbpedia_100k] Hard_Class_04 | Tree    fold 4/5 | fit     0.3s | prob F1 0.927 AP 0.977
+12:19:11 INFO    experiment: [dbpedia_100k] Hard_Class_04 | Tree    fold 5/5 | fit     0.3s | prob F1 0.927 AP 0.976
+12:19:35 INFO    experiment: [dbpedia_100k] Hard_Class_03 | LogReg  fold 2/5 | fit    29.8s | prob F1 1.000 AP 0.999
+12:19:38 INFO    experiment: [dbpedia_100k] Hard_Class_04 | LogReg  fold 1/5 | fit    27.8s | prob F1 1.000 AP 1.000
+12:20:04 INFO    experiment: [dbpedia_100k] Hard_Class_03 | LogReg  fold 3/5 | fit    29.0s | prob F1 1.000 AP 0.998
+12:20:06 INFO    experiment: [dbpedia_100k] Hard_Class_04 | LogReg  fold 2/5 | fit    27.2s | prob F1 1.000 AP 1.000
+12:20:32 INFO    experiment: [dbpedia_100k] Hard_Class_03 | LogReg  fold 4/5 | fit    28.3s | prob F1 1.000 AP 0.999
+12:20:32 INFO    experiment: [dbpedia_100k] Hard_Class_04 | LogReg  fold 3/5 | fit    26.8s | prob F1 1.000 AP 1.000
+12:20:59 INFO    experiment: [dbpedia_100k] Hard_Class_04 | LogReg  fold 4/5 | fit    26.6s | prob F1 1.000 AP 1.000
+12:21:00 INFO    experiment: [dbpedia_100k] Hard_Class_03 | LogReg  fold 5/5 | fit    27.8s | prob F1 1.000 AP 0.999
+12:21:15 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HLogReg fold 1/5 | fit    15.4s | prob F1 0.658 AP 0.763
+12:21:29 INFO    experiment: [dbpedia_100k] Hard_Class_04 | LogReg  fold 5/5 | fit    29.3s | prob F1 1.000 AP 1.000
+12:21:37 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HLogReg fold 2/5 | fit    21.6s | prob F1 0.660 AP 0.832
+12:21:54 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HLogReg fold 1/5 | fit    25.6s | prob F1 0.000 AP 0.464
+12:22:01 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HLogReg fold 3/5 | fit    23.9s | prob F1 0.658 AP 0.758
+12:22:19 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HLogReg fold 2/5 | fit    24.7s | prob F1 0.000 AP 0.764
+12:22:22 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HLogReg fold 4/5 | fit    20.9s | prob F1 0.663 AP 0.757
+12:22:42 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HLogReg fold 3/5 | fit    23.0s | prob F1 0.000 AP 0.459
+12:22:47 INFO    experiment: [dbpedia_100k] Hard_Class_03 | HLogReg fold 5/5 | fit    24.4s | prob F1 0.664 AP 0.760
+12:22:47 INFO    experiment: [dbpedia_100k] Hard_Class_03: finished in 401s
+12:22:47 INFO    experiment: [dbpedia_100k] Hard_Class_05: started (96367 individuals, 256 features, 18027 positives)
+12:22:47 INFO    train_evaluate: [dbpedia_100k] Hard_Class_03 saved -- 13/20 targets done, 46 min elapsed, ~25 min left
+12:22:47 INFO    experiment: [dbpedia_100k] Hard_Class_05 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.768 AP 0.916 | axiom F1 0.677 (0.1s)
+12:22:47 INFO    experiment: [dbpedia_100k] Hard_Class_05 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.764 AP 0.916 | axiom F1 0.667 (0.1s)
+12:22:47 INFO    experiment: [dbpedia_100k] Hard_Class_05 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.769 AP 0.922 | axiom F1 0.662 (0.1s)
+12:22:48 INFO    experiment: [dbpedia_100k] Hard_Class_05 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.770 AP 0.916 | axiom F1 0.672 (0.1s)
+12:22:48 INFO    experiment: [dbpedia_100k] Hard_Class_05 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.767 AP 0.917 | axiom F1 0.666 (0.1s)
+12:23:14 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_VB   fold 1/5 | fit    26.1s | prob F1 0.987 AP 1.000 | axiom F1 0.979 (0.1s)
+12:23:16 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HLogReg fold 4/5 | fit    33.2s | prob F1 0.000 AP 0.464
+12:23:37 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_VB   fold 2/5 | fit    22.1s | prob F1 0.985 AP 1.000 | axiom F1 0.977 (0.1s)
+12:23:43 INFO    experiment: [dbpedia_100k] Hard_Class_04 | HLogReg fold 5/5 | fit    27.3s | prob F1 0.000 AP 0.466
+12:23:43 INFO    experiment: [dbpedia_100k] Hard_Class_04: finished in 414s
+12:23:43 INFO    experiment: [dbpedia_100k] Hard_Class_06: started (96367 individuals, 256 features, 29113 positives)
+12:23:43 INFO    train_evaluate: [dbpedia_100k] Hard_Class_04 saved -- 14/20 targets done, 46 min elapsed, ~20 min left
+12:23:43 INFO    experiment: [dbpedia_100k] Hard_Class_06 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.869 AP 0.921 | axiom F1 0.680 (0.1s)
+12:23:43 INFO    experiment: [dbpedia_100k] Hard_Class_06 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.865 AP 0.919 | axiom F1 0.686 (0.1s)
+12:23:44 INFO    experiment: [dbpedia_100k] Hard_Class_06 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.861 AP 0.922 | axiom F1 0.683 (0.1s)
+12:23:44 INFO    experiment: [dbpedia_100k] Hard_Class_06 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.881 AP 0.920 | axiom F1 0.689 (0.1s)
+12:23:44 INFO    experiment: [dbpedia_100k] Hard_Class_06 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.882 AP 0.924 | axiom F1 0.682 (0.1s)
+12:23:59 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_VB   fold 3/5 | fit    22.4s | prob F1 0.988 AP 1.000 | axiom F1 0.980 (0.1s)
+12:24:00 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_VB   fold 1/5 | fit    15.6s | prob F1 0.945 AP 0.975 | axiom F1 0.969 (0.2s)
+12:24:15 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_VB   fold 2/5 | fit    14.8s | prob F1 0.942 AP 0.978 | axiom F1 0.991 (0.3s)
+12:24:22 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_VB   fold 4/5 | fit    22.7s | prob F1 0.985 AP 1.000 | axiom F1 0.978 (0.1s)
+12:24:35 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_VB   fold 3/5 | fit    19.0s | prob F1 0.961 AP 0.987 | axiom F1 1.000 (0.3s)
+12:24:43 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_VB   fold 5/5 | fit    20.3s | prob F1 0.984 AP 1.000 | axiom F1 0.979 (0.1s)
+12:24:50 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_VB   fold 4/5 | fit    15.0s | prob F1 0.957 AP 0.985 | axiom F1 1.000 (0.3s)
+12:24:56 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_EM   fold 1/5 | fit    13.0s | prob F1 0.998 AP 1.000 | axiom F1 0.979 (0.2s)
+12:25:07 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_VB   fold 5/5 | fit    16.2s | prob F1 0.961 AP 0.986 | axiom F1 1.000 (0.3s)
+12:25:07 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_EM   fold 2/5 | fit    10.4s | prob F1 0.998 AP 1.000 | axiom F1 0.977 (0.2s)
+12:25:15 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_EM   fold 1/5 | fit     7.3s | prob F1 0.981 AP 0.995 | axiom F1 0.991 (0.3s)
+12:25:20 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_EM   fold 3/5 | fit    12.4s | prob F1 0.998 AP 1.000 | axiom F1 0.980 (0.3s)
+12:25:23 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_EM   fold 2/5 | fit     8.5s | prob F1 0.980 AP 0.996 | axiom F1 0.991 (0.2s)
+12:25:28 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_EM   fold 3/5 | fit     4.5s | prob F1 0.983 AP 0.995 | axiom F1 0.991 (0.3s)
+12:25:31 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_EM   fold 4/5 | fit    10.3s | prob F1 0.998 AP 1.000 | axiom F1 0.978 (0.2s)
+12:25:37 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_EM   fold 4/5 | fit     8.6s | prob F1 0.979 AP 0.996 | axiom F1 0.991 (0.3s)
+12:25:40 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_EM   fold 5/5 | fit     8.6s | prob F1 0.997 AP 1.000 | axiom F1 0.979 (0.3s)
+12:25:42 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_GD   fold 1/5 | fit     1.8s | prob F1 0.780 AP 0.994 | axiom F1 0.979 (0.1s)
+12:25:43 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_EM   fold 5/5 | fit     5.4s | prob F1 0.979 AP 0.995 | axiom F1 0.990 (0.3s)
+12:25:44 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_GD   fold 2/5 | fit     1.8s | prob F1 0.774 AP 0.991 | axiom F1 0.977 (0.1s)
+12:25:45 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_GD   fold 1/5 | fit     1.4s | prob F1 0.849 AP 0.958 | axiom F1 0.959 (0.1s)
+12:25:46 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_GD   fold 3/5 | fit     1.7s | prob F1 0.781 AP 0.992 | axiom F1 0.980 (0.1s)
+12:25:47 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_GD   fold 2/5 | fit     1.5s | prob F1 0.878 AP 0.958 | axiom F1 0.959 (0.1s)
+12:25:48 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_GD   fold 4/5 | fit     1.7s | prob F1 0.779 AP 0.992 | axiom F1 0.978 (0.1s)
+12:25:48 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_GD   fold 3/5 | fit     1.6s | prob F1 0.853 AP 0.959 | axiom F1 0.955 (0.1s)
+12:25:49 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HB_GD   fold 5/5 | fit     1.6s | prob F1 0.782 AP 0.993 | axiom F1 0.979 (0.1s)
+12:25:50 INFO    experiment: [dbpedia_100k] Hard_Class_05 | Tree    fold 1/5 | fit     0.2s | prob F1 1.000 AP 1.000
+12:25:50 INFO    experiment: [dbpedia_100k] Hard_Class_05 | Tree    fold 2/5 | fit     0.2s | prob F1 1.000 AP 1.000
+12:25:50 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_GD   fold 4/5 | fit     1.5s | prob F1 0.905 AP 0.959 | axiom F1 0.961 (0.1s)
+12:25:50 INFO    experiment: [dbpedia_100k] Hard_Class_05 | Tree    fold 3/5 | fit     0.3s | prob F1 1.000 AP 1.000
+12:25:51 INFO    experiment: [dbpedia_100k] Hard_Class_05 | Tree    fold 4/5 | fit     0.2s | prob F1 1.000 AP 1.000
+12:25:51 INFO    experiment: [dbpedia_100k] Hard_Class_05 | Tree    fold 5/5 | fit     0.2s | prob F1 1.000 AP 1.000
+12:25:52 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HB_GD   fold 5/5 | fit     1.6s | prob F1 0.899 AP 0.955 | axiom F1 0.954 (0.1s)
+12:25:52 INFO    experiment: [dbpedia_100k] Hard_Class_06 | Tree    fold 1/5 | fit     0.3s | prob F1 0.959 AP 0.983
+12:25:53 INFO    experiment: [dbpedia_100k] Hard_Class_06 | Tree    fold 2/5 | fit     0.3s | prob F1 0.959 AP 0.983
+12:25:53 INFO    experiment: [dbpedia_100k] Hard_Class_06 | Tree    fold 3/5 | fit     0.3s | prob F1 0.955 AP 0.982
+12:25:53 INFO    experiment: [dbpedia_100k] Hard_Class_06 | Tree    fold 4/5 | fit     0.3s | prob F1 0.961 AP 0.984
+12:25:54 INFO    experiment: [dbpedia_100k] Hard_Class_06 | Tree    fold 5/5 | fit     0.3s | prob F1 0.954 AP 0.981
+12:26:19 INFO    experiment: [dbpedia_100k] Hard_Class_05 | LogReg  fold 1/5 | fit    28.2s | prob F1 1.000 AP 1.000
+12:26:25 INFO    experiment: [dbpedia_100k] Hard_Class_06 | LogReg  fold 1/5 | fit    31.3s | prob F1 0.998 AP 0.999
+12:26:46 INFO    experiment: [dbpedia_100k] Hard_Class_05 | LogReg  fold 2/5 | fit    27.3s | prob F1 1.000 AP 0.999
+12:26:56 INFO    experiment: [dbpedia_100k] Hard_Class_06 | LogReg  fold 2/5 | fit    30.7s | prob F1 0.999 AP 0.999
+12:27:14 INFO    experiment: [dbpedia_100k] Hard_Class_05 | LogReg  fold 3/5 | fit    27.1s | prob F1 1.000 AP 1.000
+12:27:26 INFO    experiment: [dbpedia_100k] Hard_Class_06 | LogReg  fold 3/5 | fit    30.4s | prob F1 0.998 AP 0.999
+12:27:41 INFO    experiment: [dbpedia_100k] Hard_Class_05 | LogReg  fold 4/5 | fit    27.0s | prob F1 1.000 AP 1.000
+12:27:57 INFO    experiment: [dbpedia_100k] Hard_Class_06 | LogReg  fold 4/5 | fit    30.7s | prob F1 0.999 AP 0.998
+12:28:08 INFO    experiment: [dbpedia_100k] Hard_Class_05 | LogReg  fold 5/5 | fit    27.6s | prob F1 1.000 AP 1.000
+12:28:27 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HLogReg fold 1/5 | fit    18.2s | prob F1 0.000 AP 0.616
+12:28:29 INFO    experiment: [dbpedia_100k] Hard_Class_06 | LogReg  fold 5/5 | fit    31.5s | prob F1 0.999 AP 1.000
+12:28:47 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HLogReg fold 2/5 | fit    20.6s | prob F1 0.000 AP 0.593
+12:28:49 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HLogReg fold 1/5 | fit    19.7s | prob F1 0.469 AP 0.673
+12:29:10 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HLogReg fold 2/5 | fit    21.3s | prob F1 0.461 AP 0.676
+12:29:11 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HLogReg fold 3/5 | fit    23.4s | prob F1 0.000 AP 0.608
+12:29:29 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HLogReg fold 3/5 | fit    19.3s | prob F1 0.459 AP 0.668
+12:29:36 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HLogReg fold 4/5 | fit    24.4s | prob F1 0.000 AP 0.587
+12:29:59 INFO    experiment: [dbpedia_100k] Hard_Class_05 | HLogReg fold 5/5 | fit    23.3s | prob F1 0.000 AP 0.602
+12:29:59 INFO    experiment: [dbpedia_100k] Hard_Class_05: finished in 432s
+12:29:59 INFO    experiment: [dbpedia_100k] Hard_Class_07: started (96367 individuals, 256 features, 14340 positives)
+12:29:59 INFO    train_evaluate: [dbpedia_100k] Hard_Class_05 saved -- 15/20 targets done, 53 min elapsed, ~18 min left
+12:29:59 INFO    experiment: [dbpedia_100k] Hard_Class_07 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.830 AP 0.961 | axiom F1 0.949 (0.0s)
+12:29:59 INFO    experiment: [dbpedia_100k] Hard_Class_07 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.831 AP 0.959 | axiom F1 0.952 (0.0s)
+12:29:59 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HLogReg fold 4/5 | fit    29.8s | prob F1 0.457 AP 0.615
+12:29:59 INFO    experiment: [dbpedia_100k] Hard_Class_07 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.831 AP 0.961 | axiom F1 0.953 (0.0s)
+12:30:00 INFO    experiment: [dbpedia_100k] Hard_Class_07 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.830 AP 0.961 | axiom F1 0.950 (0.1s)
+12:30:00 INFO    experiment: [dbpedia_100k] Hard_Class_07 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.832 AP 0.961 | axiom F1 0.950 (0.0s)
+12:30:22 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_VB   fold 1/5 | fit    21.7s | prob F1 0.969 AP 0.997 | axiom F1 0.975 (0.2s)
+12:30:25 INFO    experiment: [dbpedia_100k] Hard_Class_06 | HLogReg fold 5/5 | fit    25.3s | prob F1 0.459 AP 0.670
+12:30:25 INFO    experiment: [dbpedia_100k] Hard_Class_06: finished in 402s
+12:30:25 INFO    experiment: [dbpedia_100k] Hard_Class_08: started (96367 individuals, 256 features, 14563 positives)
+12:30:25 INFO    train_evaluate: [dbpedia_100k] Hard_Class_06 saved -- 16/20 targets done, 53 min elapsed, ~13 min left
+12:30:25 INFO    experiment: [dbpedia_100k] Hard_Class_08 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.781 AP 0.875 | axiom F1 0.728 (0.1s)
+12:30:25 INFO    experiment: [dbpedia_100k] Hard_Class_08 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.794 AP 0.879 | axiom F1 0.737 (0.1s)
+12:30:25 INFO    experiment: [dbpedia_100k] Hard_Class_08 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.777 AP 0.867 | axiom F1 0.721 (0.1s)
+12:30:26 INFO    experiment: [dbpedia_100k] Hard_Class_08 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.787 AP 0.863 | axiom F1 0.722 (0.1s)
+12:30:26 INFO    experiment: [dbpedia_100k] Hard_Class_08 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.790 AP 0.872 | axiom F1 0.731 (0.1s)
+12:30:41 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_VB   fold 2/5 | fit    18.8s | prob F1 0.973 AP 0.996 | axiom F1 0.970 (0.2s)
+12:30:47 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_VB   fold 1/5 | fit    20.9s | prob F1 0.781 AP 0.945 | axiom F1 0.896 (0.2s)
+12:30:57 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_VB   fold 3/5 | fit    15.1s | prob F1 0.978 AP 0.997 | axiom F1 0.979 (0.2s)
+12:31:08 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_VB   fold 2/5 | fit    20.7s | prob F1 0.784 AP 0.943 | axiom F1 0.895 (0.2s)
+12:31:21 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_VB   fold 4/5 | fit    24.0s | prob F1 0.970 AP 0.997 | axiom F1 0.979 (0.2s)
+12:31:22 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_VB   fold 3/5 | fit    13.9s | prob F1 0.767 AP 0.937 | axiom F1 0.890 (0.2s)
+12:31:40 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_VB   fold 5/5 | fit    18.5s | prob F1 0.966 AP 0.997 | axiom F1 0.978 (0.4s)
+12:31:45 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_VB   fold 4/5 | fit    21.2s | prob F1 0.763 AP 0.938 | axiom F1 0.893 (0.6s)
+12:31:55 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_EM   fold 1/5 | fit    14.7s | prob F1 0.979 AP 0.997 | axiom F1 1.000 (0.2s)
+12:32:00 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_EM   fold 2/5 | fit     4.4s | prob F1 0.974 AP 0.995 | axiom F1 1.000 (0.2s)
+12:32:07 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_VB   fold 5/5 | fit    21.8s | prob F1 0.766 AP 0.939 | axiom F1 0.897 (0.4s)
+12:32:11 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_EM   fold 3/5 | fit    10.2s | prob F1 0.975 AP 0.996 | axiom F1 1.000 (0.2s)
+12:32:14 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_EM   fold 1/5 | fit     6.5s | prob F1 0.974 AP 0.985 | axiom F1 0.967 (0.4s)
+12:32:16 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_EM   fold 4/5 | fit     5.3s | prob F1 0.988 AP 0.998 | axiom F1 1.000 (0.2s)
+12:32:21 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_EM   fold 2/5 | fit     6.6s | prob F1 0.971 AP 0.985 | axiom F1 0.969 (0.4s)
+12:32:29 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_EM   fold 5/5 | fit    12.4s | prob F1 0.980 AP 0.997 | axiom F1 1.000 (0.3s)
+12:32:32 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_GD   fold 1/5 | fit     2.9s | prob F1 0.824 AP 0.960 | axiom F1 0.949 (0.1s)
+12:32:34 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_EM   fold 3/5 | fit    12.4s | prob F1 0.971 AP 0.981 | axiom F1 0.968 (0.5s)
+12:32:36 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_GD   fold 2/5 | fit     3.3s | prob F1 0.831 AP 0.957 | axiom F1 0.966 (0.1s)
+12:32:40 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_GD   fold 3/5 | fit     3.4s | prob F1 0.830 AP 0.963 | axiom F1 0.966 (0.1s)
+12:32:41 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_EM   fold 4/5 | fit     6.8s | prob F1 0.970 AP 0.985 | axiom F1 0.968 (0.3s)
+12:32:42 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_GD   fold 4/5 | fit     2.3s | prob F1 0.832 AP 0.961 | axiom F1 0.950 (0.1s)
+12:32:45 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HB_GD   fold 5/5 | fit     2.3s | prob F1 0.845 AP 0.962 | axiom F1 0.950 (0.2s)
+12:32:45 INFO    experiment: [dbpedia_100k] Hard_Class_07 | Tree    fold 1/5 | fit     0.4s | prob F1 0.968 AP 0.977
+12:32:46 INFO    experiment: [dbpedia_100k] Hard_Class_07 | Tree    fold 2/5 | fit     0.3s | prob F1 0.959 AP 0.970
+12:32:46 INFO    experiment: [dbpedia_100k] Hard_Class_07 | Tree    fold 3/5 | fit     0.3s | prob F1 0.966 AP 0.975
+12:32:46 INFO    experiment: [dbpedia_100k] Hard_Class_07 | Tree    fold 4/5 | fit     0.3s | prob F1 0.964 AP 0.974
+12:32:47 INFO    experiment: [dbpedia_100k] Hard_Class_07 | Tree    fold 5/5 | fit     0.3s | prob F1 0.970 AP 0.978
+12:32:49 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_EM   fold 5/5 | fit     7.1s | prob F1 0.974 AP 0.984 | axiom F1 0.971 (0.3s)
+12:32:51 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_GD   fold 1/5 | fit     1.8s | prob F1 0.770 AP 0.909 | axiom F1 0.728 (0.1s)
+12:32:53 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_GD   fold 2/5 | fit     1.5s | prob F1 0.782 AP 0.913 | axiom F1 0.737 (0.1s)
+12:32:55 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_GD   fold 3/5 | fit     2.2s | prob F1 0.755 AP 0.898 | axiom F1 0.731 (0.1s)
+12:32:57 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_GD   fold 4/5 | fit     1.9s | prob F1 0.760 AP 0.902 | axiom F1 0.717 (0.1s)
+12:32:59 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HB_GD   fold 5/5 | fit     1.6s | prob F1 0.786 AP 0.869 | axiom F1 0.739 (0.1s)
+12:32:59 INFO    experiment: [dbpedia_100k] Hard_Class_08 | Tree    fold 1/5 | fit     0.3s | prob F1 0.928 AP 0.956
+12:33:00 INFO    experiment: [dbpedia_100k] Hard_Class_08 | Tree    fold 2/5 | fit     0.3s | prob F1 0.927 AP 0.954
+12:33:00 INFO    experiment: [dbpedia_100k] Hard_Class_08 | Tree    fold 3/5 | fit     0.3s | prob F1 0.920 AP 0.948
+12:33:01 INFO    experiment: [dbpedia_100k] Hard_Class_08 | Tree    fold 4/5 | fit     0.3s | prob F1 0.926 AP 0.954
+12:33:01 INFO    experiment: [dbpedia_100k] Hard_Class_08 | Tree    fold 5/5 | fit     0.3s | prob F1 0.928 AP 0.957
+12:33:17 INFO    experiment: [dbpedia_100k] Hard_Class_07 | LogReg  fold 1/5 | fit    30.5s | prob F1 1.000 AP 1.000
+12:33:36 INFO    experiment: [dbpedia_100k] Hard_Class_08 | LogReg  fold 1/5 | fit    35.0s | prob F1 0.996 AP 0.999
+12:33:45 INFO    experiment: [dbpedia_100k] Hard_Class_07 | LogReg  fold 2/5 | fit    27.8s | prob F1 1.000 AP 1.000
+12:34:10 INFO    experiment: [dbpedia_100k] Hard_Class_08 | LogReg  fold 2/5 | fit    34.1s | prob F1 0.996 AP 1.000
+12:34:13 INFO    experiment: [dbpedia_100k] Hard_Class_07 | LogReg  fold 3/5 | fit    28.2s | prob F1 1.000 AP 1.000
+12:34:41 INFO    experiment: [dbpedia_100k] Hard_Class_07 | LogReg  fold 4/5 | fit    27.3s | prob F1 1.000 AP 1.000
+12:34:43 INFO    experiment: [dbpedia_100k] Hard_Class_08 | LogReg  fold 3/5 | fit    32.6s | prob F1 0.997 AP 0.999
+12:35:09 INFO    experiment: [dbpedia_100k] Hard_Class_07 | LogReg  fold 5/5 | fit    28.2s | prob F1 1.000 AP 1.000
+12:35:18 INFO    experiment: [dbpedia_100k] Hard_Class_08 | LogReg  fold 4/5 | fit    35.1s | prob F1 0.996 AP 0.999
+12:35:28 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HLogReg fold 1/5 | fit    19.0s | prob F1 0.000 AP 0.724
+12:35:52 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HLogReg fold 2/5 | fit    23.8s | prob F1 0.000 AP 0.481
+12:35:52 INFO    experiment: [dbpedia_100k] Hard_Class_08 | LogReg  fold 5/5 | fit    34.3s | prob F1 0.995 AP 0.999
+12:36:12 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HLogReg fold 1/5 | fit    19.9s | prob F1 0.000 AP 0.428
+12:36:15 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HLogReg fold 3/5 | fit    22.5s | prob F1 0.000 AP 0.484
+12:36:34 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HLogReg fold 2/5 | fit    21.7s | prob F1 0.000 AP 0.595
+12:36:39 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HLogReg fold 4/5 | fit    24.1s | prob F1 0.000 AP 0.495
+12:36:53 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HLogReg fold 3/5 | fit    19.1s | prob F1 0.000 AP 0.432
+12:36:58 INFO    experiment: [dbpedia_100k] Hard_Class_07 | HLogReg fold 5/5 | fit    19.2s | prob F1 0.000 AP 0.488
+12:36:58 INFO    experiment: [dbpedia_100k] Hard_Class_07: finished in 419s
+12:36:58 INFO    experiment: [dbpedia_100k] Hard_Class_09: started (96367 individuals, 256 features, 30136 positives)
+12:36:58 INFO    train_evaluate: [dbpedia_100k] Hard_Class_07 saved -- 17/20 targets done, 60 min elapsed, ~11 min left
+12:36:58 INFO    experiment: [dbpedia_100k] Hard_Class_09 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.784 AP 0.858 | axiom F1 0.623 (0.1s)
+12:36:58 INFO    experiment: [dbpedia_100k] Hard_Class_09 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.788 AP 0.865 | axiom F1 0.626 (0.1s)
+12:36:59 INFO    experiment: [dbpedia_100k] Hard_Class_09 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.790 AP 0.865 | axiom F1 0.626 (0.1s)
+12:36:59 INFO    experiment: [dbpedia_100k] Hard_Class_09 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.779 AP 0.854 | axiom F1 0.622 (0.1s)
+12:36:59 INFO    experiment: [dbpedia_100k] Hard_Class_09 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.787 AP 0.859 | axiom F1 0.625 (0.1s)
+12:37:14 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HLogReg fold 4/5 | fit    20.5s | prob F1 0.000 AP 0.424
+12:37:23 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_VB   fold 1/5 | fit    23.9s | prob F1 0.887 AP 0.972 | axiom F1 0.973 (0.3s)
+12:37:37 INFO    experiment: [dbpedia_100k] Hard_Class_08 | HLogReg fold 5/5 | fit    23.2s | prob F1 0.000 AP 0.582
+12:37:37 INFO    experiment: [dbpedia_100k] Hard_Class_08: finished in 433s
+12:37:37 INFO    experiment: [dbpedia_100k] Hard_Class_10: started (96367 individuals, 256 features, 5856 positives)
+12:37:37 INFO    train_evaluate: [dbpedia_100k] Hard_Class_08 saved -- 18/20 targets done, 60 min elapsed, ~7 min left
+12:37:37 INFO    experiment: [dbpedia_100k] Hard_Class_10 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.416 AP 0.819 | axiom F1 0.801 (0.0s)
+12:37:38 INFO    experiment: [dbpedia_100k] Hard_Class_10 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.421 AP 0.816 | axiom F1 0.792 (0.0s)
+12:37:38 INFO    experiment: [dbpedia_100k] Hard_Class_10 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.408 AP 0.793 | axiom F1 0.780 (0.0s)
+12:37:38 INFO    experiment: [dbpedia_100k] Hard_Class_10 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.414 AP 0.813 | axiom F1 0.792 (0.0s)
+12:37:38 INFO    experiment: [dbpedia_100k] Hard_Class_10 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.394 AP 0.784 | axiom F1 0.767 (0.0s)
+12:37:48 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_VB   fold 2/5 | fit    24.1s | prob F1 0.889 AP 0.972 | axiom F1 0.973 (0.4s)
+12:37:57 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_VB   fold 1/5 | fit    18.3s | prob F1 0.801 AP 0.936 | axiom F1 0.999 (0.1s)
+12:38:05 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_VB   fold 3/5 | fit    16.8s | prob F1 0.887 AP 0.973 | axiom F1 0.973 (0.4s)
+12:38:13 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_VB   fold 2/5 | fit    16.3s | prob F1 0.807 AP 0.912 | axiom F1 1.000 (0.1s)
+12:38:19 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_VB   fold 4/5 | fit    13.4s | prob F1 0.886 AP 0.973 | axiom F1 0.975 (0.3s)
+12:38:35 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_VB   fold 3/5 | fit    21.0s | prob F1 0.804 AP 0.927 | axiom F1 1.000 (0.1s)
+12:38:38 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_VB   fold 5/5 | fit    18.2s | prob F1 0.884 AP 0.970 | axiom F1 0.972 (0.3s)
+12:38:45 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_EM   fold 1/5 | fit     6.1s | prob F1 0.946 AP 0.971 | axiom F1 0.924 (0.4s)
+12:38:49 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_VB   fold 4/5 | fit    13.6s | prob F1 0.807 AP 0.945 | axiom F1 0.999 (0.1s)
+12:38:55 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_EM   fold 2/5 | fit    10.3s | prob F1 0.945 AP 0.972 | axiom F1 0.932 (0.4s)
+12:39:04 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_VB   fold 5/5 | fit    14.7s | prob F1 0.806 AP 0.932 | axiom F1 1.000 (0.1s)
+12:39:04 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_EM   fold 3/5 | fit     8.1s | prob F1 0.945 AP 0.972 | axiom F1 0.930 (0.4s)
+12:39:10 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_EM   fold 4/5 | fit     5.0s | prob F1 0.947 AP 0.972 | axiom F1 0.929 (0.4s)
+12:39:10 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_EM   fold 1/5 | fit     6.5s | prob F1 0.902 AP 0.794 | axiom F1 0.999 (0.3s)
+12:39:17 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_EM   fold 5/5 | fit     6.4s | prob F1 0.941 AP 0.970 | axiom F1 0.926 (0.4s)
+12:39:18 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_EM   fold 2/5 | fit     7.0s | prob F1 0.919 AP 0.838 | axiom F1 1.000 (0.2s)
+12:39:19 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_GD   fold 1/5 | fit     1.9s | prob F1 0.748 AP 0.900 | axiom F1 0.798 (0.1s)
+12:39:21 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_GD   fold 2/5 | fit     1.6s | prob F1 0.738 AP 0.889 | axiom F1 0.633 (0.1s)
+12:39:22 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_GD   fold 3/5 | fit     1.5s | prob F1 0.796 AP 0.916 | axiom F1 0.778 (0.3s)
+12:39:24 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_GD   fold 4/5 | fit     1.6s | prob F1 0.827 AP 0.931 | axiom F1 0.635 (0.1s)
+12:39:26 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HB_GD   fold 5/5 | fit     1.6s | prob F1 0.740 AP 0.856 | axiom F1 0.804 (0.3s)
+12:39:27 INFO    experiment: [dbpedia_100k] Hard_Class_09 | Tree    fold 1/5 | fit     0.4s | prob F1 0.828 AP 0.895
+12:39:27 INFO    experiment: [dbpedia_100k] Hard_Class_09 | Tree    fold 2/5 | fit     0.4s | prob F1 0.835 AP 0.897
+12:39:27 INFO    experiment: [dbpedia_100k] Hard_Class_09 | Tree    fold 3/5 | fit     0.4s | prob F1 0.835 AP 0.897
+12:39:28 INFO    experiment: [dbpedia_100k] Hard_Class_09 | Tree    fold 4/5 | fit     0.4s | prob F1 0.831 AP 0.896
+12:39:28 INFO    experiment: [dbpedia_100k] Hard_Class_09 | Tree    fold 5/5 | fit     0.4s | prob F1 0.825 AP 0.891
+12:39:29 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_EM   fold 3/5 | fit    10.6s | prob F1 0.907 AP 0.818 | axiom F1 1.000 (0.2s)
+12:39:36 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_EM   fold 4/5 | fit     6.9s | prob F1 0.906 AP 0.830 | axiom F1 0.999 (0.2s)
+12:39:42 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_EM   fold 5/5 | fit     5.6s | prob F1 0.906 AP 0.833 | axiom F1 1.000 (0.3s)
+12:39:44 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_GD   fold 1/5 | fit     1.4s | prob F1 0.527 AP 0.845 | axiom F1 0.801 (0.0s)
+12:39:45 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_GD   fold 2/5 | fit     1.4s | prob F1 0.462 AP 0.684 | axiom F1 0.869 (0.1s)
+12:39:47 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_GD   fold 3/5 | fit     1.4s | prob F1 0.411 AP 0.774 | axiom F1 0.780 (0.0s)
+12:39:48 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_GD   fold 4/5 | fit     1.5s | prob F1 0.455 AP 0.815 | axiom F1 0.864 (0.0s)
+12:39:50 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HB_GD   fold 5/5 | fit     1.4s | prob F1 0.653 AP 0.720 | axiom F1 0.852 (0.1s)
+12:39:50 INFO    experiment: [dbpedia_100k] Hard_Class_10 | Tree    fold 1/5 | fit     0.3s | prob F1 0.967 AP 0.994
+12:39:51 INFO    experiment: [dbpedia_100k] Hard_Class_10 | Tree    fold 2/5 | fit     0.3s | prob F1 0.972 AP 0.994
+12:39:51 INFO    experiment: [dbpedia_100k] Hard_Class_10 | Tree    fold 3/5 | fit     0.3s | prob F1 0.963 AP 0.992
+12:39:52 INFO    experiment: [dbpedia_100k] Hard_Class_10 | Tree    fold 4/5 | fit     0.3s | prob F1 0.961 AP 0.991
+12:39:52 INFO    experiment: [dbpedia_100k] Hard_Class_10 | Tree    fold 5/5 | fit     0.3s | prob F1 0.966 AP 0.993
+12:39:59 INFO    experiment: [dbpedia_100k] Hard_Class_09 | LogReg  fold 1/5 | fit    30.9s | prob F1 1.000 AP 1.000
+12:40:20 INFO    experiment: [dbpedia_100k] Hard_Class_10 | LogReg  fold 1/5 | fit    28.5s | prob F1 1.000 AP 1.000
+12:40:28 INFO    experiment: [dbpedia_100k] Hard_Class_09 | LogReg  fold 2/5 | fit    28.8s | prob F1 1.000 AP 1.000
+12:40:48 INFO    experiment: [dbpedia_100k] Hard_Class_10 | LogReg  fold 2/5 | fit    27.7s | prob F1 0.999 AP 0.999
+12:40:56 INFO    experiment: [dbpedia_100k] Hard_Class_09 | LogReg  fold 3/5 | fit    28.0s | prob F1 1.000 AP 1.000
+12:41:15 INFO    experiment: [dbpedia_100k] Hard_Class_10 | LogReg  fold 3/5 | fit    27.1s | prob F1 1.000 AP 1.000
+12:41:24 INFO    experiment: [dbpedia_100k] Hard_Class_09 | LogReg  fold 4/5 | fit    27.5s | prob F1 1.000 AP 0.999
+12:41:43 INFO    experiment: [dbpedia_100k] Hard_Class_10 | LogReg  fold 4/5 | fit    27.5s | prob F1 0.999 AP 1.000
+12:41:52 INFO    experiment: [dbpedia_100k] Hard_Class_09 | LogReg  fold 5/5 | fit    28.7s | prob F1 1.000 AP 1.000
+12:42:10 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HLogReg fold 1/5 | fit    17.8s | prob F1 0.000 AP 0.453
+12:42:12 INFO    experiment: [dbpedia_100k] Hard_Class_10 | LogReg  fold 5/5 | fit    29.4s | prob F1 1.000 AP 1.000
+12:42:35 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HLogReg fold 2/5 | fit    24.8s | prob F1 0.000 AP 0.568
+12:42:38 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HLogReg fold 1/5 | fit    25.1s | prob F1 0.000 AP 0.590
+12:42:54 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HLogReg fold 3/5 | fit    18.9s | prob F1 0.000 AP 0.564
+12:43:06 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HLogReg fold 2/5 | fit    28.2s | prob F1 0.000 AP 0.570
+12:43:18 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HLogReg fold 4/5 | fit    23.5s | prob F1 0.000 AP 0.462
+12:43:28 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HLogReg fold 3/5 | fit    21.8s | prob F1 0.000 AP 0.542
+12:43:39 INFO    experiment: [dbpedia_100k] Hard_Class_09 | HLogReg fold 5/5 | fit    21.2s | prob F1 0.000 AP 0.562
+12:43:39 INFO    experiment: [dbpedia_100k] Hard_Class_09: finished in 401s
+12:43:39 INFO    train_evaluate: [dbpedia_100k] Hard_Class_09 saved -- 19/20 targets done, 66 min elapsed, ~3 min left
+12:43:47 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HLogReg fold 4/5 | fit    19.1s | prob F1 0.000 AP 0.572
+12:44:04 INFO    experiment: [dbpedia_100k] Hard_Class_10 | HLogReg fold 5/5 | fit    16.4s | prob F1 0.000 AP 0.548
+12:44:04 INFO    experiment: [dbpedia_100k] Hard_Class_10: finished in 386s
+12:44:04 INFO    train_evaluate: [dbpedia_100k] Hard_Class_10 saved -- 20/20 targets done, 67 min elapsed, ~0 min left
+12:44:04 INFO    train_evaluate: [dbpedia_100k] results in /Users/navis/Sviluppo/spmjournal/sphm4kg/out/dbpedia_100k/full_evaluation

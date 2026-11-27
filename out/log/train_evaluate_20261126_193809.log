@@ -1,0 +1,2 @@
+19:38:09 INFO    train_evaluate: Command: src/train_evaluate.py --datasets whow_5 --n-jobs 2 --run-name full_evaluation
+19:38:09 ERROR   train_evaluate: [whow_5] no targets in /Users/navis/Sviluppo/spmjournal/sphm4kg/data/targets/whow_5: run target_generator.py first

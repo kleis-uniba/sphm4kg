@@ -1,0 +1,25 @@
+18:39:01 INFO    train_evaluate: Command: src/train_evaluate.py --datasets arco_5 --n-jobs 2 --run-name full_evaluation
+18:39:01 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/arco_5
+18:39:01 INFO    MBM.pipeline: KG 'arco_5': 199110 individuals, 1124 features {'class': 440, 'some': 684, 'some_inv': 0, 'some_data': 0}, 2771516 memberships, non-empty features: 616
+18:39:01 INFO    MBM.features: Feature selection: {'all': 1124, 'kinds': 1124, 'support': 457, 'deduplicated': 344, 'max_features': 256, 'selected': 256}
+18:39:01 INFO    train_evaluate: [arco_5] X = (199110, 256) after variable reduction (jdset), 20 targets
+18:39:01 INFO    train_evaluate: [arco_5] Simple_Class_01: 3/4 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Simple_Class_02: 3/4 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Simple_Class_03: 4/4 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Simple_Class_04: 2/2 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Simple_Class_05: 4/4 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Simple_Class_06: 4/4 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Simple_Class_07: 3/3 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Simple_Class_08: 3/3 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Simple_Class_09: 2/3 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Simple_Class_10: 3/3 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Hard_Class_01: 7/7 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Hard_Class_02: 4/4 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Hard_Class_03: 4/4 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Hard_Class_04: 4/4 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Hard_Class_05: 5/6 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Hard_Class_06: 6/6 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Hard_Class_07: 7/7 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Hard_Class_08: 4/4 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Hard_Class_09: 4/6 target literals in the model input
+18:39:01 INFO    train_evaluate: [arco_5] Hard_Class_10: 4/4 target literals in the model input

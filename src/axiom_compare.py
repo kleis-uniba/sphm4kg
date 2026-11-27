@@ -7,6 +7,12 @@ python3 axiom_compare.py --onto ["lubm", "financial", "ntnames", "krkrzeroone"]
 
 """
 
+# [journal refactoring] NOTE: exploratory script of the conference version, kept
+# unchanged (hard-coded LUBM feature indices, Owlready2 + Pellet pipeline). The
+# new pipeline stores the extracted axioms of every fold in folds.csv
+# (column "axiom") and the gold definitions in data/targets/<ds>/targets.json.
+
+
 import argparse
 import os
 import pickle
