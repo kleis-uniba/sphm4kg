@@ -33,6 +33,7 @@ import numpy as np
 from sklearn.base import clone
 from sklearn.model_selection import StratifiedKFold
 
+from .axioms import shorten_dnf
 from .dnf import dnf_extension, dnf_to_dl
 from .incompleteness import hide_labels
 from .metrics import SELECTION_SCORES, classification_metrics
@@ -98,7 +99,8 @@ def evaluate_target(*, target_name: str, target_kind: str, y: np.ndarray, X: np.
                     feature_names: list[str], models: dict, n_splits: int, seed: int,
                     selection_criterion: str = "f1", torch_threads: int | None = None,
                     extra: dict | None = None, log_level: str = "INFO",
-                    log_file: str | None = None, label_hiding: float = 0.0) -> list[dict]:
+                    log_file: str | None = None, label_hiding: float = 0.0,
+                    implications=None) -> list[dict]:
     """Run stratified k-fold CV of every model on one target. Returns rows.
 
     Progress is logged per model and fold. With --n-jobs > 1 this function runs
@@ -161,6 +163,10 @@ def evaluate_target(*, target_name: str, target_kind: str, y: np.ndarray, X: np.
             # "Rule" rows of the baselines (kept for the legacy pickle)
             row["AUC_labels"] = classification_metrics(y[te], pred)["AUC"]
             row.update(_effective_components(model))
+            if hasattr(model, "c_"):  # LogReg_PU: estimated share of labelled positives
+                row["pu_c"] = round(float(model.c_), 4)
+            if hasattr(model, "describe"):  # RIPPER: the learnt rule set and its size
+                row.update(model.describe(feature_names))
             rows.append(row)
             msg = (f"{tag} | {model_name:7s} fold {fold + 1}/{len(folds)} | fit {fit_s:7.1f}s | "
                    f"prob F1 {row['F1']:.3f} AP {row['AP']:.3f}")
@@ -183,6 +189,18 @@ def evaluate_target(*, target_name: str, target_kind: str, y: np.ndarray, X: np.
                     "axiom_n_disjuncts": sum(1 for c in dnf if c),
                     "axiom_n_literals": int(sum(len(c) for c in dnf)),
                 })
+                if implications is not None:
+                    # [journal] TBox-based shortening (MBM/axioms.py): same
+                    # extension on closed data, so the metrics above also hold
+                    # for it; axiom_short_same_ext checks it on the test fold.
+                    short = shorten_dnf(dnf, implications)
+                    rows[-1].update({
+                        "axiom_short": dnf_to_dl(short, feature_names),
+                        "axiom_short_n_disjuncts": len(short),
+                        "axiom_short_n_literals": int(sum(len(c) for c in short)),
+                        "axiom_short_same_ext": bool(np.array_equal(
+                            dnf_extension(X_bool[te], short), np.asarray(y_rule).astype(bool))),
+                    })
                 msg += f" | axiom F1 {rows[-1]['F1']:.3f} ({rows[-1]['fit_seconds']:.1f}s)"
             log.info(msg)
     log.info("%s: finished in %.0fs", tag, time.time() - t_target)

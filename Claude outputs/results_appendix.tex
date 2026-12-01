@@ -1,0 +1,194 @@
+\begin{table}[tbp]
+\centering
+\caption{Precision on the positive class, averaged over the targets of each KG, for the probabilistic predictions and for the extracted axioms (rule sets for RIPPER). For each KG, the best value over all the models in the table is in bold and the second best is underlined; ``-'': not available.}
+\label{tab:results-p}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lcccccccccccc}
+\toprule
+ & \multicolumn{7}{c}{\textbf{Probabilistic predictions}} & \multicolumn{5}{c}{\textbf{Axioms / rules}} \\
+\cmidrule(lr){2-8} \cmidrule(lr){9-13}
+\textbf{KG} & \rotatebox{90}{\textbf{MBNB}} & \rotatebox{90}{\textbf{HB-EM}} & \rotatebox{90}{\textbf{HB-VB}} & \rotatebox{90}{\textbf{HB-SGD}} & \rotatebox{90}{\textbf{LogReg}} & \rotatebox{90}{\textbf{HLogReg}} & \rotatebox{90}{\textbf{Tree}} & \rotatebox{90}{\textbf{MBNB}} & \rotatebox{90}{\textbf{HB-EM}} & \rotatebox{90}{\textbf{HB-VB}} & \rotatebox{90}{\textbf{HB-SGD}} & \rotatebox{90}{\textbf{RIPPER}} \\
+\midrule
+\multicolumn{13}{l}{\emph{Simple targets}} \\
+\ds{ArCo-5} & 0.934 & 0.976 & 0.927 & 0.902 & \textbf{1.000} & 0.442 & \underline{0.989} & 0.866 & 0.980 & 0.968 & 0.927 & - \\
+\ds{ArCo-10} & 0.801 & \underline{0.975} & 0.936 & 0.912 & \textbf{1.000} & 0.535 & 0.974 & 0.615 & 0.906 & 0.967 & 0.968 & - \\
+\ds{ArCo-20} & 0.814 & 0.969 & 0.961 & 0.897 & \textbf{1.000} & 0.698 & \underline{0.999} & 0.845 & 0.988 & 0.908 & 0.898 & \textbf{1.000} \\
+\ds{YAGO3-10} & 0.641 & 0.881 & 0.884 & 0.865 & \textbf{1.000} & 0.675 & \underline{0.999} & 0.812 & 0.982 & 0.984 & 0.978 & - \\
+\ds{YAGO3-39k} & 0.635 & 0.945 & 0.937 & 0.901 & \textbf{1.000} & 0.726 & \textbf{1.000} & 0.890 & \underline{0.980} & 0.976 & 0.955 & - \\
+\ds{YAGO4-20} & 0.764 & 0.941 & 0.894 & 0.739 & \textbf{1.000} & 0.602 & \underline{0.983} & 0.948 & \textbf{1.000} & 0.975 & 0.943 & - \\
+\ds{DBpedia-50k} & 0.750 & 0.987 & 0.948 & 0.769 & \textbf{1.000} & 0.461 & 0.992 & 0.961 & \textbf{1.000} & \underline{0.996} & 0.982 & - \\
+\ds{DBpedia-100k} & 0.760 & 0.910 & 0.902 & 0.771 & \textbf{1.000} & 0.512 & \underline{0.985} & 0.867 & 0.963 & 0.901 & 0.872 & - \\
+\ds{ERA-90} & 0.804 & 0.969 & \underline{0.991} & 0.975 & \textbf{1.000} & 0.897 & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & - \\
+\ds{ERA-95} & 0.574 & \textbf{1.000} & 0.988 & 0.971 & \textbf{1.000} & 0.780 & 0.995 & 0.935 & \textbf{1.000} & \textbf{1.000} & \underline{0.996} & - \\
+\midrule
+\multicolumn{13}{l}{\emph{Hard targets}} \\
+\ds{ArCo-5} & 0.736 & 0.861 & 0.817 & 0.728 & \textbf{1.000} & 0.512 & 0.966 & 0.982 & 0.937 & \underline{0.999} & 0.967 & - \\
+\ds{ArCo-10} & 0.708 & 0.901 & 0.852 & 0.871 & \textbf{0.993} & 0.424 & 0.965 & 0.855 & \underline{0.990} & 0.971 & 0.914 & - \\
+\ds{ArCo-20} & 0.578 & 0.931 & 0.940 & 0.705 & \underline{0.993} & 0.455 & 0.961 & 0.862 & 0.968 & 0.907 & 0.863 & \textbf{0.999} \\
+\ds{YAGO3-10} & 0.604 & 0.937 & 0.874 & 0.808 & 0.991 & 0.383 & 0.972 & 0.911 & 0.994 & \underline{0.997} & \textbf{1.000} & - \\
+\ds{YAGO3-39k} & 0.491 & 0.925 & 0.910 & 0.780 & 0.993 & 0.438 & 0.984 & 0.900 & 0.962 & \textbf{0.997} & \underline{0.995} & - \\
+\ds{YAGO4-20} & 0.601 & 0.936 & 0.872 & 0.556 & \underline{0.994} & 0.405 & 0.986 & 0.990 & \textbf{1.000} & \textbf{1.000} & 0.992 & - \\
+\ds{DBpedia-50k} & 0.506 & 0.848 & 0.789 & 0.488 & \underline{0.992} & 0.000 & 0.975 & 0.920 & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & - \\
+\ds{DBpedia-100k} & 0.692 & 0.957 & 0.864 & 0.716 & \underline{0.999} & 0.223 & 0.966 & 0.917 & \textbf{1.000} & \textbf{1.000} & 0.972 & - \\
+\ds{ERA-90} & 0.733 & 0.957 & 0.920 & 0.871 & \underline{0.999} & 0.867 & 0.978 & 0.985 & \textbf{1.000} & \textbf{1.000} & 0.997 & - \\
+\ds{ERA-95} & 0.464 & 0.979 & 0.973 & 0.906 & \underline{0.997} & 0.472 & 0.976 & 0.666 & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & - \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[tbp]
+\centering
+\caption{Recall on the positive class, averaged over the targets of each KG, for the probabilistic predictions and for the extracted axioms (rule sets for RIPPER). For each KG, the best value over all the models in the table is in bold and the second best is underlined; ``-'': not available.}
+\label{tab:results-r}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lcccccccccccc}
+\toprule
+ & \multicolumn{7}{c}{\textbf{Probabilistic predictions}} & \multicolumn{5}{c}{\textbf{Axioms / rules}} \\
+\cmidrule(lr){2-8} \cmidrule(lr){9-13}
+\textbf{KG} & \rotatebox{90}{\textbf{MBNB}} & \rotatebox{90}{\textbf{HB-EM}} & \rotatebox{90}{\textbf{HB-VB}} & \rotatebox{90}{\textbf{HB-SGD}} & \rotatebox{90}{\textbf{LogReg}} & \rotatebox{90}{\textbf{HLogReg}} & \rotatebox{90}{\textbf{Tree}} & \rotatebox{90}{\textbf{MBNB}} & \rotatebox{90}{\textbf{HB-EM}} & \rotatebox{90}{\textbf{HB-VB}} & \rotatebox{90}{\textbf{HB-SGD}} & \rotatebox{90}{\textbf{RIPPER}} \\
+\midrule
+\multicolumn{13}{l}{\emph{Simple targets}} \\
+\ds{ArCo-5} & 0.997 & \underline{0.998} & \underline{0.998} & 0.990 & \textbf{1.000} & 0.278 & 0.967 & 0.729 & 0.870 & 0.957 & 0.829 & - \\
+\ds{ArCo-10} & \textbf{1.000} & \underline{0.999} & 0.994 & 0.980 & \textbf{1.000} & 0.311 & 0.974 & 0.804 & 0.824 & 0.803 & 0.766 & - \\
+\ds{ArCo-20} & \textbf{1.000} & \underline{0.998} & 0.983 & 0.974 & \textbf{1.000} & 0.412 & 0.898 & 0.651 & 0.853 & 0.776 & 0.656 & \textbf{1.000} \\
+\ds{YAGO3-10} & \underline{0.994} & 0.976 & \underline{0.994} & 0.983 & \textbf{1.000} & 0.702 & 0.984 & 0.731 & 0.841 & 0.868 & 0.790 & - \\
+\ds{YAGO3-39k} & 0.974 & \underline{0.997} & 0.990 & 0.973 & \textbf{1.000} & 0.594 & \textbf{1.000} & 0.712 & 0.898 & 0.911 & 0.851 & - \\
+\ds{YAGO4-20} & \underline{0.999} & 0.996 & 0.995 & 0.988 & \textbf{1.000} & 0.680 & 0.972 & 0.694 & 0.877 & 0.832 & 0.778 & - \\
+\ds{DBpedia-50k} & \underline{0.999} & 0.998 & 0.998 & 0.940 & \textbf{1.000} & 0.420 & 0.983 & 0.749 & 0.924 & 0.912 & 0.833 & - \\
+\ds{DBpedia-100k} & \underline{0.999} & 0.996 & 0.993 & 0.973 & \textbf{1.000} & 0.466 & 0.946 & 0.740 & 0.895 & 0.930 & 0.798 & - \\
+\ds{ERA-90} & 0.998 & \textbf{1.000} & \underline{0.999} & 0.996 & \textbf{1.000} & 0.868 & \textbf{1.000} & 0.644 & 0.936 & 0.980 & 0.889 & - \\
+\ds{ERA-95} & 0.998 & \underline{0.999} & \underline{0.999} & \underline{0.999} & \textbf{1.000} & 0.563 & \textbf{1.000} & 0.565 & 0.922 & 0.922 & 0.869 & - \\
+\midrule
+\multicolumn{13}{l}{\emph{Hard targets}} \\
+\ds{ArCo-5} & 0.933 & 0.959 & \underline{0.991} & 0.978 & \textbf{1.000} & 0.354 & 0.951 & 0.683 & 0.914 & 0.928 & 0.850 & - \\
+\ds{ArCo-10} & 0.918 & 0.942 & \underline{0.981} & 0.936 & \textbf{0.995} & 0.425 & 0.906 & 0.671 & 0.723 & 0.816 & 0.769 & - \\
+\ds{ArCo-20} & 0.835 & 0.982 & 0.940 & 0.890 & \underline{0.994} & 0.260 & 0.888 & 0.507 & 0.894 & 0.893 & 0.568 & \textbf{0.999} \\
+\ds{YAGO3-10} & 0.923 & 0.939 & \underline{0.982} & \underline{0.982} & \textbf{0.992} & 0.429 & 0.964 & 0.752 & 0.876 & 0.913 & 0.840 & - \\
+\ds{YAGO3-39k} & 0.913 & 0.964 & \underline{0.972} & 0.967 & \textbf{0.993} & 0.414 & 0.932 & 0.691 & 0.904 & 0.894 & 0.837 & - \\
+\ds{YAGO4-20} & 0.909 & 0.972 & \underline{0.980} & 0.954 & \textbf{0.995} & 0.359 & 0.949 & 0.668 & 0.939 & 0.923 & 0.822 & - \\
+\ds{DBpedia-50k} & 0.875 & 0.969 & 0.962 & \underline{0.970} & \textbf{0.998} & 0.000 & 0.861 & 0.517 & 0.902 & 0.787 & 0.754 & - \\
+\ds{DBpedia-100k} & 0.892 & \underline{0.983} & 0.976 & 0.945 & \textbf{1.000} & 0.167 & 0.931 & 0.693 & 0.961 & 0.952 & 0.864 & - \\
+\ds{ERA-90} & 0.949 & 0.994 & 0.993 & 0.973 & \textbf{1.000} & 0.523 & \underline{0.998} & 0.847 & 0.939 & 0.948 & 0.886 & - \\
+\ds{ERA-95} & 0.977 & 0.967 & \underline{0.992} & 0.979 & \textbf{0.998} & 0.458 & 0.973 & 0.817 & 0.952 & 0.959 & 0.923 & - \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[tbp]
+\centering
+\caption{MCC, averaged over the targets of each KG, for the probabilistic predictions and for the extracted axioms (rule sets for RIPPER). For each KG, the best value over all the models in the table is in bold and the second best is underlined; ``-'': not available.}
+\label{tab:results-mcc}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lcccccccccccc}
+\toprule
+ & \multicolumn{7}{c}{\textbf{Probabilistic predictions}} & \multicolumn{5}{c}{\textbf{Axioms / rules}} \\
+\cmidrule(lr){2-8} \cmidrule(lr){9-13}
+\textbf{KG} & \rotatebox{90}{\textbf{MBNB}} & \rotatebox{90}{\textbf{HB-EM}} & \rotatebox{90}{\textbf{HB-VB}} & \rotatebox{90}{\textbf{HB-SGD}} & \rotatebox{90}{\textbf{LogReg}} & \rotatebox{90}{\textbf{HLogReg}} & \rotatebox{90}{\textbf{Tree}} & \rotatebox{90}{\textbf{MBNB}} & \rotatebox{90}{\textbf{HB-EM}} & \rotatebox{90}{\textbf{HB-VB}} & \rotatebox{90}{\textbf{HB-SGD}} & \rotatebox{90}{\textbf{RIPPER}} \\
+\midrule
+\multicolumn{13}{l}{\emph{Simple targets}} \\
+\ds{ArCo-5} & 0.952 & \underline{0.983} & 0.949 & 0.929 & \textbf{1.000} & 0.258 & 0.970 & 0.696 & 0.897 & 0.949 & 0.787 & - \\
+\ds{ArCo-10} & 0.858 & \underline{0.984} & 0.956 & 0.927 & \textbf{1.000} & 0.327 & 0.964 & 0.486 & 0.801 & 0.847 & 0.819 & - \\
+\ds{ArCo-20} & 0.864 & \underline{0.979} & 0.966 & 0.921 & \textbf{1.000} & 0.449 & 0.931 & 0.574 & 0.893 & 0.745 & 0.663 & \textbf{1.000} \\
+\ds{YAGO3-10} & 0.730 & 0.911 & 0.918 & 0.894 & \textbf{1.000} & 0.616 & \underline{0.986} & 0.657 & 0.888 & 0.905 & 0.842 & - \\
+\ds{YAGO3-39k} & 0.691 & \underline{0.962} & 0.953 & 0.913 & \textbf{1.000} & 0.606 & \textbf{1.000} & 0.718 & 0.922 & 0.924 & 0.865 & - \\
+\ds{YAGO4-20} & 0.828 & 0.956 & 0.916 & 0.798 & \textbf{1.000} & 0.579 & \underline{0.972} & 0.745 & 0.918 & 0.864 & 0.805 & - \\
+\ds{DBpedia-50k} & 0.829 & \underline{0.992} & 0.965 & 0.797 & \textbf{1.000} & 0.405 & 0.983 & 0.802 & 0.952 & 0.939 & 0.870 & - \\
+\ds{DBpedia-100k} & 0.830 & 0.940 & 0.933 & 0.821 & \textbf{1.000} & 0.388 & \underline{0.953} & 0.716 & 0.907 & 0.886 & 0.765 & - \\
+\ds{ERA-90} & 0.863 & 0.977 & \underline{0.994} & 0.980 & \textbf{1.000} & 0.841 & \textbf{1.000} & 0.763 & 0.960 & 0.987 & 0.924 & - \\
+\ds{ERA-95} & 0.684 & \textbf{1.000} & 0.993 & 0.982 & \textbf{1.000} & 0.625 & \underline{0.997} & 0.658 & 0.953 & 0.954 & 0.920 & - \\
+\midrule
+\multicolumn{13}{l}{\emph{Hard targets}} \\
+\ds{ArCo-5} & 0.779 & 0.887 & 0.869 & 0.796 & \textbf{1.000} & 0.327 & 0.947 & 0.780 & 0.900 & \underline{0.954} & 0.880 & - \\
+\ds{ArCo-10} & 0.744 & 0.892 & 0.886 & 0.876 & \textbf{0.993} & 0.356 & \underline{0.919} & 0.663 & 0.810 & 0.866 & 0.789 & - \\
+\ds{ArCo-20} & 0.655 & 0.952 & 0.934 & 0.765 & \underline{0.992} & 0.295 & 0.914 & 0.628 & 0.921 & 0.884 & 0.651 & \textbf{0.999} \\
+\ds{YAGO3-10} & 0.655 & 0.922 & 0.908 & 0.857 & \textbf{0.989} & 0.357 & \underline{0.959} & 0.752 & 0.912 & 0.942 & 0.892 & - \\
+\ds{YAGO3-39k} & 0.564 & 0.926 & 0.929 & 0.823 & \textbf{0.992} & 0.355 & \underline{0.944} & 0.688 & 0.907 & 0.933 & 0.893 & - \\
+\ds{YAGO4-20} & 0.673 & 0.946 & 0.901 & 0.650 & \textbf{0.994} & 0.343 & 0.960 & 0.780 & \underline{0.963} & 0.953 & 0.881 & - \\
+\ds{DBpedia-50k} & 0.636 & 0.897 & 0.857 & 0.652 & \textbf{0.994} & 0.000 & 0.909 & 0.642 & \underline{0.945} & 0.878 & 0.859 & - \\
+\ds{DBpedia-100k} & 0.719 & 0.962 & 0.897 & 0.769 & \textbf{0.999} & 0.155 & 0.931 & 0.739 & \underline{0.975} & 0.970 & 0.896 & - \\
+\ds{ERA-90} & 0.792 & 0.970 & 0.947 & 0.907 & \textbf{0.999} & 0.582 & \underline{0.983} & 0.893 & 0.963 & 0.968 & 0.930 & - \\
+\ds{ERA-95} & 0.580 & 0.968 & \underline{0.978} & 0.924 & \textbf{0.997} & 0.416 & 0.965 & 0.640 & 0.972 & 0.976 & 0.955 & - \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[tbp]
+\centering
+\caption{AUC, averaged over the targets of each KG, for the probabilistic predictions. For each KG, the best value over all the models in the table is in bold and the second best is underlined; ``-'': not available.}
+\label{tab:results-auc}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lccccccc}
+\toprule
+ & \multicolumn{7}{c}{\textbf{Probabilistic predictions}} \\
+\cmidrule(lr){2-8}
+\textbf{KG} & \rotatebox{90}{\textbf{MBNB}} & \rotatebox{90}{\textbf{HB-EM}} & \rotatebox{90}{\textbf{HB-VB}} & \rotatebox{90}{\textbf{HB-SGD}} & \rotatebox{90}{\textbf{LogReg}} & \rotatebox{90}{\textbf{HLogReg}} & \rotatebox{90}{\textbf{Tree}} \\
+\midrule
+\multicolumn{8}{l}{\emph{Simple targets}} \\
+\ds{ArCo-5} & \textbf{1.000} & \textbf{1.000} & \underline{0.999} & 0.996 & \textbf{1.000} & 0.813 & 0.984 \\
+\ds{ArCo-10} & \textbf{1.000} & \textbf{1.000} & \underline{0.999} & 0.998 & \textbf{1.000} & 0.814 & 0.988 \\
+\ds{ArCo-20} & \textbf{1.000} & \underline{0.999} & 0.997 & 0.996 & \textbf{1.000} & 0.893 & 0.985 \\
+\ds{YAGO3-10} & 0.995 & 0.997 & \underline{0.998} & 0.997 & \textbf{1.000} & 0.926 & 0.996 \\
+\ds{YAGO3-39k} & 0.995 & \textbf{1.000} & \underline{0.999} & 0.996 & \textbf{1.000} & 0.928 & \textbf{1.000} \\
+\ds{YAGO4-20} & \underline{0.998} & \textbf{1.000} & \underline{0.998} & 0.992 & \textbf{1.000} & 0.922 & 0.993 \\
+\ds{DBpedia-50k} & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & \underline{0.994} & \textbf{1.000} & 0.923 & 0.991 \\
+\ds{DBpedia-100k} & \textbf{1.000} & \underline{0.999} & 0.998 & 0.994 & \textbf{1.000} & 0.865 & 0.986 \\
+\ds{ERA-90} & \underline{0.999} & \textbf{1.000} & \textbf{1.000} & \underline{0.999} & \textbf{1.000} & 0.976 & \textbf{1.000} \\
+\ds{ERA-95} & \underline{0.994} & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} & 0.939 & \textbf{1.000} \\
+\midrule
+\multicolumn{8}{l}{\emph{Hard targets}} \\
+\ds{ArCo-5} & 0.988 & 0.994 & \underline{0.997} & 0.992 & \textbf{1.000} & 0.833 & 0.995 \\
+\ds{ArCo-10} & 0.972 & \underline{0.995} & 0.993 & 0.987 & \textbf{1.000} & 0.818 & 0.985 \\
+\ds{ArCo-20} & 0.979 & \textbf{0.999} & \underline{0.998} & 0.989 & \textbf{0.999} & 0.875 & 0.996 \\
+\ds{YAGO3-10} & 0.960 & 0.990 & \underline{0.995} & 0.991 & \textbf{0.999} & 0.860 & 0.992 \\
+\ds{YAGO3-39k} & 0.949 & 0.995 & \underline{0.997} & 0.985 & \textbf{1.000} & 0.868 & 0.988 \\
+\ds{YAGO4-20} & 0.971 & \underline{0.998} & 0.993 & 0.974 & \textbf{1.000} & 0.900 & 0.995 \\
+\ds{DBpedia-50k} & 0.972 & \underline{0.998} & 0.995 & 0.990 & \textbf{1.000} & 0.829 & 0.978 \\
+\ds{DBpedia-100k} & 0.971 & \underline{0.997} & 0.994 & 0.984 & \textbf{1.000} & 0.863 & 0.989 \\
+\ds{ERA-90} & 0.982 & \underline{0.999} & \underline{0.999} & 0.998 & \textbf{1.000} & 0.833 & 0.998 \\
+\ds{ERA-95} & 0.965 & \underline{0.999} & \underline{0.999} & 0.996 & \textbf{1.000} & 0.946 & 0.993 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[tbp]
+\centering
+\caption{Average precision, averaged over the targets of each KG, for the probabilistic predictions. For each KG, the best value over all the models in the table is in bold and the second best is underlined; ``-'': not available.}
+\label{tab:results-ap}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lccccccc}
+\toprule
+ & \multicolumn{7}{c}{\textbf{Probabilistic predictions}} \\
+\cmidrule(lr){2-8}
+\textbf{KG} & \rotatebox{90}{\textbf{MBNB}} & \rotatebox{90}{\textbf{HB-EM}} & \rotatebox{90}{\textbf{HB-VB}} & \rotatebox{90}{\textbf{HB-SGD}} & \rotatebox{90}{\textbf{LogReg}} & \rotatebox{90}{\textbf{HLogReg}} & \rotatebox{90}{\textbf{Tree}} \\
+\midrule
+\multicolumn{8}{l}{\emph{Simple targets}} \\
+\ds{ArCo-5} & \underline{0.999} & \underline{0.999} & 0.998 & 0.990 & \textbf{1.000} & 0.562 & 0.973 \\
+\ds{ArCo-10} & \textbf{1.000} & \underline{0.999} & 0.997 & 0.993 & \textbf{1.000} & 0.623 & 0.979 \\
+\ds{ArCo-20} & \underline{0.999} & \underline{0.999} & 0.996 & 0.984 & \textbf{1.000} & 0.713 & 0.948 \\
+\ds{YAGO3-10} & 0.968 & 0.989 & \underline{0.994} & 0.986 & \textbf{1.000} & 0.697 & 0.993 \\
+\ds{YAGO3-39k} & 0.989 & \underline{0.999} & 0.993 & 0.978 & \textbf{1.000} & 0.738 & \textbf{1.000} \\
+\ds{YAGO4-20} & 0.989 & \underline{0.999} & 0.997 & 0.977 & \textbf{1.000} & 0.694 & 0.980 \\
+\ds{DBpedia-50k} & \underline{0.999} & \underline{0.999} & \underline{0.999} & 0.987 & \textbf{1.000} & 0.752 & 0.984 \\
+\ds{DBpedia-100k} & \underline{0.999} & 0.996 & 0.995 & 0.983 & \textbf{1.000} & 0.669 & 0.967 \\
+\ds{ERA-90} & \underline{0.999} & \textbf{1.000} & \textbf{1.000} & \underline{0.999} & \textbf{1.000} & 0.912 & \textbf{1.000} \\
+\ds{ERA-95} & 0.985 & \textbf{1.000} & \textbf{1.000} & \underline{0.999} & \textbf{1.000} & 0.750 & \underline{0.999} \\
+\midrule
+\multicolumn{8}{l}{\emph{Hard targets}} \\
+\ds{ArCo-5} & 0.941 & \underline{0.984} & \underline{0.984} & 0.964 & \textbf{1.000} & 0.559 & 0.971 \\
+\ds{ArCo-10} & 0.906 & \underline{0.982} & 0.974 & 0.955 & \textbf{0.998} & 0.531 & 0.947 \\
+\ds{ArCo-20} & 0.827 & \underline{0.987} & 0.986 & 0.904 & \textbf{0.996} & 0.487 & 0.947 \\
+\ds{YAGO3-10} & 0.854 & 0.975 & 0.959 & 0.952 & \textbf{0.996} & 0.523 & \underline{0.979} \\
+\ds{YAGO3-39k} & 0.815 & \underline{0.986} & 0.978 & 0.918 & \textbf{0.998} & 0.597 & 0.972 \\
+\ds{YAGO4-20} & 0.884 & \underline{0.989} & 0.964 & 0.909 & \textbf{0.997} & 0.547 & 0.978 \\
+\ds{DBpedia-50k} & 0.816 & \underline{0.981} & 0.954 & 0.926 & \textbf{0.993} & 0.460 & 0.925 \\
+\ds{DBpedia-100k} & 0.899 & 0.975 & \underline{0.979} & 0.940 & \textbf{1.000} & 0.580 & 0.969 \\
+\ds{ERA-90} & 0.948 & 0.990 & 0.989 & 0.983 & \textbf{1.000} & 0.565 & \underline{0.992} \\
+\ds{ERA-95} & 0.916 & 0.993 & \underline{0.994} & 0.985 & \textbf{0.999} & 0.794 & 0.968 \\
+\bottomrule
+\end{tabular}
+\end{table}

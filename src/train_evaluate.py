@@ -45,7 +45,7 @@ from MBM.incompleteness import hide_memberships
 from MBM.kg_data import implication_closure
 from MBM.kg_data import ExtractionOptions
 from MBM.metrics import LEGACY_METRICS, METRICS
-from MBM.model_zoo import (ALL_MODELS, AXIOM_MODELS, BASELINE_C, HB_PRESETS, VB_BETA_PRIOR,
+from MBM.model_zoo import (ALL_MODELS, AXIOM_MODELS, BASELINE_C, EXTRA_MODELS, HB_PRESETS, VB_BETA_PRIOR,
                            VB_N_INIT, build_models)
 from MBM.pipeline import prepare, selection_config, setup_logging
 from MBM.targets import load_targets
@@ -56,7 +56,8 @@ log = logging.getLogger("train_evaluate")
 def parse_args():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--datasets", nargs="+", default=["all"])
-    ap.add_argument("--models", nargs="+", default=ALL_MODELS, choices=ALL_MODELS)
+    ap.add_argument("--models", nargs="+", default=ALL_MODELS, choices=ALL_MODELS + EXTRA_MODELS,
+                    help=f"default: {' '.join(ALL_MODELS)}; extra (only if listed): {' '.join(EXTRA_MODELS)}")
     ap.add_argument("--hb-preset", default="effective", choices=sorted(HB_PRESETS),
                     help="hyper-parameters of the hierarchical models (see MBM/model_zoo.py)")
     ap.add_argument("--vb-restarts", type=int, default=None,
@@ -127,8 +128,12 @@ def run_dataset(name: str, args) -> None:
     X = dense_matrix(data.kg, data.selection)
     names = [f.name for f in vocab]
     missing_stats = None
+    # TBox implications between the model features (transitive, also through
+    # features not selected): used to re-close the data after hiding facts and
+    # to shorten the extracted axioms (MBM/axioms.py)
+    S_sel = implication_closure(data.kg, data.selection.indices)
     if args.missing_rate > 0:
-        S = None if args.no_reclosure else implication_closure(data.kg, data.selection.indices)
+        S = None if args.no_reclosure else S_sel
         X, missing_stats = hide_memberships(X, args.missing_rate, seed=args.seed, implications=S)
         log.info("[%s] incompleteness: %s", name, missing_stats)
     log.info("[%s] X = %s after variable reduction (%s), %d targets", name, X.shape,
@@ -168,15 +173,16 @@ def run_dataset(name: str, args) -> None:
         in_input = [sel_pos[i] for i in lits if i in sel_pos]
         log.info("[%s] %s: %d/%d target literals in the model input", name, tname,
                  len(in_input), len(lits))
-        Xt, nt = X, names
+        Xt, nt, St = X, names, S_sel
         if args.exclude_target_features:
             keep = np.setdiff1d(np.arange(X.shape[1]), in_input)
             Xt, nt = X[:, keep], [names[i] for i in keep]
+            St = S_sel[keep][:, keep].tocsr()
         jobs.append(dict(target_name=tname, target_kind=kind, y=targets.Y[:, k], X=Xt,
                          feature_names=nt, models=models, n_splits=args.folds, seed=args.seed,
                          selection_criterion=args.selection, torch_threads=args.torch_threads,
                          log_level=args.log_level, log_file=str(args.log_file),
-                         label_hiding=args.label_hiding,
+                         label_hiding=args.label_hiding, implications=St,
                          extra={"dataset": name,
                                 "missing_rate": args.missing_rate,
                                 "definition": targets.definitions[k]["dl"],

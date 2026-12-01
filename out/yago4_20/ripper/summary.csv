@@ -1,0 +1,3 @@
+kind,model,mode,P_mean,P_std,R_mean,R_std,F1_mean,F1_std,P_w_mean,P_w_std,R_w_mean,R_w_std,F1_w_mean,F1_w_std,ACC_mean,ACC_std,BACC_mean,BACC_std,MCC_mean,MCC_std,AUC_mean,AUC_std,AP_mean,AP_std,n_targets
+hard,RIPPER,prob,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,10
+simple,RIPPER,prob,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,10

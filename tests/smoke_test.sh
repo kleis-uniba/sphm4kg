@@ -19,6 +19,10 @@ python3 "$REPO/src/inspect_targets.py" synth_uni
 python3 "$REPO/src/train_evaluate.py" --datasets synth_uni --max-targets 1 --n-jobs 2 --run-name smoke
 python3 "$REPO/src/train_evaluate.py" --datasets synth_uni --max-targets 1 --missing-rate 0.3 --run-name smoke_miss
 python3 "$REPO/src/train_evaluate.py" --datasets synth_uni --max-targets 1 --label-hiding 0.3 --missing-rate 0.3
+# extra baselines (run only when listed), on the same folds as the default run
+python3 "$REPO/src/train_evaluate.py" --datasets synth_uni --max-targets 1 --models LogReg_PU RIPPER --run-name smoke_extra
+# post-hoc shortening of the axioms of an existing run (idempotent)
+python3 "$REPO/src/shorten_axioms.py" "$SPHM_OUT_DIR/synth_uni/smoke" "$SPHM_OUT_DIR/synth_uni/smoke_miss"
 python3 "$REPO/src/statistical_test.py" "$SPHM_OUT_DIR/synth_uni/smoke/folds.csv" --metrics F1 --mode prob axiom
 cat "$SPHM_OUT_DIR/synth_uni/smoke/summary.md"
 echo "SMOKE TEST OK"
