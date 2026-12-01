@@ -1,0 +1,208 @@
+11:00:03 INFO    train_evaluate: Command: src/train_evaluate.py --datasets arco_20 --models LogReg_PU --missing-rate 0.5 --label-hiding 0.5 --run-name pu_mr05_lab05
+11:00:03 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/arco_20
+11:00:03 INFO    MBM.pipeline: KG 'arco_20': 16168 individuals, 818 features {'class': 334, 'some': 484, 'some_inv': 0, 'some_data': 0}, 213212 memberships, non-empty features: 285
+11:00:03 INFO    MBM.features: Feature selection: {'all': 818, 'kinds': 818, 'support': 178, 'deduplicated': 124, 'selected': 124}
+11:00:03 INFO    train_evaluate: [arco_20] incompleteness: {'rate': 0.5, 'reclosure': True, 'memberships_available': 190395, 'hidden_raw': 0.50053, 'restored': 45594, 'hidden_effective': 0.26106}
+11:00:03 INFO    train_evaluate: [arco_20] X = (16168, 124) after variable reduction (jdset), 20 targets
+11:00:03 INFO    train_evaluate: [arco_20] Simple_Class_01: 4/4 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Simple_Class_02: 3/3 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Simple_Class_03: 3/3 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Simple_Class_04: 3/3 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Simple_Class_05: 2/3 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Simple_Class_06: 2/3 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Simple_Class_07: 3/3 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Simple_Class_08: 4/4 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Simple_Class_09: 4/5 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Simple_Class_10: 5/5 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Hard_Class_01: 7/7 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Hard_Class_02: 7/7 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Hard_Class_03: 8/8 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Hard_Class_04: 6/6 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Hard_Class_05: 5/5 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Hard_Class_06: 7/7 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Hard_Class_07: 5/6 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Hard_Class_08: 8/8 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Hard_Class_09: 8/8 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] Hard_Class_10: 6/7 target literals in the model input
+11:00:03 INFO    train_evaluate: [arco_20] training 20 targets x 1 models x 5 folds (1 jobs in parallel); progress is logged per model and fold
+11:00:03 INFO    experiment: [arco_20] Simple_Class_01: started (16168 individuals, 124 features, 2332 positives)
+11:00:03 INFO    experiment: [arco_20] Simple_Class_01: label hiding ρ=0.5 -> labelled positives per training fold: [929, 928, 903, 903, 959] (of [1866, 1865, 1865, 1866, 1866])
+11:00:07 INFO    experiment: [arco_20] Simple_Class_01 | LogReg_PU fold 1/5 | fit     3.9s | prob F1 0.843 AP 0.915
+11:00:11 INFO    experiment: [arco_20] Simple_Class_01 | LogReg_PU fold 2/5 | fit     3.7s | prob F1 0.827 AP 0.888
+11:00:15 INFO    experiment: [arco_20] Simple_Class_01 | LogReg_PU fold 3/5 | fit     3.9s | prob F1 0.841 AP 0.903
+11:00:19 INFO    experiment: [arco_20] Simple_Class_01 | LogReg_PU fold 4/5 | fit     3.8s | prob F1 0.831 AP 0.918
+11:00:22 INFO    experiment: [arco_20] Simple_Class_01 | LogReg_PU fold 5/5 | fit     3.8s | prob F1 0.841 AP 0.898
+11:00:22 INFO    experiment: [arco_20] Simple_Class_01: finished in 19s
+11:00:22 INFO    train_evaluate: [arco_20] Simple_Class_01 saved -- 1/20 targets done, 0 min elapsed, ~6 min left
+11:00:22 INFO    experiment: [arco_20] Simple_Class_02: started (16168 individuals, 124 features, 3212 positives)
+11:00:22 INFO    experiment: [arco_20] Simple_Class_02: label hiding ρ=0.5 -> labelled positives per training fold: [1311, 1242, 1288, 1223, 1277] (of [2569, 2569, 2570, 2570, 2570])
+11:00:26 INFO    experiment: [arco_20] Simple_Class_02 | LogReg_PU fold 1/5 | fit     3.8s | prob F1 0.898 AP 0.977
+11:00:30 INFO    experiment: [arco_20] Simple_Class_02 | LogReg_PU fold 2/5 | fit     3.9s | prob F1 0.918 AP 0.981
+11:00:34 INFO    experiment: [arco_20] Simple_Class_02 | LogReg_PU fold 3/5 | fit     3.8s | prob F1 0.905 AP 0.975
+11:00:38 INFO    experiment: [arco_20] Simple_Class_02 | LogReg_PU fold 4/5 | fit     3.8s | prob F1 0.921 AP 0.975
+11:00:41 INFO    experiment: [arco_20] Simple_Class_02 | LogReg_PU fold 5/5 | fit     3.8s | prob F1 0.920 AP 0.976
+11:00:41 INFO    experiment: [arco_20] Simple_Class_02: finished in 19s
+11:00:41 INFO    train_evaluate: [arco_20] Simple_Class_02 saved -- 2/20 targets done, 1 min elapsed, ~6 min left
+11:00:41 INFO    experiment: [arco_20] Simple_Class_03: started (16168 individuals, 124 features, 5270 positives)
+11:00:41 INFO    experiment: [arco_20] Simple_Class_03: label hiding ρ=0.5 -> labelled positives per training fold: [2114, 2117, 2093, 2139, 2104] (of [4216, 4216, 4216, 4216, 4216])
+11:00:45 INFO    experiment: [arco_20] Simple_Class_03 | LogReg_PU fold 1/5 | fit     3.8s | prob F1 0.757 AP 0.866
+11:00:49 INFO    experiment: [arco_20] Simple_Class_03 | LogReg_PU fold 2/5 | fit     3.7s | prob F1 0.752 AP 0.862
+11:00:53 INFO    experiment: [arco_20] Simple_Class_03 | LogReg_PU fold 3/5 | fit     3.7s | prob F1 0.751 AP 0.866
+11:00:57 INFO    experiment: [arco_20] Simple_Class_03 | LogReg_PU fold 4/5 | fit     3.9s | prob F1 0.748 AP 0.866
+11:01:01 INFO    experiment: [arco_20] Simple_Class_03 | LogReg_PU fold 5/5 | fit     4.0s | prob F1 0.755 AP 0.868
+11:01:01 INFO    experiment: [arco_20] Simple_Class_03: finished in 19s
+11:01:01 INFO    train_evaluate: [arco_20] Simple_Class_03 saved -- 3/20 targets done, 1 min elapsed, ~5 min left
+11:01:01 INFO    experiment: [arco_20] Simple_Class_04: started (16168 individuals, 124 features, 1146 positives)
+11:01:01 INFO    experiment: [arco_20] Simple_Class_04: label hiding ρ=0.5 -> labelled positives per training fold: [444, 458, 474, 466, 467] (of [917, 917, 916, 917, 917])
+11:01:02 INFO    experiment: [arco_20] Simple_Class_04 | LogReg_PU fold 1/5 | fit     1.7s | prob F1 0.852 AP 0.934
+11:01:04 INFO    experiment: [arco_20] Simple_Class_04 | LogReg_PU fold 2/5 | fit     1.7s | prob F1 0.823 AP 0.927
+11:01:06 INFO    experiment: [arco_20] Simple_Class_04 | LogReg_PU fold 3/5 | fit     2.1s | prob F1 0.818 AP 0.883
+11:01:08 INFO    experiment: [arco_20] Simple_Class_04 | LogReg_PU fold 4/5 | fit     1.8s | prob F1 0.823 AP 0.909
+11:01:11 INFO    experiment: [arco_20] Simple_Class_04 | LogReg_PU fold 5/5 | fit     3.4s | prob F1 0.839 AP 0.916
+11:01:11 INFO    experiment: [arco_20] Simple_Class_04: finished in 11s
+11:01:11 INFO    train_evaluate: [arco_20] Simple_Class_04 saved -- 4/20 targets done, 1 min elapsed, ~5 min left
+11:01:11 INFO    experiment: [arco_20] Simple_Class_05: started (16168 individuals, 124 features, 3068 positives)
+11:01:11 INFO    experiment: [arco_20] Simple_Class_05: label hiding ρ=0.5 -> labelled positives per training fold: [1218, 1206, 1275, 1250, 1203] (of [2454, 2454, 2454, 2455, 2455])
+11:01:15 INFO    experiment: [arco_20] Simple_Class_05 | LogReg_PU fold 1/5 | fit     3.8s | prob F1 0.876 AP 0.935
+11:01:19 INFO    experiment: [arco_20] Simple_Class_05 | LogReg_PU fold 2/5 | fit     3.8s | prob F1 0.867 AP 0.939
+11:01:23 INFO    experiment: [arco_20] Simple_Class_05 | LogReg_PU fold 3/5 | fit     3.8s | prob F1 0.871 AP 0.943
+11:01:27 INFO    experiment: [arco_20] Simple_Class_05 | LogReg_PU fold 4/5 | fit     3.8s | prob F1 0.881 AP 0.943
+11:01:30 INFO    experiment: [arco_20] Simple_Class_05 | LogReg_PU fold 5/5 | fit     3.8s | prob F1 0.867 AP 0.935
+11:01:30 INFO    experiment: [arco_20] Simple_Class_05: finished in 19s
+11:01:30 INFO    train_evaluate: [arco_20] Simple_Class_05 saved -- 5/20 targets done, 1 min elapsed, ~4 min left
+11:01:30 INFO    experiment: [arco_20] Simple_Class_06: started (16168 individuals, 124 features, 5489 positives)
+11:01:30 INFO    experiment: [arco_20] Simple_Class_06: label hiding ρ=0.5 -> labelled positives per training fold: [2183, 2185, 2159, 2190, 2221] (of [4391, 4391, 4391, 4392, 4391])
+11:01:32 INFO    experiment: [arco_20] Simple_Class_06 | LogReg_PU fold 1/5 | fit     1.7s | prob F1 0.746 AP 0.873
+11:01:34 INFO    experiment: [arco_20] Simple_Class_06 | LogReg_PU fold 2/5 | fit     1.6s | prob F1 0.771 AP 0.872
+11:01:36 INFO    experiment: [arco_20] Simple_Class_06 | LogReg_PU fold 3/5 | fit     1.7s | prob F1 0.762 AP 0.875
+11:01:38 INFO    experiment: [arco_20] Simple_Class_06 | LogReg_PU fold 4/5 | fit     2.1s | prob F1 0.792 AP 0.881
+11:01:40 INFO    experiment: [arco_20] Simple_Class_06 | LogReg_PU fold 5/5 | fit     1.9s | prob F1 0.758 AP 0.873
+11:01:40 INFO    experiment: [arco_20] Simple_Class_06: finished in 9s
+11:01:40 INFO    train_evaluate: [arco_20] Simple_Class_06 saved -- 6/20 targets done, 2 min elapsed, ~4 min left
+11:01:40 INFO    experiment: [arco_20] Simple_Class_07: started (16168 individuals, 124 features, 2356 positives)
+11:01:40 INFO    experiment: [arco_20] Simple_Class_07: label hiding ρ=0.5 -> labelled positives per training fold: [942, 943, 944, 934, 933] (of [1885, 1885, 1884, 1885, 1885])
+11:01:42 INFO    experiment: [arco_20] Simple_Class_07 | LogReg_PU fold 1/5 | fit     2.5s | prob F1 0.887 AP 0.929
+11:01:44 INFO    experiment: [arco_20] Simple_Class_07 | LogReg_PU fold 2/5 | fit     1.8s | prob F1 0.895 AP 0.957
+11:01:46 INFO    experiment: [arco_20] Simple_Class_07 | LogReg_PU fold 3/5 | fit     1.7s | prob F1 0.865 AP 0.942
+11:01:48 INFO    experiment: [arco_20] Simple_Class_07 | LogReg_PU fold 4/5 | fit     2.2s | prob F1 0.866 AP 0.945
+11:01:50 INFO    experiment: [arco_20] Simple_Class_07 | LogReg_PU fold 5/5 | fit     2.4s | prob F1 0.870 AP 0.945
+11:01:50 INFO    experiment: [arco_20] Simple_Class_07: finished in 11s
+11:01:50 INFO    train_evaluate: [arco_20] Simple_Class_07 saved -- 7/20 targets done, 2 min elapsed, ~3 min left
+11:01:50 INFO    experiment: [arco_20] Simple_Class_08: started (16168 individuals, 124 features, 2465 positives)
+11:01:50 INFO    experiment: [arco_20] Simple_Class_08: label hiding ρ=0.5 -> labelled positives per training fold: [1011, 969, 1006, 976, 988] (of [1972, 1972, 1972, 1972, 1972])
+11:01:52 INFO    experiment: [arco_20] Simple_Class_08 | LogReg_PU fold 1/5 | fit     2.1s | prob F1 0.836 AP 0.931
+11:01:54 INFO    experiment: [arco_20] Simple_Class_08 | LogReg_PU fold 2/5 | fit     2.0s | prob F1 0.863 AP 0.936
+11:01:57 INFO    experiment: [arco_20] Simple_Class_08 | LogReg_PU fold 3/5 | fit     2.5s | prob F1 0.843 AP 0.930
+11:01:59 INFO    experiment: [arco_20] Simple_Class_08 | LogReg_PU fold 4/5 | fit     2.4s | prob F1 0.866 AP 0.943
+11:02:01 INFO    experiment: [arco_20] Simple_Class_08 | LogReg_PU fold 5/5 | fit     1.9s | prob F1 0.828 AP 0.911
+11:02:01 INFO    experiment: [arco_20] Simple_Class_08: finished in 11s
+11:02:01 INFO    train_evaluate: [arco_20] Simple_Class_08 saved -- 8/20 targets done, 2 min elapsed, ~3 min left
+11:02:01 INFO    experiment: [arco_20] Simple_Class_09: started (16168 individuals, 124 features, 7431 positives)
+11:02:01 INFO    experiment: [arco_20] Simple_Class_09: label hiding ρ=0.5 -> labelled positives per training fold: [2969, 2965, 2924, 2873, 2939] (of [5944, 5945, 5945, 5945, 5945])
+11:02:04 INFO    experiment: [arco_20] Simple_Class_09 | LogReg_PU fold 1/5 | fit     2.3s | prob F1 0.813 AP 0.916
+11:02:06 INFO    experiment: [arco_20] Simple_Class_09 | LogReg_PU fold 2/5 | fit     2.3s | prob F1 0.826 AP 0.919
+11:02:09 INFO    experiment: [arco_20] Simple_Class_09 | LogReg_PU fold 3/5 | fit     2.8s | prob F1 0.828 AP 0.920
+11:02:11 INFO    experiment: [arco_20] Simple_Class_09 | LogReg_PU fold 4/5 | fit     2.4s | prob F1 0.823 AP 0.916
+11:02:14 INFO    experiment: [arco_20] Simple_Class_09 | LogReg_PU fold 5/5 | fit     2.6s | prob F1 0.812 AP 0.910
+11:02:14 INFO    experiment: [arco_20] Simple_Class_09: finished in 13s
+11:02:14 INFO    train_evaluate: [arco_20] Simple_Class_09 saved -- 9/20 targets done, 2 min elapsed, ~3 min left
+11:02:14 INFO    experiment: [arco_20] Simple_Class_10: started (16168 individuals, 124 features, 1869 positives)
+11:02:14 INFO    experiment: [arco_20] Simple_Class_10: label hiding ρ=0.5 -> labelled positives per training fold: [763, 763, 754, 752, 749] (of [1495, 1495, 1495, 1495, 1496])
+11:02:18 INFO    experiment: [arco_20] Simple_Class_10 | LogReg_PU fold 1/5 | fit     3.8s | prob F1 0.847 AP 0.922
+11:02:22 INFO    experiment: [arco_20] Simple_Class_10 | LogReg_PU fold 2/5 | fit     3.9s | prob F1 0.886 AP 0.938
+11:02:26 INFO    experiment: [arco_20] Simple_Class_10 | LogReg_PU fold 3/5 | fit     4.0s | prob F1 0.867 AP 0.940
+11:02:29 INFO    experiment: [arco_20] Simple_Class_10 | LogReg_PU fold 4/5 | fit     3.9s | prob F1 0.845 AP 0.922
+11:02:33 INFO    experiment: [arco_20] Simple_Class_10 | LogReg_PU fold 5/5 | fit     3.9s | prob F1 0.826 AP 0.908
+11:02:33 INFO    experiment: [arco_20] Simple_Class_10: finished in 20s
+11:02:33 INFO    train_evaluate: [arco_20] Simple_Class_10 saved -- 10/20 targets done, 3 min elapsed, ~3 min left
+11:02:33 INFO    experiment: [arco_20] Hard_Class_01: started (16168 individuals, 124 features, 2366 positives)
+11:02:33 INFO    experiment: [arco_20] Hard_Class_01: label hiding ρ=0.5 -> labelled positives per training fold: [937, 954, 950, 952, 968] (of [1893, 1893, 1892, 1893, 1893])
+11:02:37 INFO    experiment: [arco_20] Hard_Class_01 | LogReg_PU fold 1/5 | fit     3.8s | prob F1 0.779 AP 0.879
+11:02:41 INFO    experiment: [arco_20] Hard_Class_01 | LogReg_PU fold 2/5 | fit     3.8s | prob F1 0.784 AP 0.863
+11:02:45 INFO    experiment: [arco_20] Hard_Class_01 | LogReg_PU fold 3/5 | fit     4.0s | prob F1 0.786 AP 0.899
+11:02:49 INFO    experiment: [arco_20] Hard_Class_01 | LogReg_PU fold 4/5 | fit     3.8s | prob F1 0.787 AP 0.889
+11:02:52 INFO    experiment: [arco_20] Hard_Class_01 | LogReg_PU fold 5/5 | fit     3.7s | prob F1 0.773 AP 0.869
+11:02:52 INFO    experiment: [arco_20] Hard_Class_01: finished in 19s
+11:02:52 INFO    train_evaluate: [arco_20] Hard_Class_01 saved -- 11/20 targets done, 3 min elapsed, ~2 min left
+11:02:52 INFO    experiment: [arco_20] Hard_Class_02: started (16168 individuals, 124 features, 2429 positives)
+11:02:52 INFO    experiment: [arco_20] Hard_Class_02: label hiding ρ=0.5 -> labelled positives per training fold: [975, 998, 995, 974, 974] (of [1943, 1943, 1943, 1944, 1943])
+11:02:57 INFO    experiment: [arco_20] Hard_Class_02 | LogReg_PU fold 1/5 | fit     4.1s | prob F1 0.788 AP 0.800
+11:03:00 INFO    experiment: [arco_20] Hard_Class_02 | LogReg_PU fold 2/5 | fit     3.9s | prob F1 0.757 AP 0.776
+11:03:04 INFO    experiment: [arco_20] Hard_Class_02 | LogReg_PU fold 3/5 | fit     3.8s | prob F1 0.771 AP 0.766
+11:03:08 INFO    experiment: [arco_20] Hard_Class_02 | LogReg_PU fold 4/5 | fit     3.8s | prob F1 0.783 AP 0.792
+11:03:12 INFO    experiment: [arco_20] Hard_Class_02 | LogReg_PU fold 5/5 | fit     3.8s | prob F1 0.774 AP 0.783
+11:03:12 INFO    experiment: [arco_20] Hard_Class_02: finished in 19s
+11:03:12 INFO    train_evaluate: [arco_20] Hard_Class_02 saved -- 12/20 targets done, 3 min elapsed, ~2 min left
+11:03:12 INFO    experiment: [arco_20] Hard_Class_03: started (16168 individuals, 124 features, 2580 positives)
+11:03:12 INFO    experiment: [arco_20] Hard_Class_03: label hiding ρ=0.5 -> labelled positives per training fold: [1038, 1059, 1054, 1030, 1061] (of [2064, 2064, 2064, 2064, 2064])
+11:03:16 INFO    experiment: [arco_20] Hard_Class_03 | LogReg_PU fold 1/5 | fit     3.7s | prob F1 0.744 AP 0.768
+11:03:20 INFO    experiment: [arco_20] Hard_Class_03 | LogReg_PU fold 2/5 | fit     3.8s | prob F1 0.753 AP 0.778
+11:03:24 INFO    experiment: [arco_20] Hard_Class_03 | LogReg_PU fold 3/5 | fit     3.9s | prob F1 0.784 AP 0.793
+11:03:27 INFO    experiment: [arco_20] Hard_Class_03 | LogReg_PU fold 4/5 | fit     3.9s | prob F1 0.743 AP 0.730
+11:03:32 INFO    experiment: [arco_20] Hard_Class_03 | LogReg_PU fold 5/5 | fit     4.2s | prob F1 0.733 AP 0.772
+11:03:32 INFO    experiment: [arco_20] Hard_Class_03: finished in 20s
+11:03:32 INFO    train_evaluate: [arco_20] Hard_Class_03 saved -- 13/20 targets done, 3 min elapsed, ~2 min left
+11:03:32 INFO    experiment: [arco_20] Hard_Class_04: started (16168 individuals, 124 features, 1295 positives)
+11:03:32 INFO    experiment: [arco_20] Hard_Class_04: label hiding ρ=0.5 -> labelled positives per training fold: [522, 504, 515, 502, 532] (of [1036, 1036, 1036, 1036, 1036])
+11:03:34 INFO    experiment: [arco_20] Hard_Class_04 | LogReg_PU fold 1/5 | fit     1.8s | prob F1 0.699 AP 0.812
+11:03:37 INFO    experiment: [arco_20] Hard_Class_04 | LogReg_PU fold 2/5 | fit     3.1s | prob F1 0.769 AP 0.867
+11:03:38 INFO    experiment: [arco_20] Hard_Class_04 | LogReg_PU fold 3/5 | fit     1.5s | prob F1 0.766 AP 0.823
+11:03:41 INFO    experiment: [arco_20] Hard_Class_04 | LogReg_PU fold 4/5 | fit     2.8s | prob F1 0.748 AP 0.830
+11:03:43 INFO    experiment: [arco_20] Hard_Class_04 | LogReg_PU fold 5/5 | fit     2.0s | prob F1 0.730 AP 0.817
+11:03:43 INFO    experiment: [arco_20] Hard_Class_04: finished in 11s
+11:03:43 INFO    train_evaluate: [arco_20] Hard_Class_04 saved -- 14/20 targets done, 4 min elapsed, ~2 min left
+11:03:43 INFO    experiment: [arco_20] Hard_Class_05: started (16168 individuals, 124 features, 876 positives)
+11:03:43 INFO    experiment: [arco_20] Hard_Class_05: label hiding ρ=0.5 -> labelled positives per training fold: [376, 353, 340, 354, 362] (of [701, 701, 700, 701, 701])
+11:03:46 INFO    experiment: [arco_20] Hard_Class_05 | LogReg_PU fold 1/5 | fit     3.3s | prob F1 0.844 AP 0.859
+11:03:49 INFO    experiment: [arco_20] Hard_Class_05 | LogReg_PU fold 2/5 | fit     2.2s | prob F1 0.824 AP 0.822
+11:03:52 INFO    experiment: [arco_20] Hard_Class_05 | LogReg_PU fold 3/5 | fit     3.7s | prob F1 0.834 AP 0.797
+11:03:56 INFO    experiment: [arco_20] Hard_Class_05 | LogReg_PU fold 4/5 | fit     3.7s | prob F1 0.847 AP 0.837
+11:04:00 INFO    experiment: [arco_20] Hard_Class_05 | LogReg_PU fold 5/5 | fit     3.6s | prob F1 0.775 AP 0.803
+11:04:00 INFO    experiment: [arco_20] Hard_Class_05: finished in 17s
+11:04:00 INFO    train_evaluate: [arco_20] Hard_Class_05 saved -- 15/20 targets done, 4 min elapsed, ~1 min left
+11:04:00 INFO    experiment: [arco_20] Hard_Class_06: started (16168 individuals, 124 features, 899 positives)
+11:04:00 INFO    experiment: [arco_20] Hard_Class_06: label hiding ρ=0.5 -> labelled positives per training fold: [376, 356, 351, 363, 351] (of [719, 719, 719, 720, 719])
+11:04:01 INFO    experiment: [arco_20] Hard_Class_06 | LogReg_PU fold 1/5 | fit     1.4s | prob F1 0.760 AP 0.813
+11:04:02 INFO    experiment: [arco_20] Hard_Class_06 | LogReg_PU fold 2/5 | fit     1.1s | prob F1 0.792 AP 0.831
+11:04:04 INFO    experiment: [arco_20] Hard_Class_06 | LogReg_PU fold 3/5 | fit     2.2s | prob F1 0.835 AP 0.838
+11:04:06 INFO    experiment: [arco_20] Hard_Class_06 | LogReg_PU fold 4/5 | fit     1.9s | prob F1 0.774 AP 0.809
+11:04:07 INFO    experiment: [arco_20] Hard_Class_06 | LogReg_PU fold 5/5 | fit     0.9s | prob F1 0.782 AP 0.818
+11:04:07 INFO    experiment: [arco_20] Hard_Class_06: finished in 8s
+11:04:07 INFO    train_evaluate: [arco_20] Hard_Class_06 saved -- 16/20 targets done, 4 min elapsed, ~1 min left
+11:04:07 INFO    experiment: [arco_20] Hard_Class_07: started (16168 individuals, 124 features, 1045 positives)
+11:04:07 INFO    experiment: [arco_20] Hard_Class_07: label hiding ρ=0.5 -> labelled positives per training fold: [389, 432, 401, 398, 437] (of [836, 836, 836, 836, 836])
+11:04:10 INFO    experiment: [arco_20] Hard_Class_07 | LogReg_PU fold 1/5 | fit     2.5s | prob F1 0.751 AP 0.806
+11:04:13 INFO    experiment: [arco_20] Hard_Class_07 | LogReg_PU fold 2/5 | fit     3.4s | prob F1 0.748 AP 0.751
+11:04:15 INFO    experiment: [arco_20] Hard_Class_07 | LogReg_PU fold 3/5 | fit     2.1s | prob F1 0.655 AP 0.723
+11:04:17 INFO    experiment: [arco_20] Hard_Class_07 | LogReg_PU fold 4/5 | fit     2.0s | prob F1 0.674 AP 0.753
+11:04:19 INFO    experiment: [arco_20] Hard_Class_07 | LogReg_PU fold 5/5 | fit     1.9s | prob F1 0.760 AP 0.791
+11:04:19 INFO    experiment: [arco_20] Hard_Class_07: finished in 12s
+11:04:19 INFO    train_evaluate: [arco_20] Hard_Class_07 saved -- 17/20 targets done, 4 min elapsed, ~1 min left
+11:04:19 INFO    experiment: [arco_20] Hard_Class_08: started (16168 individuals, 124 features, 1365 positives)
+11:04:19 INFO    experiment: [arco_20] Hard_Class_08: label hiding ρ=0.5 -> labelled positives per training fold: [510, 545, 533, 554, 564] (of [1092, 1092, 1092, 1092, 1092])
+11:04:21 INFO    experiment: [arco_20] Hard_Class_08 | LogReg_PU fold 1/5 | fit     1.7s | prob F1 0.769 AP 0.902
+11:04:23 INFO    experiment: [arco_20] Hard_Class_08 | LogReg_PU fold 2/5 | fit     1.8s | prob F1 0.808 AP 0.920
+11:04:25 INFO    experiment: [arco_20] Hard_Class_08 | LogReg_PU fold 3/5 | fit     2.5s | prob F1 0.819 AP 0.907
+11:04:28 INFO    experiment: [arco_20] Hard_Class_08 | LogReg_PU fold 4/5 | fit     2.7s | prob F1 0.787 AP 0.904
+11:04:31 INFO    experiment: [arco_20] Hard_Class_08 | LogReg_PU fold 5/5 | fit     2.6s | prob F1 0.797 AP 0.886
+11:04:31 INFO    experiment: [arco_20] Hard_Class_08: finished in 11s
+11:04:31 INFO    train_evaluate: [arco_20] Hard_Class_08 saved -- 18/20 targets done, 4 min elapsed, ~0 min left
+11:04:31 INFO    experiment: [arco_20] Hard_Class_09: started (16168 individuals, 124 features, 908 positives)
+11:04:31 INFO    experiment: [arco_20] Hard_Class_09: label hiding ρ=0.5 -> labelled positives per training fold: [368, 389, 387, 362, 359] (of [726, 726, 726, 727, 727])
+11:04:32 INFO    experiment: [arco_20] Hard_Class_09 | LogReg_PU fold 1/5 | fit     1.7s | prob F1 0.708 AP 0.692
+11:04:35 INFO    experiment: [arco_20] Hard_Class_09 | LogReg_PU fold 2/5 | fit     2.3s | prob F1 0.663 AP 0.692
+11:04:38 INFO    experiment: [arco_20] Hard_Class_09 | LogReg_PU fold 3/5 | fit     3.6s | prob F1 0.690 AP 0.733
+11:04:42 INFO    experiment: [arco_20] Hard_Class_09 | LogReg_PU fold 4/5 | fit     3.6s | prob F1 0.667 AP 0.713
+11:04:45 INFO    experiment: [arco_20] Hard_Class_09 | LogReg_PU fold 5/5 | fit     3.4s | prob F1 0.643 AP 0.623
+11:04:45 INFO    experiment: [arco_20] Hard_Class_09: finished in 15s
+11:04:45 INFO    train_evaluate: [arco_20] Hard_Class_09 saved -- 19/20 targets done, 5 min elapsed, ~0 min left
+11:04:45 INFO    experiment: [arco_20] Hard_Class_10: started (16168 individuals, 124 features, 816 positives)
+11:04:45 INFO    experiment: [arco_20] Hard_Class_10: label hiding ρ=0.5 -> labelled positives per training fold: [339, 345, 339, 333, 319] (of [653, 653, 652, 653, 653])
+11:04:48 INFO    experiment: [arco_20] Hard_Class_10 | LogReg_PU fold 1/5 | fit     2.3s | prob F1 0.718 AP 0.777
+11:04:49 INFO    experiment: [arco_20] Hard_Class_10 | LogReg_PU fold 2/5 | fit     1.4s | prob F1 0.757 AP 0.800
+11:04:52 INFO    experiment: [arco_20] Hard_Class_10 | LogReg_PU fold 3/5 | fit     2.7s | prob F1 0.716 AP 0.649
+11:04:54 INFO    experiment: [arco_20] Hard_Class_10 | LogReg_PU fold 4/5 | fit     2.5s | prob F1 0.628 AP 0.696
+11:04:57 INFO    experiment: [arco_20] Hard_Class_10 | LogReg_PU fold 5/5 | fit     2.8s | prob F1 0.716 AP 0.718
+11:04:57 INFO    experiment: [arco_20] Hard_Class_10: finished in 12s
+11:04:57 INFO    train_evaluate: [arco_20] Hard_Class_10 saved -- 20/20 targets done, 5 min elapsed, ~0 min left
+11:04:57 INFO    train_evaluate: [arco_20] results in /Users/navis/Sviluppo/spmjournal/sphm4kg/out/arco_20/pu_mr05_lab05

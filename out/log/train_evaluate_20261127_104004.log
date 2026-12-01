@@ -1,0 +1,50 @@
+10:40:04 INFO    train_evaluate: Command: src/train_evaluate.py --datasets arco_20 --models LogReg_PU --label-hiding 0.5 --missing-rate 0.5 --run-name pu_both05
+10:40:04 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/arco_20
+10:40:04 INFO    MBM.pipeline: KG 'arco_20': 16168 individuals, 818 features {'class': 334, 'some': 484, 'some_inv': 0, 'some_data': 0}, 213212 memberships, non-empty features: 285
+10:40:04 INFO    MBM.features: Feature selection: {'all': 818, 'kinds': 818, 'support': 178, 'deduplicated': 124, 'selected': 124}
+10:40:04 INFO    train_evaluate: [arco_20] incompleteness: {'rate': 0.5, 'reclosure': True, 'memberships_available': 190395, 'hidden_raw': 0.50053, 'restored': 45594, 'hidden_effective': 0.26106}
+10:40:04 INFO    train_evaluate: [arco_20] X = (16168, 124) after variable reduction (jdset), 20 targets
+10:40:04 INFO    train_evaluate: [arco_20] Simple_Class_01: 4/4 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Simple_Class_02: 3/3 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Simple_Class_03: 3/3 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Simple_Class_04: 3/3 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Simple_Class_05: 2/3 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Simple_Class_06: 2/3 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Simple_Class_07: 3/3 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Simple_Class_08: 4/4 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Simple_Class_09: 4/5 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Simple_Class_10: 5/5 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Hard_Class_01: 7/7 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Hard_Class_02: 7/7 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Hard_Class_03: 8/8 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Hard_Class_04: 6/6 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Hard_Class_05: 5/5 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Hard_Class_06: 7/7 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Hard_Class_07: 5/6 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Hard_Class_08: 8/8 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Hard_Class_09: 8/8 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] Hard_Class_10: 6/7 target literals in the model input
+10:40:04 INFO    train_evaluate: [arco_20] training 20 targets x 1 models x 5 folds (1 jobs in parallel); progress is logged per model and fold
+10:40:04 INFO    experiment: [arco_20] Simple_Class_01: started (16168 individuals, 124 features, 2332 positives)
+10:40:04 INFO    experiment: [arco_20] Simple_Class_01: label hiding ρ=0.5 -> labelled positives per training fold: [929, 928, 903, 903, 959] (of [1866, 1865, 1865, 1866, 1866])
+10:40:08 INFO    experiment: [arco_20] Simple_Class_01 | LogReg_PU fold 1/5 | fit     3.8s | prob F1 0.843 AP 0.915
+10:40:11 INFO    experiment: [arco_20] Simple_Class_01 | LogReg_PU fold 2/5 | fit     3.9s | prob F1 0.827 AP 0.888
+10:40:15 INFO    experiment: [arco_20] Simple_Class_01 | LogReg_PU fold 3/5 | fit     3.8s | prob F1 0.841 AP 0.903
+10:40:19 INFO    experiment: [arco_20] Simple_Class_01 | LogReg_PU fold 4/5 | fit     3.9s | prob F1 0.831 AP 0.918
+10:40:23 INFO    experiment: [arco_20] Simple_Class_01 | LogReg_PU fold 5/5 | fit     3.8s | prob F1 0.841 AP 0.898
+10:40:23 INFO    experiment: [arco_20] Simple_Class_01: finished in 19s
+10:40:23 INFO    train_evaluate: [arco_20] Simple_Class_01 saved -- 1/20 targets done, 0 min elapsed, ~6 min left
+10:40:23 INFO    experiment: [arco_20] Simple_Class_02: started (16168 individuals, 124 features, 3212 positives)
+10:40:23 INFO    experiment: [arco_20] Simple_Class_02: label hiding ρ=0.5 -> labelled positives per training fold: [1311, 1242, 1288, 1223, 1277] (of [2569, 2569, 2570, 2570, 2570])
+10:40:27 INFO    experiment: [arco_20] Simple_Class_02 | LogReg_PU fold 1/5 | fit     3.8s | prob F1 0.898 AP 0.977
+10:40:31 INFO    experiment: [arco_20] Simple_Class_02 | LogReg_PU fold 2/5 | fit     3.8s | prob F1 0.918 AP 0.981
+10:40:34 INFO    experiment: [arco_20] Simple_Class_02 | LogReg_PU fold 3/5 | fit     3.8s | prob F1 0.905 AP 0.975
+10:40:38 INFO    experiment: [arco_20] Simple_Class_02 | LogReg_PU fold 4/5 | fit     3.7s | prob F1 0.921 AP 0.975
+10:40:42 INFO    experiment: [arco_20] Simple_Class_02 | LogReg_PU fold 5/5 | fit     3.7s | prob F1 0.920 AP 0.976
+10:40:42 INFO    experiment: [arco_20] Simple_Class_02: finished in 19s
+10:40:42 INFO    train_evaluate: [arco_20] Simple_Class_02 saved -- 2/20 targets done, 1 min elapsed, ~6 min left
+10:40:42 INFO    experiment: [arco_20] Simple_Class_03: started (16168 individuals, 124 features, 5270 positives)
+10:40:42 INFO    experiment: [arco_20] Simple_Class_03: label hiding ρ=0.5 -> labelled positives per training fold: [2114, 2117, 2093, 2139, 2104] (of [4216, 4216, 4216, 4216, 4216])
+10:40:46 INFO    experiment: [arco_20] Simple_Class_03 | LogReg_PU fold 1/5 | fit     3.7s | prob F1 0.757 AP 0.866
+10:40:49 INFO    experiment: [arco_20] Simple_Class_03 | LogReg_PU fold 2/5 | fit     3.7s | prob F1 0.752 AP 0.862
+10:40:53 INFO    experiment: [arco_20] Simple_Class_03 | LogReg_PU fold 3/5 | fit     3.7s | prob F1 0.751 AP 0.866
