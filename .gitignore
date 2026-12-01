@@ -2,6 +2,7 @@
 yago-wd-facts.nt
 yago_individuals_uri.bin
 data/
+*.identifier
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

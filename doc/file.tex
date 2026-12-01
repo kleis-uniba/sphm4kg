@@ -1,0 +1,111 @@
+\section{A Hierarchical Extension}\label{sec:hbm}
+
+In general, the features for a class are likely to be correlated; therefore, a single model describing the instances' distribution may be inadequate when the assumption of conditional independence does not hold, leading to an inaccurate classifier. 
+
+
+This problem can be tackled by considering a distribution modeled as a mixture of (multivariate) Bernoullis.
+Then, introducing an intermediate $K$-dimensional layer $ \z $ of latent binary indicator variables corresponding to the nodes $\{z_k\}_{k\in[1:K]} $, characterized by a distinct Bernoulli $ P_k(\x|z_k) $, a 2-tier model is defined whose structure is depicted in Fig.~\ref{fig:mmb}.
+This network, that will be referred to as \emph{Hierarchical Bernoulli Model} (HBM), combines the mixture of multivariate Bernoullis (bottom-tier) with the former MBNB classifier (top-tier).
+Alternatively, this model can be also described in the form of a \emph{Hierarchical Mixture of Experts}~\cite{Jordan93}.
+
+\begin{figure}[tb]
+	\centering\input{pic2}
+	\caption{Hierarchical Bernoulli Model}
+	\label{fig:mmb}
+\end{figure}
+
+In this case, given the model parameters $ \bPi = \{\pi, \bmu, \bP \} $, where $\mu_k = P(z_k~=~1)$, $\bP = [\p_{k}] \in [0,1]^{K \times D}$ with $\p_k = [p_{k 1},\ldots,p_{k D}]$, 
+we can write: 
+\begin{align}
+	P(\x|\bPi) &= \sum_{k=1}^K P(\x, z_k=1|\bPi) =  \sum_{k} P(z_k=1|\bmu) P_k(\x|z_k=1; \p_k)  \nonumber \\ 
+	& = 
+	 \sum_{k} \mu_{k} \ber(\x | \p_k) \label{eq:hbm}
+\end{align} 
+
+
+The structure depends on the number of mixture components $K$. For the point-estimate learners (EM and SGD, see Sect.~\ref{sec:hbm-fitting}) $K$ is fixed in advance, whereas in the variational Bayesian learner $K$ is only an upper bound and the number of components actually used is inferred from the data.
+
+
+
+\subsection{Classification with Hierarchical Bernoulli Models}
+
+To decide the membership to $C$ for an input individual \texttt{x} with corresponding Boolean vector $\x$, using Eq.~\eqref{eq:hbm}, the posterior is determined as:  
+\begin{eqnarray}\label{eq:classifier-mmb}
+	P(y=1|\x; \bPi) &=&  \frac{P(\x|y=1; \bPi) 
+    P(y=1)}{P(\x | \bPi)}    
+    =
+    \frac{\pi_1 \sum_{k=1}^K \mu_{k}  \ber(\x | \p_{k})}{P(\x | \bPi)}
+\end{eqnarray}
+where $P(\x | \bPi) = \pi_1 P(\x|y=1; \bPi) + \pi_0 P(\x|y=0; \bPi)$, each class-conditional distribution being modeled by its own mixture.
+
+The decision procedure is analogous to the one shown in Subsect.~\ref{sec:classification-NB}.
+Alternatively we could use disjunctive and conjunctive classification rules translating the hierarchical model.
+
+
+
+\subsection{Disjunctive Axioms and Rules}\label{sec:hbmm-rules} 
+
+Given a HBM, and under the same OWA setting and positive-thresholding approach described previously, an axiom for class $C$ may be extracted by defining the class in terms of the components: 
+$$
+C \sqsubseteq \bigsqcup_{\substack{k = 1,\ldots, K \\ z_k = 1}} C_k
+$$
+which can be specified probabilistically indicating the class prior $ \pi $ and $ \mu_{k} $ such that $z_k=1$
+or, alternatively, also as a \emph{disjunctive classification rule} for $C$ and a set of probabilistic rules for the $C_k$'s as shown in Fig.~\ref{fig:rule2}. %(for $k\in I_1$): 
+
+\begin{figure}[bt]
+\begin{lstlisting}[xleftmargin=.1\textwidth, xrightmargin=.1\textwidth]
+IF $C(\texttt{x})$ (with prior $\pi$) THEN $C_k(\texttt{x})$ with $P(z_k = 1 | y=1) = \mu_k$
+
+IF $C_k(\texttt{x})$ THEN  
+        $F_1(\texttt{x})$ (with probability $p_{k 1}$)  
+    AND $F_2(\texttt{x})$ (with probability $p_{k 2}$)    
+    ...
+    AND $F_D(\texttt{x})$ (with probability $p_{k D}$)  
+\end{lstlisting}
+\caption{Rules extracted for $C$ from the Hierarchical Model for $k \in [1:K]$}\label{fig:rule2}	
+\end{figure}
+
+Given a minimal cluster activation threshold $\theta_\mu$ an approximate logic definition of target class $C$ can be extracted from the model by considering the set $\K = \{j \in[1:k] \mid \mu_j > \theta_\mu\}$ indicating clusters positively correlated with the memberships to $C$ and $ \F_j = \{i \in[1:D] \mid p_{ji} > \theta_p\}$ indicating features positively correlated with cluster $C_j$. The approximate axiom is defined as:
+$$C \sqsubseteq \bigsqcup_{j\in \K} C_j =  \bigsqcup_{j\in \K} \bigsqcap_{i\in \F_j} F_i$$
+This corresponds to an axiom defined as a disjunction of activated clusters, each represented by a conjunction of features positively correlated with it.
+
+
+Given a minimal cluster activation threshold $\theta_\mu$ an approximate logic definition of target class $C$ can be extracted from the model by considering the set $\K = \{j \in[1:K] \mid \mu_j > \theta_\mu\}$ indicating clusters positively correlated with the memberships to $C$ and $ \F_j = \{i \in[1:D] \mid p_{ji} > \theta_p\}$ indicating features positively correlated with cluster $C_j$. The approximate axiom is defined as:
+$$C \sqsubseteq \bigsqcup_{j\in \K} C_j =  \bigsqcup_{j\in \K} \bigsqcap_{i\in \F_j} F_i$$
+This corresponds to an axiom defined as a disjunction of activated clusters, each represented by a conjunction of features positively correlated with it.
+With the variational Bayesian learner, the components switched off by the prior have $\mu_j \approx 0$ and never exceed $\theta_\mu$, so the number of disjuncts is bounded by the number of components actually used rather than by the upper bound on $K$.
+
+
+\subsection{Fitting the Hierarchical Model}\label{sec:hbm-fitting} 
+
+The network parameters can be determined using a \emph{training set} $\Tr = \langle \X, \y  \rangle$. 
+The two tiers can be trained separately: the bottom one tackles an unsupervised learning task, while the top tier is essentially a MBNB classifier. 
+As regards the bottom-tier of the structure, latent variables and the parameters of the mixture model $\mu_j$ can be learned through a EM~procedure.
+In this case, the complete log-likelihood to be maximized is:
+
+\begin{eqnarray}
+	\mathcal{L}(\bPi,\Z|\X)  =  \log \prod_{t=1}^N P(\x^t | \bPi) = \sum_{t=1}^N \log \left[ \sum_{k=1}^K \mu_k  \ber(\x^t|\p_k) \right] 
+\end{eqnarray}
+Note that it also targets the latent variables $ \z$.
+The EM steps can be defined as follows:
+
+\begin{itemize}
+	\item \textsf{E-step}: the responsibility of each component of the mixture is estimated as:
+	
+    \begin{align*}\label{eq.e-step2}
+		\hat{P}(z_k^t|\x^t) \gets  \frac{\hat{\mu}_{k}  P_k(\x^t| \hat{\p}_{k})}{\sum_{h=1}^K \hat{\mu}_{h} P_h(\x^t| \hat{\p}_{h})};
+	\end{align*}
+
+	\item \textsf{M-step}: the parameters values are updated on the ground of the new estimates for $ \hat{P}(z^t_k|\x^t) $ along the following rules:
+	
+    \begin{eqnarray*}\label{eq.m-step2}
+	\hat{\p}_{k} \gets \frac{\sum_{t=1}^N \hat{P}(z_k^t|\x^t) \x^t}{\sum_{t=1}^N \hat{P}(z_k^t|\x^t)}; \qquad 
+	\hat{\mu}_{k} \gets \frac{1}{N} \sum_{t=1}^{N} \frac{\hat{P}(z_k^t | \x^t)}{\sum_{h=1}^K \hat{P}(z_{h}^t |\x^t)}.  
+	\end{eqnarray*}
+    
+\end{itemize}
+
+
+In this work, we implement and compare three distinct approaches to learning the model parameters. The first is the classic Expectation-Maximization (EM) algorithm, which is detailed above and computes point estimates for the parameters iteratively. The second approach is a fully variational Bayesian method, which learns the posterior distribution for the parameters by placing Dirichlet priors over the mixture weights $\mu_k$ and Beta priors over the Bernoulli parameters $\p_k = [p_{k 1},\ldots,p_{k D}]$. The third method is based on stochastic gradient descent (SGD), which has been recognized as a form of approximate inference \cite{mandt2017stochastic}. This approach uses direct optimization, whereby the Bernoulli parameters are passed through a sigmoid activation and the mixture weights are determined by a softmax layer to ensure they remain valid probabilities. This approach has the additional advantage of scalability with respect to the extent of the knowledge graphs (KGs) and the complexity of the model. This solution also enables incremental learning of the model, which is viable for distributed KGs.
+
+A further advantage of the variational Bayesian approach is that the number of components does not need to be fixed in advance. The mixture is fitted with a generous upper bound on $K$ and a sparse Dirichlet prior (concentration smaller than one), which favours solutions where only a few components carry weight: the components that are not needed by the data are assigned a negligible weight and are thus switched off automatically~\cite{CorduneanuBishop2001,Bishop2006,RousseauMengersen2011}. A uniform Beta prior is placed on the Bernoulli parameters. Since the variational objective (the evidence lower bound, ELBO) is non-convex, the procedure is restarted from several random initializations and the solution with the highest ELBO is kept; this choice is unsupervised, as the mixture of each class is fitted on the instances of that class only. Classification and axiom extraction then use the posterior means of the mixture weights and of the Bernoulli parameters.
