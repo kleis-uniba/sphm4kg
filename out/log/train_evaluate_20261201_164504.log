@@ -1,0 +1,208 @@
+16:45:04 INFO    train_evaluate: Command: src/train_evaluate.py --datasets dbpedia_50k --models RIPPER --missing-rate 0.5 --label-hiding 0.5 --run-name ripper_mr05_lab05 --n-jobs 2
+16:45:04 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/dbpedia_50k
+16:45:04 INFO    MBM.pipeline: KG 'dbpedia_50k': 22264 individuals, 651 features {'class': 373, 'some': 278, 'some_inv': 0, 'some_data': 0}, 196797 memberships, non-empty features: 644
+16:45:04 INFO    MBM.features: Feature selection: {'all': 651, 'kinds': 651, 'support': 376, 'deduplicated': 274, 'max_features': 256, 'selected': 256}
+16:45:04 INFO    train_evaluate: [dbpedia_50k] incompleteness: {'rate': 0.5, 'reclosure': True, 'memberships_available': 99326, 'hidden_raw': 0.50112, 'restored': 18890, 'hidden_effective': 0.31094}
+16:45:04 INFO    train_evaluate: [dbpedia_50k] X = (22264, 256) after variable reduction (jdset), 20 targets
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Simple_Class_01: 4/4 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Simple_Class_02: 3/4 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Simple_Class_03: 3/3 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Simple_Class_04: 3/4 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Simple_Class_05: 2/2 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Simple_Class_06: 2/3 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Simple_Class_07: 1/2 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Simple_Class_08: 3/3 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Simple_Class_09: 2/2 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Simple_Class_10: 2/3 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Hard_Class_01: 4/6 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Hard_Class_02: 2/4 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Hard_Class_03: 4/7 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Hard_Class_04: 5/7 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Hard_Class_05: 2/4 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Hard_Class_06: 5/6 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Hard_Class_07: 2/4 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Hard_Class_08: 4/8 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Hard_Class_09: 5/8 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] Hard_Class_10: 5/8 target literals in the model input
+16:45:04 INFO    train_evaluate: [dbpedia_50k] training 20 targets x 1 models x 5 folds (2 jobs in parallel); progress is logged per model and fold
+16:45:05 INFO    experiment: [dbpedia_50k] Simple_Class_01: started (22264 individuals, 256 features, 3124 positives)
+16:45:05 INFO    experiment: [dbpedia_50k] Simple_Class_02: started (22264 individuals, 256 features, 6601 positives)
+16:45:05 INFO    experiment: [dbpedia_50k] Simple_Class_01: label hiding ρ=0.5 -> labelled positives per training fold: [1245, 1249, 1218, 1225, 1290] (of [2499, 2499, 2499, 2499, 2500])
+16:45:05 INFO    experiment: [dbpedia_50k] Simple_Class_02: label hiding ρ=0.5 -> labelled positives per training fold: [2674, 2569, 2628, 2574, 2588] (of [5281, 5281, 5281, 5280, 5281])
+16:45:09 INFO    experiment: [dbpedia_50k] Simple_Class_01 | RIPPER  fold 1/5 | fit     3.6s | prob F1 0.404 AP 0.358
+16:45:12 INFO    experiment: [dbpedia_50k] Simple_Class_02 | RIPPER  fold 1/5 | fit     6.0s | prob F1 0.749 AP 0.718
+16:45:16 INFO    experiment: [dbpedia_50k] Simple_Class_02 | RIPPER  fold 2/5 | fit     3.4s | prob F1 0.752 AP 0.721
+16:45:16 INFO    experiment: [dbpedia_50k] Simple_Class_01 | RIPPER  fold 2/5 | fit     6.5s | prob F1 0.553 AP 0.462
+16:45:21 INFO    experiment: [dbpedia_50k] Simple_Class_02 | RIPPER  fold 3/5 | fit     4.8s | prob F1 0.584 AP 0.586
+16:45:23 INFO    experiment: [dbpedia_50k] Simple_Class_01 | RIPPER  fold 3/5 | fit     6.1s | prob F1 0.599 AP 0.508
+16:45:26 INFO    experiment: [dbpedia_50k] Simple_Class_02 | RIPPER  fold 4/5 | fit     4.1s | prob F1 0.695 AP 0.671
+16:45:28 INFO    experiment: [dbpedia_50k] Simple_Class_01 | RIPPER  fold 4/5 | fit     4.5s | prob F1 0.642 AP 0.536
+16:45:31 INFO    experiment: [dbpedia_50k] Simple_Class_01 | RIPPER  fold 5/5 | fit     3.1s | prob F1 0.390 AP 0.348
+16:45:31 INFO    experiment: [dbpedia_50k] Simple_Class_01: finished in 26s
+16:45:31 INFO    train_evaluate: [dbpedia_50k] Simple_Class_01 saved -- 1/20 targets done, 0 min elapsed, ~9 min left
+16:45:31 INFO    experiment: [dbpedia_50k] Simple_Class_03: started (22264 individuals, 256 features, 9690 positives)
+16:45:31 INFO    experiment: [dbpedia_50k] Simple_Class_03: label hiding ρ=0.5 -> labelled positives per training fold: [3895, 3867, 3814, 3873, 3859] (of [7752, 7752, 7752, 7752, 7752])
+16:45:31 INFO    experiment: [dbpedia_50k] Simple_Class_02 | RIPPER  fold 5/5 | fit     4.8s | prob F1 0.735 AP 0.705
+16:45:31 INFO    experiment: [dbpedia_50k] Simple_Class_02: finished in 26s
+16:45:31 INFO    train_evaluate: [dbpedia_50k] Simple_Class_02 saved -- 2/20 targets done, 0 min elapsed, ~4 min left
+16:45:31 INFO    experiment: [dbpedia_50k] Simple_Class_04: started (22264 individuals, 256 features, 2013 positives)
+16:45:31 INFO    experiment: [dbpedia_50k] Simple_Class_04: label hiding ρ=0.5 -> labelled positives per training fold: [769, 812, 839, 803, 806] (of [1611, 1610, 1610, 1610, 1611])
+16:45:36 INFO    experiment: [dbpedia_50k] Simple_Class_04 | RIPPER  fold 1/5 | fit     4.1s | prob F1 0.582 AP 0.464
+16:45:39 INFO    experiment: [dbpedia_50k] Simple_Class_03 | RIPPER  fold 1/5 | fit     6.3s | prob F1 0.842 AP 0.848
+16:45:42 INFO    experiment: [dbpedia_50k] Simple_Class_04 | RIPPER  fold 2/5 | fit     5.7s | prob F1 0.668 AP 0.546
+16:45:45 INFO    experiment: [dbpedia_50k] Simple_Class_03 | RIPPER  fold 2/5 | fit     4.7s | prob F1 0.786 AP 0.801
+16:45:49 INFO    experiment: [dbpedia_50k] Simple_Class_04 | RIPPER  fold 3/5 | fit     6.5s | prob F1 0.606 AP 0.485
+16:45:52 INFO    experiment: [dbpedia_50k] Simple_Class_03 | RIPPER  fold 3/5 | fit     6.8s | prob F1 0.427 AP 0.589
+16:45:54 INFO    experiment: [dbpedia_50k] Simple_Class_04 | RIPPER  fold 4/5 | fit     5.0s | prob F1 0.613 AP 0.492
+16:45:59 INFO    experiment: [dbpedia_50k] Simple_Class_03 | RIPPER  fold 4/5 | fit     5.8s | prob F1 0.788 AP 0.803
+16:46:03 INFO    experiment: [dbpedia_50k] Simple_Class_04 | RIPPER  fold 5/5 | fit     8.6s | prob F1 0.611 AP 0.491
+16:46:03 INFO    experiment: [dbpedia_50k] Simple_Class_04: finished in 32s
+16:46:03 INFO    experiment: [dbpedia_50k] Simple_Class_05: started (22264 individuals, 256 features, 3467 positives)
+16:46:03 INFO    train_evaluate: [dbpedia_50k] Simple_Class_04 saved -- 3/20 targets done, 1 min elapsed, ~6 min left
+16:46:03 INFO    experiment: [dbpedia_50k] Simple_Class_05: label hiding ρ=0.5 -> labelled positives per training fold: [1381, 1376, 1428, 1411, 1379] (of [2774, 2774, 2773, 2773, 2774])
+16:46:04 INFO    experiment: [dbpedia_50k] Simple_Class_03 | RIPPER  fold 5/5 | fit     4.7s | prob F1 0.450 AP 0.599
+16:46:04 INFO    experiment: [dbpedia_50k] Simple_Class_03: finished in 33s
+16:46:04 INFO    experiment: [dbpedia_50k] Simple_Class_06: started (22264 individuals, 256 features, 10201 positives)
+16:46:04 INFO    experiment: [dbpedia_50k] Simple_Class_06: label hiding ρ=0.5 -> labelled positives per training fold: [4017, 4074, 4077, 4071, 4137] (of [8161, 8161, 8161, 8160, 8161])
+16:46:04 INFO    train_evaluate: [dbpedia_50k] Simple_Class_03 saved -- 4/20 targets done, 1 min elapsed, ~4 min left
+16:46:10 INFO    experiment: [dbpedia_50k] Simple_Class_06 | RIPPER  fold 1/5 | fit     5.6s | prob F1 0.673 AP 0.732
+16:46:15 INFO    experiment: [dbpedia_50k] Simple_Class_05 | RIPPER  fold 1/5 | fit    10.3s | prob F1 0.593 AP 0.511
+16:46:18 INFO    experiment: [dbpedia_50k] Simple_Class_06 | RIPPER  fold 2/5 | fit     6.6s | prob F1 0.886 AP 0.889
+16:46:23 INFO    experiment: [dbpedia_50k] Simple_Class_05 | RIPPER  fold 2/5 | fit     7.1s | prob F1 0.721 AP 0.632
+16:46:27 INFO    experiment: [dbpedia_50k] Simple_Class_06 | RIPPER  fold 3/5 | fit     5.2s | prob F1 0.911 AP 0.911
+16:46:33 INFO    experiment: [dbpedia_50k] Simple_Class_06 | RIPPER  fold 4/5 | fit     6.3s | prob F1 0.902 AP 0.903
+16:46:39 INFO    experiment: [dbpedia_50k] Simple_Class_05 | RIPPER  fold 3/5 | fit    14.3s | prob F1 0.847 AP 0.777
+16:46:40 INFO    experiment: [dbpedia_50k] Simple_Class_06 | RIPPER  fold 5/5 | fit     5.0s | prob F1 0.878 AP 0.882
+16:46:40 INFO    experiment: [dbpedia_50k] Simple_Class_06: finished in 36s
+16:46:40 INFO    experiment: [dbpedia_50k] Simple_Class_07: started (22264 individuals, 256 features, 3261 positives)
+16:46:40 INFO    experiment: [dbpedia_50k] Simple_Class_07: label hiding ρ=0.5 -> labelled positives per training fold: [1318, 1302, 1303, 1268, 1290] (of [2609, 2609, 2609, 2608, 2609])
+16:46:40 INFO    train_evaluate: [dbpedia_50k] Simple_Class_06 saved -- 5/20 targets done, 2 min elapsed, ~5 min left
+16:46:44 INFO    experiment: [dbpedia_50k] Simple_Class_07 | RIPPER  fold 1/5 | fit     3.8s | prob F1 0.676 AP 0.582
+16:46:47 INFO    experiment: [dbpedia_50k] Simple_Class_07 | RIPPER  fold 2/5 | fit     3.2s | prob F1 0.209 AP 0.246
+16:46:47 INFO    experiment: [dbpedia_50k] Simple_Class_05 | RIPPER  fold 4/5 | fit     7.1s | prob F1 0.865 AP 0.799
+16:46:53 INFO    experiment: [dbpedia_50k] Simple_Class_07 | RIPPER  fold 3/5 | fit     5.8s | prob F1 0.142 AP 0.212
+16:46:57 INFO    experiment: [dbpedia_50k] Simple_Class_05 | RIPPER  fold 5/5 | fit     8.5s | prob F1 0.762 AP 0.676
+16:46:57 INFO    experiment: [dbpedia_50k] Simple_Class_05: finished in 53s
+16:46:57 INFO    experiment: [dbpedia_50k] Simple_Class_08: started (22264 individuals, 256 features, 5051 positives)
+16:46:57 INFO    experiment: [dbpedia_50k] Simple_Class_08: label hiding ρ=0.5 -> labelled positives per training fold: [1992, 1991, 2015, 2029, 2043] (of [4041, 4041, 4041, 4040, 4041])
+16:46:57 INFO    train_evaluate: [dbpedia_50k] Simple_Class_05 saved -- 6/20 targets done, 2 min elapsed, ~4 min left
+16:46:58 INFO    experiment: [dbpedia_50k] Simple_Class_07 | RIPPER  fold 4/5 | fit     4.0s | prob F1 0.593 AP 0.506
+16:47:03 INFO    experiment: [dbpedia_50k] Simple_Class_07 | RIPPER  fold 5/5 | fit     5.0s | prob F1 0.654 AP 0.561
+16:47:03 INFO    experiment: [dbpedia_50k] Simple_Class_07: finished in 24s
+16:47:03 INFO    experiment: [dbpedia_50k] Simple_Class_09: started (22264 individuals, 256 features, 10582 positives)
+16:47:03 INFO    experiment: [dbpedia_50k] Simple_Class_09: label hiding ρ=0.5 -> labelled positives per training fold: [4234, 4204, 4174, 4137, 4214] (of [8466, 8466, 8465, 8465, 8466])
+16:47:03 INFO    train_evaluate: [dbpedia_50k] Simple_Class_07 saved -- 7/20 targets done, 2 min elapsed, ~4 min left
+16:47:07 INFO    experiment: [dbpedia_50k] Simple_Class_08 | RIPPER  fold 1/5 | fit     9.6s | prob F1 0.571 AP 0.536
+16:47:12 INFO    experiment: [dbpedia_50k] Simple_Class_08 | RIPPER  fold 2/5 | fit     4.7s | prob F1 0.616 AP 0.571
+16:47:13 INFO    experiment: [dbpedia_50k] Simple_Class_09 | RIPPER  fold 1/5 | fit     9.2s | prob F1 0.648 AP 0.727
+16:47:18 INFO    experiment: [dbpedia_50k] Simple_Class_08 | RIPPER  fold 3/5 | fit     5.1s | prob F1 0.629 AP 0.581
+16:47:19 INFO    experiment: [dbpedia_50k] Simple_Class_09 | RIPPER  fold 2/5 | fit     5.3s | prob F1 0.044 AP 0.487
+16:47:24 INFO    experiment: [dbpedia_50k] Simple_Class_08 | RIPPER  fold 4/5 | fit     5.1s | prob F1 0.700 AP 0.643
+16:47:25 INFO    experiment: [dbpedia_50k] Simple_Class_09 | RIPPER  fold 3/5 | fit     5.1s | prob F1 0.878 AP 0.886
+16:47:30 INFO    experiment: [dbpedia_50k] Simple_Class_09 | RIPPER  fold 4/5 | fit     4.7s | prob F1 0.860 AP 0.871
+16:47:35 INFO    experiment: [dbpedia_50k] Simple_Class_08 | RIPPER  fold 5/5 | fit    10.2s | prob F1 0.800 AP 0.748
+16:47:35 INFO    experiment: [dbpedia_50k] Simple_Class_08: finished in 39s
+16:47:35 INFO    train_evaluate: [dbpedia_50k] Simple_Class_08 saved -- 8/20 targets done, 3 min elapsed, ~4 min left
+16:47:35 INFO    experiment: [dbpedia_50k] Simple_Class_10: started (22264 individuals, 256 features, 1164 positives)
+16:47:35 INFO    experiment: [dbpedia_50k] Simple_Class_10: label hiding ρ=0.5 -> labelled positives per training fold: [477, 471, 457, 452, 473] (of [931, 931, 931, 931, 932])
+16:47:40 INFO    experiment: [dbpedia_50k] Simple_Class_09 | RIPPER  fold 5/5 | fit     8.9s | prob F1 0.918 AP 0.920
+16:47:40 INFO    experiment: [dbpedia_50k] Simple_Class_09: finished in 37s
+16:47:40 INFO    experiment: [dbpedia_50k] Hard_Class_01: started (22264 individuals, 256 features, 1197 positives)
+16:47:40 INFO    experiment: [dbpedia_50k] Hard_Class_01: label hiding ρ=0.5 -> labelled positives per training fold: [464, 490, 490, 481, 476] (of [958, 958, 957, 957, 958])
+16:47:40 INFO    train_evaluate: [dbpedia_50k] Simple_Class_09 saved -- 9/20 targets done, 3 min elapsed, ~3 min left
+16:47:41 INFO    experiment: [dbpedia_50k] Simple_Class_10 | RIPPER  fold 1/5 | fit     5.5s | prob F1 0.706 AP 0.581
+16:47:45 INFO    experiment: [dbpedia_50k] Hard_Class_01 | RIPPER  fold 1/5 | fit     4.9s | prob F1 0.405 AP 0.295
+16:47:47 INFO    experiment: [dbpedia_50k] Simple_Class_10 | RIPPER  fold 2/5 | fit     5.1s | prob F1 0.715 AP 0.565
+16:47:49 INFO    experiment: [dbpedia_50k] Hard_Class_01 | RIPPER  fold 2/5 | fit     4.0s | prob F1 0.242 AP 0.182
+16:47:53 INFO    experiment: [dbpedia_50k] Simple_Class_10 | RIPPER  fold 3/5 | fit     5.6s | prob F1 0.785 AP 0.664
+16:47:54 INFO    experiment: [dbpedia_50k] Hard_Class_01 | RIPPER  fold 3/5 | fit     4.6s | prob F1 0.400 AP 0.290
+16:47:58 INFO    experiment: [dbpedia_50k] Hard_Class_01 | RIPPER  fold 4/5 | fit     3.7s | prob F1 0.426 AP 0.310
+16:48:01 INFO    experiment: [dbpedia_50k] Simple_Class_10 | RIPPER  fold 4/5 | fit     7.3s | prob F1 0.723 AP 0.602
+16:48:02 INFO    experiment: [dbpedia_50k] Hard_Class_01 | RIPPER  fold 5/5 | fit     3.6s | prob F1 0.487 AP 0.359
+16:48:02 INFO    experiment: [dbpedia_50k] Hard_Class_01: finished in 22s
+16:48:02 INFO    experiment: [dbpedia_50k] Hard_Class_02: started (22264 individuals, 256 features, 1712 positives)
+16:48:02 INFO    experiment: [dbpedia_50k] Hard_Class_02: label hiding ρ=0.5 -> labelled positives per training fold: [675, 699, 702, 684, 691] (of [1370, 1370, 1369, 1369, 1370])
+16:48:02 INFO    train_evaluate: [dbpedia_50k] Hard_Class_01 saved -- 10/20 targets done, 3 min elapsed, ~3 min left
+16:48:05 INFO    experiment: [dbpedia_50k] Hard_Class_02 | RIPPER  fold 1/5 | fit     3.1s | prob F1 0.352 AP 0.274
+16:48:09 INFO    experiment: [dbpedia_50k] Simple_Class_10 | RIPPER  fold 5/5 | fit     7.7s | prob F1 0.767 AP 0.644
+16:48:09 INFO    experiment: [dbpedia_50k] Simple_Class_10: finished in 34s
+16:48:09 INFO    experiment: [dbpedia_50k] Hard_Class_03: started (22264 individuals, 256 features, 1654 positives)
+16:48:09 INFO    experiment: [dbpedia_50k] Hard_Class_03: label hiding ρ=0.5 -> labelled positives per training fold: [665, 687, 660, 663, 691] (of [1323, 1323, 1323, 1323, 1324])
+16:48:09 INFO    train_evaluate: [dbpedia_50k] Simple_Class_10 saved -- 11/20 targets done, 3 min elapsed, ~3 min left
+16:48:12 INFO    experiment: [dbpedia_50k] Hard_Class_02 | RIPPER  fold 2/5 | fit     6.5s | prob F1 0.560 AP 0.436
+16:48:13 INFO    experiment: [dbpedia_50k] Hard_Class_03 | RIPPER  fold 1/5 | fit     4.0s | prob F1 0.349 AP 0.270
+16:48:18 INFO    experiment: [dbpedia_50k] Hard_Class_03 | RIPPER  fold 2/5 | fit     4.5s | prob F1 0.574 AP 0.440
+16:48:19 INFO    experiment: [dbpedia_50k] Hard_Class_02 | RIPPER  fold 3/5 | fit     6.8s | prob F1 0.462 AP 0.354
+16:48:23 INFO    experiment: [dbpedia_50k] Hard_Class_02 | RIPPER  fold 4/5 | fit     3.2s | prob F1 0.614 AP 0.486
+16:48:23 INFO    experiment: [dbpedia_50k] Hard_Class_03 | RIPPER  fold 3/5 | fit     4.9s | prob F1 0.613 AP 0.479
+16:48:30 INFO    experiment: [dbpedia_50k] Hard_Class_03 | RIPPER  fold 4/5 | fit     5.9s | prob F1 0.420 AP 0.320
+16:48:30 INFO    experiment: [dbpedia_50k] Hard_Class_02 | RIPPER  fold 5/5 | fit     6.5s | prob F1 0.674 AP 0.547
+16:48:30 INFO    experiment: [dbpedia_50k] Hard_Class_02: finished in 28s
+16:48:30 INFO    experiment: [dbpedia_50k] Hard_Class_04: started (22264 individuals, 256 features, 1268 positives)
+16:48:30 INFO    train_evaluate: [dbpedia_50k] Hard_Class_02 saved -- 12/20 targets done, 3 min elapsed, ~2 min left
+16:48:30 INFO    experiment: [dbpedia_50k] Hard_Class_04: label hiding ρ=0.5 -> labelled positives per training fold: [510, 493, 503, 490, 526] (of [1015, 1014, 1014, 1014, 1015])
+16:48:33 INFO    experiment: [dbpedia_50k] Hard_Class_03 | RIPPER  fold 5/5 | fit     3.6s | prob F1 0.454 AP 0.346
+16:48:33 INFO    experiment: [dbpedia_50k] Hard_Class_03: finished in 24s
+16:48:33 INFO    experiment: [dbpedia_50k] Hard_Class_05: started (22264 individuals, 256 features, 1296 positives)
+16:48:33 INFO    experiment: [dbpedia_50k] Hard_Class_05: label hiding ρ=0.5 -> labelled positives per training fold: [559, 522, 502, 522, 543] (of [1037, 1037, 1037, 1036, 1037])
+16:48:33 INFO    train_evaluate: [dbpedia_50k] Hard_Class_03 saved -- 13/20 targets done, 3 min elapsed, ~2 min left
+16:48:34 INFO    experiment: [dbpedia_50k] Hard_Class_04 | RIPPER  fold 1/5 | fit     3.7s | prob F1 0.401 AP 0.282
+16:48:37 INFO    experiment: [dbpedia_50k] Hard_Class_04 | RIPPER  fold 2/5 | fit     3.1s | prob F1 0.397 AP 0.291
+16:48:39 INFO    experiment: [dbpedia_50k] Hard_Class_05 | RIPPER  fold 1/5 | fit     4.6s | prob F1 0.787 AP 0.669
+16:48:42 INFO    experiment: [dbpedia_50k] Hard_Class_04 | RIPPER  fold 3/5 | fit     4.3s | prob F1 0.588 AP 0.458
+16:48:46 INFO    experiment: [dbpedia_50k] Hard_Class_04 | RIPPER  fold 4/5 | fit     4.4s | prob F1 0.364 AP 0.248
+16:48:47 INFO    experiment: [dbpedia_50k] Hard_Class_05 | RIPPER  fold 2/5 | fit     7.5s | prob F1 0.781 AP 0.662
+16:48:52 INFO    experiment: [dbpedia_50k] Hard_Class_04 | RIPPER  fold 5/5 | fit     4.9s | prob F1 0.523 AP 0.372
+16:48:52 INFO    experiment: [dbpedia_50k] Hard_Class_04: finished in 22s
+16:48:52 INFO    experiment: [dbpedia_50k] Hard_Class_06: started (22264 individuals, 256 features, 1183 positives)
+16:48:52 INFO    train_evaluate: [dbpedia_50k] Hard_Class_04 saved -- 14/20 targets done, 4 min elapsed, ~2 min left
+16:48:52 INFO    experiment: [dbpedia_50k] Hard_Class_06: label hiding ρ=0.5 -> labelled positives per training fold: [481, 468, 466, 473, 462] (of [947, 946, 946, 946, 947])
+16:48:55 INFO    experiment: [dbpedia_50k] Hard_Class_05 | RIPPER  fold 3/5 | fit     7.6s | prob F1 0.761 AP 0.636
+16:48:55 INFO    experiment: [dbpedia_50k] Hard_Class_06 | RIPPER  fold 1/5 | fit     3.2s | prob F1 0.395 AP 0.286
+16:49:00 INFO    experiment: [dbpedia_50k] Hard_Class_06 | RIPPER  fold 2/5 | fit     4.6s | prob F1 0.205 AP 0.161
+16:49:00 INFO    experiment: [dbpedia_50k] Hard_Class_05 | RIPPER  fold 4/5 | fit     5.1s | prob F1 0.803 AP 0.669
+16:49:04 INFO    experiment: [dbpedia_50k] Hard_Class_06 | RIPPER  fold 3/5 | fit     3.3s | prob F1 0.514 AP 0.381
+16:49:06 INFO    experiment: [dbpedia_50k] Hard_Class_05 | RIPPER  fold 5/5 | fit     5.7s | prob F1 0.733 AP 0.604
+16:49:06 INFO    experiment: [dbpedia_50k] Hard_Class_05: finished in 32s
+16:49:06 INFO    train_evaluate: [dbpedia_50k] Hard_Class_05 saved -- 15/20 targets done, 4 min elapsed, ~1 min left
+16:49:06 INFO    experiment: [dbpedia_50k] Hard_Class_07: started (22264 individuals, 256 features, 1268 positives)
+16:49:06 INFO    experiment: [dbpedia_50k] Hard_Class_07: label hiding ρ=0.5 -> labelled positives per training fold: [469, 516, 491, 482, 522] (of [1015, 1014, 1014, 1014, 1015])
+16:49:08 INFO    experiment: [dbpedia_50k] Hard_Class_06 | RIPPER  fold 4/5 | fit     4.2s | prob F1 0.495 AP 0.365
+16:49:09 INFO    experiment: [dbpedia_50k] Hard_Class_07 | RIPPER  fold 1/5 | fit     2.5s | prob F1 0.039 AP 0.075
+16:49:12 INFO    experiment: [dbpedia_50k] Hard_Class_07 | RIPPER  fold 2/5 | fit     3.3s | prob F1 0.805 AP 0.692
+16:49:13 INFO    experiment: [dbpedia_50k] Hard_Class_06 | RIPPER  fold 5/5 | fit     4.8s | prob F1 0.378 AP 0.274
+16:49:13 INFO    experiment: [dbpedia_50k] Hard_Class_06: finished in 21s
+16:49:13 INFO    train_evaluate: [dbpedia_50k] Hard_Class_06 saved -- 16/20 targets done, 4 min elapsed, ~1 min left
+16:49:13 INFO    experiment: [dbpedia_50k] Hard_Class_08: started (22264 individuals, 256 features, 1283 positives)
+16:49:13 INFO    experiment: [dbpedia_50k] Hard_Class_08: label hiding ρ=0.5 -> labelled positives per training fold: [476, 506, 503, 515, 527] (of [1027, 1026, 1026, 1026, 1027])
+16:49:17 INFO    experiment: [dbpedia_50k] Hard_Class_07 | RIPPER  fold 3/5 | fit     4.3s | prob F1 0.761 AP 0.636
+16:49:17 INFO    experiment: [dbpedia_50k] Hard_Class_08 | RIPPER  fold 1/5 | fit     3.8s | prob F1 0.238 AP 0.172
+16:49:21 INFO    experiment: [dbpedia_50k] Hard_Class_08 | RIPPER  fold 2/5 | fit     3.6s | prob F1 0.461 AP 0.340
+16:49:23 INFO    experiment: [dbpedia_50k] Hard_Class_07 | RIPPER  fold 4/5 | fit     5.8s | prob F1 0.802 AP 0.688
+16:49:25 INFO    experiment: [dbpedia_50k] Hard_Class_08 | RIPPER  fold 3/5 | fit     3.9s | prob F1 0.442 AP 0.325
+16:49:29 INFO    experiment: [dbpedia_50k] Hard_Class_07 | RIPPER  fold 5/5 | fit     5.2s | prob F1 0.781 AP 0.661
+16:49:29 INFO    experiment: [dbpedia_50k] Hard_Class_07: finished in 23s
+16:49:29 INFO    experiment: [dbpedia_50k] Hard_Class_09: started (22264 individuals, 256 features, 1633 positives)
+16:49:29 INFO    experiment: [dbpedia_50k] Hard_Class_09: label hiding ρ=0.5 -> labelled positives per training fold: [668, 678, 677, 659, 657] (of [1307, 1306, 1306, 1306, 1307])
+16:49:29 INFO    train_evaluate: [dbpedia_50k] Hard_Class_07 saved -- 17/20 targets done, 4 min elapsed, ~1 min left
+16:49:29 INFO    experiment: [dbpedia_50k] Hard_Class_08 | RIPPER  fold 4/5 | fit     3.7s | prob F1 0.399 AP 0.292
+16:49:34 INFO    experiment: [dbpedia_50k] Hard_Class_09 | RIPPER  fold 1/5 | fit     4.6s | prob F1 0.609 AP 0.477
+16:49:35 INFO    experiment: [dbpedia_50k] Hard_Class_08 | RIPPER  fold 5/5 | fit     6.4s | prob F1 0.524 AP 0.387
+16:49:35 INFO    experiment: [dbpedia_50k] Hard_Class_08: finished in 23s
+16:49:35 INFO    train_evaluate: [dbpedia_50k] Hard_Class_08 saved -- 18/20 targets done, 5 min elapsed, ~1 min left
+16:49:35 INFO    experiment: [dbpedia_50k] Hard_Class_10: started (22264 individuals, 256 features, 1223 positives)
+16:49:35 INFO    experiment: [dbpedia_50k] Hard_Class_10: label hiding ρ=0.5 -> labelled positives per training fold: [499, 511, 498, 506, 493] (of [979, 978, 978, 978, 979])
+16:49:40 INFO    experiment: [dbpedia_50k] Hard_Class_10 | RIPPER  fold 1/5 | fit     4.2s | prob F1 0.480 AP 0.353
+16:49:41 INFO    experiment: [dbpedia_50k] Hard_Class_09 | RIPPER  fold 2/5 | fit     7.0s | prob F1 0.597 AP 0.467
+16:49:44 INFO    experiment: [dbpedia_50k] Hard_Class_10 | RIPPER  fold 2/5 | fit     3.7s | prob F1 0.383 AP 0.279
+16:49:46 INFO    experiment: [dbpedia_50k] Hard_Class_09 | RIPPER  fold 3/5 | fit     5.1s | prob F1 0.483 AP 0.368
+16:49:49 INFO    experiment: [dbpedia_50k] Hard_Class_09 | RIPPER  fold 4/5 | fit     2.7s | prob F1 0.472 AP 0.360
+16:49:50 INFO    experiment: [dbpedia_50k] Hard_Class_10 | RIPPER  fold 3/5 | fit     6.0s | prob F1 0.377 AP 0.275
+16:49:54 INFO    experiment: [dbpedia_50k] Hard_Class_10 | RIPPER  fold 4/5 | fit     3.8s | prob F1 0.404 AP 0.294
+16:49:56 INFO    experiment: [dbpedia_50k] Hard_Class_09 | RIPPER  fold 5/5 | fit     6.3s | prob F1 0.406 AP 0.309
+16:49:56 INFO    experiment: [dbpedia_50k] Hard_Class_09: finished in 27s
+16:49:56 INFO    train_evaluate: [dbpedia_50k] Hard_Class_09 saved -- 19/20 targets done, 5 min elapsed, ~0 min left
+16:49:58 INFO    experiment: [dbpedia_50k] Hard_Class_10 | RIPPER  fold 5/5 | fit     3.5s | prob F1 0.441 AP 0.322
+16:49:58 INFO    experiment: [dbpedia_50k] Hard_Class_10: finished in 23s
+16:49:58 INFO    train_evaluate: [dbpedia_50k] Hard_Class_10 saved -- 20/20 targets done, 5 min elapsed, ~0 min left
+16:49:58 INFO    train_evaluate: [dbpedia_50k] results in /Users/navis/Sviluppo/spmjournal/sphm4kg/out/dbpedia_50k/ripper_mr05_lab05

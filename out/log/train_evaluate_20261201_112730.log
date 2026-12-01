@@ -1,0 +1,187 @@
+11:27:30 INFO    train_evaluate: Command: src/train_evaluate.py --datasets arco_10 --models RIPPER --run-name ripper
+11:27:30 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/arco_10
+11:27:30 INFO    MBM.pipeline: KG 'arco_10': 45858 individuals, 974 features {'class': 380, 'some': 594, 'some_inv': 0, 'some_data': 0}, 626544 memberships, non-empty features: 423
+11:27:30 INFO    MBM.features: Feature selection: {'all': 974, 'kinds': 974, 'support': 281, 'deduplicated': 206, 'selected': 206}
+11:27:30 INFO    train_evaluate: [arco_10] X = (45858, 206) after variable reduction (jdset), 20 targets
+11:27:30 INFO    train_evaluate: [arco_10] Simple_Class_01: 1/3 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Simple_Class_02: 3/4 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Simple_Class_03: 3/3 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Simple_Class_04: 2/2 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Simple_Class_05: 4/4 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Simple_Class_06: 3/5 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Simple_Class_07: 3/3 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Simple_Class_08: 1/3 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Simple_Class_09: 2/3 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Simple_Class_10: 2/2 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Hard_Class_01: 5/6 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Hard_Class_02: 6/7 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Hard_Class_03: 4/4 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Hard_Class_04: 4/5 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Hard_Class_05: 6/7 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Hard_Class_06: 3/3 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Hard_Class_07: 8/8 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Hard_Class_08: 5/7 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Hard_Class_09: 8/8 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] Hard_Class_10: 5/6 target literals in the model input
+11:27:30 INFO    train_evaluate: [arco_10] training 20 targets x 1 models x 5 folds (1 jobs in parallel); progress is logged per model and fold
+11:27:30 INFO    experiment: [arco_10] Simple_Class_01: started (45858 individuals, 206 features, 6578 positives)
+11:27:32 INFO    experiment: [arco_10] Simple_Class_01 | RIPPER  fold 1/5 | fit     1.8s | prob F1 0.999 AP 1.000
+11:27:35 INFO    experiment: [arco_10] Simple_Class_01 | RIPPER  fold 2/5 | fit     2.2s | prob F1 1.000 AP 1.000
+11:27:38 INFO    experiment: [arco_10] Simple_Class_01 | RIPPER  fold 3/5 | fit     2.3s | prob F1 1.000 AP 0.999
+11:27:41 INFO    experiment: [arco_10] Simple_Class_01 | RIPPER  fold 4/5 | fit     2.2s | prob F1 1.000 AP 1.000
+11:27:44 INFO    experiment: [arco_10] Simple_Class_01 | RIPPER  fold 5/5 | fit     2.2s | prob F1 1.000 AP 1.000
+11:27:44 INFO    experiment: [arco_10] Simple_Class_01: finished in 15s
+11:27:44 INFO    train_evaluate: [arco_10] Simple_Class_01 saved -- 1/20 targets done, 0 min elapsed, ~5 min left
+11:27:44 INFO    experiment: [arco_10] Simple_Class_02: started (45858 individuals, 206 features, 13309 positives)
+11:27:49 INFO    experiment: [arco_10] Simple_Class_02 | RIPPER  fold 1/5 | fit     3.0s | prob F1 1.000 AP 1.000
+11:27:53 INFO    experiment: [arco_10] Simple_Class_02 | RIPPER  fold 2/5 | fit     3.0s | prob F1 1.000 AP 1.000
+11:27:58 INFO    experiment: [arco_10] Simple_Class_02 | RIPPER  fold 3/5 | fit     3.0s | prob F1 1.000 AP 1.000
+11:28:03 INFO    experiment: [arco_10] Simple_Class_02 | RIPPER  fold 4/5 | fit     3.0s | prob F1 1.000 AP 1.000
+11:28:07 INFO    experiment: [arco_10] Simple_Class_02 | RIPPER  fold 5/5 | fit     3.1s | prob F1 1.000 AP 1.000
+11:28:07 INFO    experiment: [arco_10] Simple_Class_02: finished in 23s
+11:28:07 INFO    train_evaluate: [arco_10] Simple_Class_02 saved -- 2/20 targets done, 1 min elapsed, ~6 min left
+11:28:07 INFO    experiment: [arco_10] Simple_Class_03: started (45858 individuals, 206 features, 16721 positives)
+11:28:10 INFO    experiment: [arco_10] Simple_Class_03 | RIPPER  fold 1/5 | fit     2.0s | prob F1 1.000 AP 1.000
+11:28:14 INFO    experiment: [arco_10] Simple_Class_03 | RIPPER  fold 2/5 | fit     2.0s | prob F1 1.000 AP 1.000
+11:28:17 INFO    experiment: [arco_10] Simple_Class_03 | RIPPER  fold 3/5 | fit     2.0s | prob F1 1.000 AP 1.000
+11:28:20 INFO    experiment: [arco_10] Simple_Class_03 | RIPPER  fold 4/5 | fit     2.0s | prob F1 1.000 AP 1.000
+11:28:23 INFO    experiment: [arco_10] Simple_Class_03 | RIPPER  fold 5/5 | fit     2.1s | prob F1 1.000 AP 1.000
+11:28:23 INFO    experiment: [arco_10] Simple_Class_03: finished in 16s
+11:28:23 INFO    train_evaluate: [arco_10] Simple_Class_03 saved -- 3/20 targets done, 1 min elapsed, ~5 min left
+11:28:23 INFO    experiment: [arco_10] Simple_Class_04: started (45858 individuals, 206 features, 6677 positives)
+11:28:25 INFO    experiment: [arco_10] Simple_Class_04 | RIPPER  fold 1/5 | fit     1.8s | prob F1 1.000 AP 1.000
+11:28:28 INFO    experiment: [arco_10] Simple_Class_04 | RIPPER  fold 2/5 | fit     1.9s | prob F1 1.000 AP 1.000
+11:28:30 INFO    experiment: [arco_10] Simple_Class_04 | RIPPER  fold 3/5 | fit     1.9s | prob F1 1.000 AP 1.000
+11:28:33 INFO    experiment: [arco_10] Simple_Class_04 | RIPPER  fold 4/5 | fit     1.9s | prob F1 1.000 AP 1.000
+11:28:35 INFO    experiment: [arco_10] Simple_Class_04 | RIPPER  fold 5/5 | fit     1.8s | prob F1 1.000 AP 1.000
+11:28:35 INFO    experiment: [arco_10] Simple_Class_04: finished in 12s
+11:28:35 INFO    train_evaluate: [arco_10] Simple_Class_04 saved -- 4/20 targets done, 1 min elapsed, ~4 min left
+11:28:35 INFO    experiment: [arco_10] Simple_Class_05: started (45858 individuals, 206 features, 9272 positives)
+11:28:39 INFO    experiment: [arco_10] Simple_Class_05 | RIPPER  fold 1/5 | fit     2.8s | prob F1 1.000 AP 1.000
+11:28:43 INFO    experiment: [arco_10] Simple_Class_05 | RIPPER  fold 2/5 | fit     2.8s | prob F1 1.000 AP 1.000
+11:28:47 INFO    experiment: [arco_10] Simple_Class_05 | RIPPER  fold 3/5 | fit     2.7s | prob F1 1.000 AP 1.000
+11:28:51 INFO    experiment: [arco_10] Simple_Class_05 | RIPPER  fold 4/5 | fit     2.9s | prob F1 1.000 AP 1.000
+11:28:55 INFO    experiment: [arco_10] Simple_Class_05 | RIPPER  fold 5/5 | fit     2.9s | prob F1 1.000 AP 1.000
+11:28:55 INFO    experiment: [arco_10] Simple_Class_05: finished in 20s
+11:28:55 INFO    train_evaluate: [arco_10] Simple_Class_05 saved -- 5/20 targets done, 1 min elapsed, ~4 min left
+11:28:55 INFO    experiment: [arco_10] Simple_Class_06: started (45858 individuals, 206 features, 13942 positives)
+11:29:02 INFO    experiment: [arco_10] Simple_Class_06 | RIPPER  fold 1/5 | fit     3.9s | prob F1 1.000 AP 1.000
+11:29:08 INFO    experiment: [arco_10] Simple_Class_06 | RIPPER  fold 2/5 | fit     3.8s | prob F1 1.000 AP 1.000
+11:29:14 INFO    experiment: [arco_10] Simple_Class_06 | RIPPER  fold 3/5 | fit     3.7s | prob F1 1.000 AP 1.000
+11:29:20 INFO    experiment: [arco_10] Simple_Class_06 | RIPPER  fold 4/5 | fit     3.7s | prob F1 1.000 AP 1.000
+11:29:26 INFO    experiment: [arco_10] Simple_Class_06 | RIPPER  fold 5/5 | fit     3.7s | prob F1 1.000 AP 1.000
+11:29:26 INFO    experiment: [arco_10] Simple_Class_06: finished in 30s
+11:29:26 INFO    train_evaluate: [arco_10] Simple_Class_06 saved -- 6/20 targets done, 2 min elapsed, ~4 min left
+11:29:26 INFO    experiment: [arco_10] Simple_Class_07: started (45858 individuals, 206 features, 6206 positives)
+11:29:29 INFO    experiment: [arco_10] Simple_Class_07 | RIPPER  fold 1/5 | fit     2.4s | prob F1 1.000 AP 1.000
+11:29:32 INFO    experiment: [arco_10] Simple_Class_07 | RIPPER  fold 2/5 | fit     2.3s | prob F1 1.000 AP 1.000
+11:29:35 INFO    experiment: [arco_10] Simple_Class_07 | RIPPER  fold 3/5 | fit     2.4s | prob F1 1.000 AP 1.000
+11:29:38 INFO    experiment: [arco_10] Simple_Class_07 | RIPPER  fold 4/5 | fit     2.2s | prob F1 1.000 AP 1.000
+11:29:41 INFO    experiment: [arco_10] Simple_Class_07 | RIPPER  fold 5/5 | fit     2.4s | prob F1 1.000 AP 1.000
+11:29:41 INFO    experiment: [arco_10] Simple_Class_07: finished in 16s
+11:29:41 INFO    train_evaluate: [arco_10] Simple_Class_07 saved -- 7/20 targets done, 2 min elapsed, ~4 min left
+11:29:41 INFO    experiment: [arco_10] Simple_Class_08: started (45858 individuals, 206 features, 8238 positives)
+11:29:44 INFO    experiment: [arco_10] Simple_Class_08 | RIPPER  fold 1/5 | fit     2.1s | prob F1 1.000 AP 1.000
+11:29:47 INFO    experiment: [arco_10] Simple_Class_08 | RIPPER  fold 2/5 | fit     2.2s | prob F1 1.000 AP 1.000
+11:29:50 INFO    experiment: [arco_10] Simple_Class_08 | RIPPER  fold 3/5 | fit     2.3s | prob F1 1.000 AP 1.000
+11:29:53 INFO    experiment: [arco_10] Simple_Class_08 | RIPPER  fold 4/5 | fit     2.2s | prob F1 1.000 AP 1.000
+11:29:56 INFO    experiment: [arco_10] Simple_Class_08 | RIPPER  fold 5/5 | fit     2.3s | prob F1 1.000 AP 1.000
+11:29:56 INFO    experiment: [arco_10] Simple_Class_08: finished in 15s
+11:29:56 INFO    train_evaluate: [arco_10] Simple_Class_08 saved -- 8/20 targets done, 2 min elapsed, ~4 min left
+11:29:56 INFO    experiment: [arco_10] Simple_Class_09: started (45858 individuals, 206 features, 13952 positives)
+11:29:59 INFO    experiment: [arco_10] Simple_Class_09 | RIPPER  fold 1/5 | fit     2.1s | prob F1 1.000 AP 1.000
+11:30:02 INFO    experiment: [arco_10] Simple_Class_09 | RIPPER  fold 2/5 | fit     2.1s | prob F1 1.000 AP 1.000
+11:30:06 INFO    experiment: [arco_10] Simple_Class_09 | RIPPER  fold 3/5 | fit     2.1s | prob F1 1.000 AP 1.000
+11:30:09 INFO    experiment: [arco_10] Simple_Class_09 | RIPPER  fold 4/5 | fit     2.1s | prob F1 1.000 AP 1.000
+11:30:12 INFO    experiment: [arco_10] Simple_Class_09 | RIPPER  fold 5/5 | fit     2.1s | prob F1 1.000 AP 1.000
+11:30:12 INFO    experiment: [arco_10] Simple_Class_09: finished in 16s
+11:30:12 INFO    train_evaluate: [arco_10] Simple_Class_09 saved -- 9/20 targets done, 3 min elapsed, ~3 min left
+11:30:12 INFO    experiment: [arco_10] Simple_Class_10: started (45858 individuals, 206 features, 3362 positives)
+11:30:14 INFO    experiment: [arco_10] Simple_Class_10 | RIPPER  fold 1/5 | fit     1.8s | prob F1 1.000 AP 1.000
+11:30:17 INFO    experiment: [arco_10] Simple_Class_10 | RIPPER  fold 2/5 | fit     1.9s | prob F1 1.000 AP 1.000
+11:30:19 INFO    experiment: [arco_10] Simple_Class_10 | RIPPER  fold 3/5 | fit     1.7s | prob F1 1.000 AP 1.000
+11:30:21 INFO    experiment: [arco_10] Simple_Class_10 | RIPPER  fold 4/5 | fit     1.8s | prob F1 1.000 AP 1.000
+11:30:24 INFO    experiment: [arco_10] Simple_Class_10 | RIPPER  fold 5/5 | fit     1.8s | prob F1 1.000 AP 1.000
+11:30:24 INFO    experiment: [arco_10] Simple_Class_10: finished in 12s
+11:30:24 INFO    train_evaluate: [arco_10] Simple_Class_10 saved -- 10/20 targets done, 3 min elapsed, ~3 min left
+11:30:24 INFO    experiment: [arco_10] Hard_Class_01: started (45858 individuals, 206 features, 5104 positives)
+11:30:29 INFO    experiment: [arco_10] Hard_Class_01 | RIPPER  fold 1/5 | fit     4.2s | prob F1 1.000 AP 1.000
+11:30:35 INFO    experiment: [arco_10] Hard_Class_01 | RIPPER  fold 2/5 | fit     4.9s | prob F1 1.000 AP 1.000
+11:30:39 INFO    experiment: [arco_10] Hard_Class_01 | RIPPER  fold 3/5 | fit     2.8s | prob F1 1.000 AP 1.000
+11:30:43 INFO    experiment: [arco_10] Hard_Class_01 | RIPPER  fold 4/5 | fit     3.0s | prob F1 1.000 AP 1.000
+11:30:48 INFO    experiment: [arco_10] Hard_Class_01 | RIPPER  fold 5/5 | fit     4.0s | prob F1 1.000 AP 1.000
+11:30:48 INFO    experiment: [arco_10] Hard_Class_01: finished in 24s
+11:30:48 INFO    train_evaluate: [arco_10] Hard_Class_01 saved -- 11/20 targets done, 3 min elapsed, ~3 min left
+11:30:48 INFO    experiment: [arco_10] Hard_Class_02: started (45858 individuals, 206 features, 8826 positives)
+11:30:52 INFO    experiment: [arco_10] Hard_Class_02 | RIPPER  fold 1/5 | fit     2.6s | prob F1 1.000 AP 1.000
+11:30:55 INFO    experiment: [arco_10] Hard_Class_02 | RIPPER  fold 2/5 | fit     2.5s | prob F1 1.000 AP 1.000
+11:30:59 INFO    experiment: [arco_10] Hard_Class_02 | RIPPER  fold 3/5 | fit     2.6s | prob F1 1.000 AP 1.000
+11:31:04 INFO    experiment: [arco_10] Hard_Class_02 | RIPPER  fold 4/5 | fit     3.1s | prob F1 1.000 AP 1.000
+11:31:08 INFO    experiment: [arco_10] Hard_Class_02 | RIPPER  fold 5/5 | fit     2.6s | prob F1 1.000 AP 1.000
+11:31:08 INFO    experiment: [arco_10] Hard_Class_02: finished in 20s
+11:31:08 INFO    train_evaluate: [arco_10] Hard_Class_02 saved -- 12/20 targets done, 4 min elapsed, ~2 min left
+11:31:08 INFO    experiment: [arco_10] Hard_Class_03: started (45858 individuals, 206 features, 21227 positives)
+11:31:12 INFO    experiment: [arco_10] Hard_Class_03 | RIPPER  fold 1/5 | fit     2.1s | prob F1 1.000 AP 1.000
+11:31:16 INFO    experiment: [arco_10] Hard_Class_03 | RIPPER  fold 2/5 | fit     2.1s | prob F1 1.000 AP 1.000
+11:31:20 INFO    experiment: [arco_10] Hard_Class_03 | RIPPER  fold 3/5 | fit     2.5s | prob F1 1.000 AP 1.000
+11:31:25 INFO    experiment: [arco_10] Hard_Class_03 | RIPPER  fold 4/5 | fit     2.7s | prob F1 1.000 AP 1.000
+11:31:29 INFO    experiment: [arco_10] Hard_Class_03 | RIPPER  fold 5/5 | fit     2.0s | prob F1 1.000 AP 1.000
+11:31:29 INFO    experiment: [arco_10] Hard_Class_03: finished in 22s
+11:31:29 INFO    train_evaluate: [arco_10] Hard_Class_03 saved -- 13/20 targets done, 4 min elapsed, ~2 min left
+11:31:29 INFO    experiment: [arco_10] Hard_Class_04: started (45858 individuals, 206 features, 4547 positives)
+11:31:32 INFO    experiment: [arco_10] Hard_Class_04 | RIPPER  fold 1/5 | fit     2.4s | prob F1 1.000 AP 1.000
+11:31:36 INFO    experiment: [arco_10] Hard_Class_04 | RIPPER  fold 2/5 | fit     2.6s | prob F1 1.000 AP 1.000
+11:31:39 INFO    experiment: [arco_10] Hard_Class_04 | RIPPER  fold 3/5 | fit     2.3s | prob F1 1.000 AP 1.000
+11:31:42 INFO    experiment: [arco_10] Hard_Class_04 | RIPPER  fold 4/5 | fit     2.3s | prob F1 1.000 AP 1.000
+11:31:45 INFO    experiment: [arco_10] Hard_Class_04 | RIPPER  fold 5/5 | fit     2.5s | prob F1 1.000 AP 1.000
+11:31:45 INFO    experiment: [arco_10] Hard_Class_04: finished in 16s
+11:31:45 INFO    train_evaluate: [arco_10] Hard_Class_04 saved -- 14/20 targets done, 4 min elapsed, ~2 min left
+11:31:45 INFO    experiment: [arco_10] Hard_Class_05: started (45858 individuals, 206 features, 12526 positives)
+11:31:50 INFO    experiment: [arco_10] Hard_Class_05 | RIPPER  fold 1/5 | fit     2.9s | prob F1 1.000 AP 1.000
+11:31:54 INFO    experiment: [arco_10] Hard_Class_05 | RIPPER  fold 2/5 | fit     2.9s | prob F1 1.000 AP 1.000
+11:31:59 INFO    experiment: [arco_10] Hard_Class_05 | RIPPER  fold 3/5 | fit     3.0s | prob F1 1.000 AP 1.000
+11:32:04 INFO    experiment: [arco_10] Hard_Class_05 | RIPPER  fold 4/5 | fit     3.0s | prob F1 1.000 AP 1.000
+11:32:08 INFO    experiment: [arco_10] Hard_Class_05 | RIPPER  fold 5/5 | fit     3.0s | prob F1 1.000 AP 1.000
+11:32:08 INFO    experiment: [arco_10] Hard_Class_05: finished in 23s
+11:32:08 INFO    train_evaluate: [arco_10] Hard_Class_05 saved -- 15/20 targets done, 5 min elapsed, ~2 min left
+11:32:08 INFO    experiment: [arco_10] Hard_Class_06: started (45858 individuals, 206 features, 22352 positives)
+11:32:15 INFO    experiment: [arco_10] Hard_Class_06 | RIPPER  fold 1/5 | fit     3.1s | prob F1 1.000 AP 1.000
+11:32:22 INFO    experiment: [arco_10] Hard_Class_06 | RIPPER  fold 2/5 | fit     3.9s | prob F1 1.000 AP 1.000
+11:32:29 INFO    experiment: [arco_10] Hard_Class_06 | RIPPER  fold 3/5 | fit     3.1s | prob F1 1.000 AP 1.000
+11:32:37 INFO    experiment: [arco_10] Hard_Class_06 | RIPPER  fold 4/5 | fit     3.4s | prob F1 1.000 AP 1.000
+11:32:44 INFO    experiment: [arco_10] Hard_Class_06 | RIPPER  fold 5/5 | fit     3.1s | prob F1 1.000 AP 1.000
+11:32:44 INFO    experiment: [arco_10] Hard_Class_06: finished in 35s
+11:32:44 INFO    train_evaluate: [arco_10] Hard_Class_06 saved -- 16/20 targets done, 5 min elapsed, ~1 min left
+11:32:44 INFO    experiment: [arco_10] Hard_Class_07: started (45858 individuals, 206 features, 3431 positives)
+11:32:48 INFO    experiment: [arco_10] Hard_Class_07 | RIPPER  fold 1/5 | fit     3.6s | prob F1 1.000 AP 1.000
+11:32:52 INFO    experiment: [arco_10] Hard_Class_07 | RIPPER  fold 2/5 | fit     3.4s | prob F1 1.000 AP 1.000
+11:32:57 INFO    experiment: [arco_10] Hard_Class_07 | RIPPER  fold 3/5 | fit     3.6s | prob F1 1.000 AP 1.000
+11:33:01 INFO    experiment: [arco_10] Hard_Class_07 | RIPPER  fold 4/5 | fit     3.7s | prob F1 1.000 AP 1.000
+11:33:06 INFO    experiment: [arco_10] Hard_Class_07 | RIPPER  fold 5/5 | fit     4.0s | prob F1 1.000 AP 1.000
+11:33:06 INFO    experiment: [arco_10] Hard_Class_07: finished in 23s
+11:33:06 INFO    train_evaluate: [arco_10] Hard_Class_07 saved -- 17/20 targets done, 6 min elapsed, ~1 min left
+11:33:06 INFO    experiment: [arco_10] Hard_Class_08: started (45858 individuals, 206 features, 11260 positives)
+11:33:11 INFO    experiment: [arco_10] Hard_Class_08 | RIPPER  fold 1/5 | fit     2.9s | prob F1 1.000 AP 1.000
+11:33:15 INFO    experiment: [arco_10] Hard_Class_08 | RIPPER  fold 2/5 | fit     2.9s | prob F1 1.000 AP 1.000
+11:33:20 INFO    experiment: [arco_10] Hard_Class_08 | RIPPER  fold 3/5 | fit     2.8s | prob F1 1.000 AP 1.000
+11:33:24 INFO    experiment: [arco_10] Hard_Class_08 | RIPPER  fold 4/5 | fit     2.8s | prob F1 1.000 AP 1.000
+11:33:28 INFO    experiment: [arco_10] Hard_Class_08 | RIPPER  fold 5/5 | fit     2.8s | prob F1 1.000 AP 1.000
+11:33:28 INFO    experiment: [arco_10] Hard_Class_08: finished in 22s
+11:33:28 INFO    train_evaluate: [arco_10] Hard_Class_08 saved -- 18/20 targets done, 6 min elapsed, ~1 min left
+11:33:28 INFO    experiment: [arco_10] Hard_Class_09: started (45858 individuals, 206 features, 7015 positives)
+11:33:33 INFO    experiment: [arco_10] Hard_Class_09 | RIPPER  fold 1/5 | fit     3.5s | prob F1 1.000 AP 1.000
+11:33:38 INFO    experiment: [arco_10] Hard_Class_09 | RIPPER  fold 2/5 | fit     3.6s | prob F1 1.000 AP 1.000
+11:33:43 INFO    experiment: [arco_10] Hard_Class_09 | RIPPER  fold 3/5 | fit     3.3s | prob F1 1.000 AP 1.000
+11:33:48 INFO    experiment: [arco_10] Hard_Class_09 | RIPPER  fold 4/5 | fit     3.7s | prob F1 1.000 AP 1.000
+11:33:52 INFO    experiment: [arco_10] Hard_Class_09 | RIPPER  fold 5/5 | fit     3.2s | prob F1 1.000 AP 1.000
+11:33:52 INFO    experiment: [arco_10] Hard_Class_09: finished in 24s
+11:33:52 INFO    train_evaluate: [arco_10] Hard_Class_09 saved -- 19/20 targets done, 6 min elapsed, ~0 min left
+11:33:52 INFO    experiment: [arco_10] Hard_Class_10: started (45858 individuals, 206 features, 4309 positives)
+11:33:55 INFO    experiment: [arco_10] Hard_Class_10 | RIPPER  fold 1/5 | fit     1.8s | prob F1 1.000 AP 1.000
+11:33:58 INFO    experiment: [arco_10] Hard_Class_10 | RIPPER  fold 2/5 | fit     2.2s | prob F1 1.000 AP 1.000
+11:34:00 INFO    experiment: [arco_10] Hard_Class_10 | RIPPER  fold 3/5 | fit     1.8s | prob F1 1.000 AP 1.000
+11:34:03 INFO    experiment: [arco_10] Hard_Class_10 | RIPPER  fold 4/5 | fit     1.9s | prob F1 1.000 AP 1.000
+11:34:05 INFO    experiment: [arco_10] Hard_Class_10 | RIPPER  fold 5/5 | fit     1.8s | prob F1 1.000 AP 1.000
+11:34:05 INFO    experiment: [arco_10] Hard_Class_10: finished in 13s
+11:34:05 INFO    train_evaluate: [arco_10] Hard_Class_10 saved -- 20/20 targets done, 7 min elapsed, ~0 min left
+11:34:05 INFO    train_evaluate: [arco_10] results in /Users/navis/Sviluppo/spmjournal/sphm4kg/out/arco_10/ripper

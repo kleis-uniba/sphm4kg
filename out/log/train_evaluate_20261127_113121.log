@@ -1,0 +1,27 @@
+11:31:21 INFO    train_evaluate: Command: src/train_evaluate.py --datasets arco_20 --models RIPPER --run-name ripper
+11:31:21 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/arco_20
+11:31:21 INFO    MBM.pipeline: KG 'arco_20': 16168 individuals, 818 features {'class': 334, 'some': 484, 'some_inv': 0, 'some_data': 0}, 213212 memberships, non-empty features: 285
+11:31:21 INFO    MBM.features: Feature selection: {'all': 818, 'kinds': 818, 'support': 178, 'deduplicated': 124, 'selected': 124}
+11:31:21 INFO    train_evaluate: [arco_20] X = (16168, 124) after variable reduction (jdset), 20 targets
+11:31:21 INFO    train_evaluate: [arco_20] Simple_Class_01: 4/4 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Simple_Class_02: 3/3 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Simple_Class_03: 3/3 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Simple_Class_04: 3/3 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Simple_Class_05: 2/3 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Simple_Class_06: 2/3 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Simple_Class_07: 3/3 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Simple_Class_08: 4/4 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Simple_Class_09: 4/5 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Simple_Class_10: 5/5 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Hard_Class_01: 7/7 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Hard_Class_02: 7/7 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Hard_Class_03: 8/8 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Hard_Class_04: 6/6 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Hard_Class_05: 5/5 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Hard_Class_06: 7/7 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Hard_Class_07: 5/6 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Hard_Class_08: 8/8 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Hard_Class_09: 8/8 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] Hard_Class_10: 6/7 target literals in the model input
+11:31:21 INFO    train_evaluate: [arco_20] training 20 targets x 1 models x 5 folds (1 jobs in parallel); progress is logged per model and fold
+11:31:21 INFO    experiment: [arco_20] Simple_Class_01: started (16168 individuals, 124 features, 2332 positives)

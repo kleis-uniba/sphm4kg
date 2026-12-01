@@ -1,0 +1,187 @@
+12:27:21 INFO    train_evaluate: Command: src/train_evaluate.py --datasets yago4_20 --models RIPPER --run-name ripper
+12:27:21 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/yago4_20
+12:27:21 INFO    MBM.pipeline: KG 'yago4_20': 91904 individuals, 1533 features {'class': 1463, 'some': 70, 'some_inv': 0, 'some_data': 0}, 643366 memberships, non-empty features: 1530
+12:27:21 INFO    MBM.features: Feature selection: {'all': 1533, 'kinds': 1533, 'support': 509, 'deduplicated': 497, 'max_features': 256, 'selected': 256}
+12:27:21 INFO    train_evaluate: [yago4_20] X = (91904, 256) after variable reduction (jdset), 20 targets
+12:27:21 INFO    train_evaluate: [yago4_20] Simple_Class_01: 3/3 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Simple_Class_02: 4/4 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Simple_Class_03: 3/3 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Simple_Class_04: 2/2 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Simple_Class_05: 3/3 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Simple_Class_06: 3/3 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Simple_Class_07: 3/4 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Simple_Class_08: 3/3 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Simple_Class_09: 3/3 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Simple_Class_10: 2/2 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Hard_Class_01: 8/8 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Hard_Class_02: 5/5 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Hard_Class_03: 7/7 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Hard_Class_04: 7/7 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Hard_Class_05: 4/4 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Hard_Class_06: 4/4 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Hard_Class_07: 4/4 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Hard_Class_08: 4/4 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Hard_Class_09: 4/4 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] Hard_Class_10: 4/4 target literals in the model input
+12:27:21 INFO    train_evaluate: [yago4_20] training 20 targets x 1 models x 5 folds (1 jobs in parallel); progress is logged per model and fold
+12:27:21 INFO    experiment: [yago4_20] Simple_Class_01: started (91904 individuals, 256 features, 13414 positives)
+12:27:30 INFO    experiment: [yago4_20] Simple_Class_01 | RIPPER  fold 1/5 | fit     7.2s | prob F1 1.000 AP 1.000
+12:27:41 INFO    experiment: [yago4_20] Simple_Class_01 | RIPPER  fold 2/5 | fit     9.4s | prob F1 1.000 AP 1.000
+12:27:49 INFO    experiment: [yago4_20] Simple_Class_01 | RIPPER  fold 3/5 | fit     6.2s | prob F1 1.000 AP 1.000
+12:27:56 INFO    experiment: [yago4_20] Simple_Class_01 | RIPPER  fold 4/5 | fit     6.1s | prob F1 1.000 AP 1.000
+12:28:04 INFO    experiment: [yago4_20] Simple_Class_01 | RIPPER  fold 5/5 | fit     6.1s | prob F1 1.000 AP 1.000
+12:28:04 INFO    experiment: [yago4_20] Simple_Class_01: finished in 43s
+12:28:04 INFO    train_evaluate: [yago4_20] Simple_Class_01 saved -- 1/20 targets done, 1 min elapsed, ~13 min left
+12:28:04 INFO    experiment: [yago4_20] Simple_Class_02: started (91904 individuals, 256 features, 25643 positives)
+12:28:14 INFO    experiment: [yago4_20] Simple_Class_02 | RIPPER  fold 1/5 | fit     7.9s | prob F1 1.000 AP 1.000
+12:28:25 INFO    experiment: [yago4_20] Simple_Class_02 | RIPPER  fold 2/5 | fit     7.8s | prob F1 1.000 AP 1.000
+12:28:35 INFO    experiment: [yago4_20] Simple_Class_02 | RIPPER  fold 3/5 | fit     8.2s | prob F1 1.000 AP 1.000
+12:28:47 INFO    experiment: [yago4_20] Simple_Class_02 | RIPPER  fold 4/5 | fit     8.9s | prob F1 1.000 AP 1.000
+12:28:57 INFO    experiment: [yago4_20] Simple_Class_02 | RIPPER  fold 5/5 | fit     7.8s | prob F1 1.000 AP 1.000
+12:28:57 INFO    experiment: [yago4_20] Simple_Class_02: finished in 53s
+12:28:57 INFO    train_evaluate: [yago4_20] Simple_Class_02 saved -- 2/20 targets done, 2 min elapsed, ~14 min left
+12:28:57 INFO    experiment: [yago4_20] Simple_Class_03: started (91904 individuals, 256 features, 41445 positives)
+12:29:06 INFO    experiment: [yago4_20] Simple_Class_03 | RIPPER  fold 1/5 | fit     6.4s | prob F1 1.000 AP 1.000
+12:29:15 INFO    experiment: [yago4_20] Simple_Class_03 | RIPPER  fold 2/5 | fit     6.4s | prob F1 1.000 AP 1.000
+12:29:25 INFO    experiment: [yago4_20] Simple_Class_03 | RIPPER  fold 3/5 | fit     6.5s | prob F1 1.000 AP 1.000
+12:29:34 INFO    experiment: [yago4_20] Simple_Class_03 | RIPPER  fold 4/5 | fit     6.9s | prob F1 1.000 AP 1.000
+12:29:44 INFO    experiment: [yago4_20] Simple_Class_03 | RIPPER  fold 5/5 | fit     6.6s | prob F1 1.000 AP 1.000
+12:29:44 INFO    experiment: [yago4_20] Simple_Class_03: finished in 47s
+12:29:44 INFO    train_evaluate: [yago4_20] Simple_Class_03 saved -- 3/20 targets done, 2 min elapsed, ~13 min left
+12:29:44 INFO    experiment: [yago4_20] Simple_Class_04: started (91904 individuals, 256 features, 10427 positives)
+12:29:50 INFO    experiment: [yago4_20] Simple_Class_04 | RIPPER  fold 1/5 | fit     4.9s | prob F1 1.000 AP 1.000
+12:29:56 INFO    experiment: [yago4_20] Simple_Class_04 | RIPPER  fold 2/5 | fit     4.9s | prob F1 1.000 AP 1.000
+12:30:02 INFO    experiment: [yago4_20] Simple_Class_04 | RIPPER  fold 3/5 | fit     5.1s | prob F1 1.000 AP 1.000
+12:30:08 INFO    experiment: [yago4_20] Simple_Class_04 | RIPPER  fold 4/5 | fit     5.0s | prob F1 1.000 AP 1.000
+12:30:14 INFO    experiment: [yago4_20] Simple_Class_04 | RIPPER  fold 5/5 | fit     4.9s | prob F1 1.000 AP 1.000
+12:30:14 INFO    experiment: [yago4_20] Simple_Class_04: finished in 30s
+12:30:14 INFO    train_evaluate: [yago4_20] Simple_Class_04 saved -- 4/20 targets done, 3 min elapsed, ~11 min left
+12:30:14 INFO    experiment: [yago4_20] Simple_Class_05: started (91904 individuals, 256 features, 24445 positives)
+12:30:24 INFO    experiment: [yago4_20] Simple_Class_05 | RIPPER  fold 1/5 | fit     7.5s | prob F1 1.000 AP 1.000
+12:30:34 INFO    experiment: [yago4_20] Simple_Class_05 | RIPPER  fold 2/5 | fit     7.5s | prob F1 1.000 AP 1.000
+12:30:44 INFO    experiment: [yago4_20] Simple_Class_05 | RIPPER  fold 3/5 | fit     7.7s | prob F1 1.000 AP 1.000
+12:30:54 INFO    experiment: [yago4_20] Simple_Class_05 | RIPPER  fold 4/5 | fit     7.6s | prob F1 1.000 AP 1.000
+12:31:04 INFO    experiment: [yago4_20] Simple_Class_05 | RIPPER  fold 5/5 | fit     7.5s | prob F1 1.000 AP 1.000
+12:31:04 INFO    experiment: [yago4_20] Simple_Class_05: finished in 50s
+12:31:04 INFO    train_evaluate: [yago4_20] Simple_Class_05 saved -- 5/20 targets done, 4 min elapsed, ~11 min left
+12:31:04 INFO    experiment: [yago4_20] Simple_Class_06: started (91904 individuals, 256 features, 45581 positives)
+12:31:13 INFO    experiment: [yago4_20] Simple_Class_06 | RIPPER  fold 1/5 | fit     6.3s | prob F1 1.000 AP 1.000
+12:31:23 INFO    experiment: [yago4_20] Simple_Class_06 | RIPPER  fold 2/5 | fit     6.2s | prob F1 1.000 AP 1.000
+12:31:32 INFO    experiment: [yago4_20] Simple_Class_06 | RIPPER  fold 3/5 | fit     6.4s | prob F1 1.000 AP 1.000
+12:31:41 INFO    experiment: [yago4_20] Simple_Class_06 | RIPPER  fold 4/5 | fit     6.3s | prob F1 1.000 AP 1.000
+12:31:50 INFO    experiment: [yago4_20] Simple_Class_06 | RIPPER  fold 5/5 | fit     6.3s | prob F1 1.000 AP 1.000
+12:31:50 INFO    experiment: [yago4_20] Simple_Class_06: finished in 46s
+12:31:50 INFO    train_evaluate: [yago4_20] Simple_Class_06 saved -- 6/20 targets done, 4 min elapsed, ~10 min left
+12:31:50 INFO    experiment: [yago4_20] Simple_Class_07: started (91904 individuals, 256 features, 9989 positives)
+12:32:00 INFO    experiment: [yago4_20] Simple_Class_07 | RIPPER  fold 1/5 | fit     7.8s | prob F1 1.000 AP 1.000
+12:32:09 INFO    experiment: [yago4_20] Simple_Class_07 | RIPPER  fold 2/5 | fit     7.8s | prob F1 1.000 AP 1.000
+12:32:19 INFO    experiment: [yago4_20] Simple_Class_07 | RIPPER  fold 3/5 | fit     7.7s | prob F1 1.000 AP 1.000
+12:32:28 INFO    experiment: [yago4_20] Simple_Class_07 | RIPPER  fold 4/5 | fit     8.0s | prob F1 1.000 AP 1.000
+12:32:38 INFO    experiment: [yago4_20] Simple_Class_07 | RIPPER  fold 5/5 | fit     7.8s | prob F1 1.000 AP 1.000
+12:32:38 INFO    experiment: [yago4_20] Simple_Class_07: finished in 47s
+12:32:38 INFO    train_evaluate: [yago4_20] Simple_Class_07 saved -- 7/20 targets done, 5 min elapsed, ~10 min left
+12:32:38 INFO    experiment: [yago4_20] Simple_Class_08: started (91904 individuals, 256 features, 14474 positives)
+12:32:47 INFO    experiment: [yago4_20] Simple_Class_08 | RIPPER  fold 1/5 | fit     7.7s | prob F1 1.000 AP 1.000
+12:32:58 INFO    experiment: [yago4_20] Simple_Class_08 | RIPPER  fold 2/5 | fit     8.7s | prob F1 1.000 AP 1.000
+12:33:09 INFO    experiment: [yago4_20] Simple_Class_08 | RIPPER  fold 3/5 | fit     8.8s | prob F1 1.000 AP 1.000
+12:33:18 INFO    experiment: [yago4_20] Simple_Class_08 | RIPPER  fold 4/5 | fit     7.6s | prob F1 1.000 AP 1.000
+12:33:29 INFO    experiment: [yago4_20] Simple_Class_08 | RIPPER  fold 5/5 | fit     8.8s | prob F1 1.000 AP 1.000
+12:33:29 INFO    experiment: [yago4_20] Simple_Class_08: finished in 52s
+12:33:29 INFO    train_evaluate: [yago4_20] Simple_Class_08 saved -- 8/20 targets done, 6 min elapsed, ~9 min left
+12:33:29 INFO    experiment: [yago4_20] Simple_Class_09: started (91904 individuals, 256 features, 42507 positives)
+12:33:40 INFO    experiment: [yago4_20] Simple_Class_09 | RIPPER  fold 1/5 | fit     7.3s | prob F1 1.000 AP 1.000
+12:33:50 INFO    experiment: [yago4_20] Simple_Class_09 | RIPPER  fold 2/5 | fit     7.3s | prob F1 1.000 AP 1.000
+12:34:01 INFO    experiment: [yago4_20] Simple_Class_09 | RIPPER  fold 3/5 | fit     7.2s | prob F1 1.000 AP 1.000
+12:34:12 INFO    experiment: [yago4_20] Simple_Class_09 | RIPPER  fold 4/5 | fit     7.5s | prob F1 1.000 AP 1.000
+12:34:22 INFO    experiment: [yago4_20] Simple_Class_09 | RIPPER  fold 5/5 | fit     7.4s | prob F1 1.000 AP 1.000
+12:34:22 INFO    experiment: [yago4_20] Simple_Class_09: finished in 53s
+12:34:22 INFO    train_evaluate: [yago4_20] Simple_Class_09 saved -- 9/20 targets done, 7 min elapsed, ~9 min left
+12:34:22 INFO    experiment: [yago4_20] Simple_Class_10: started (91904 individuals, 256 features, 11835 positives)
+12:34:28 INFO    experiment: [yago4_20] Simple_Class_10 | RIPPER  fold 1/5 | fit     5.0s | prob F1 1.000 AP 1.000
+12:34:34 INFO    experiment: [yago4_20] Simple_Class_10 | RIPPER  fold 2/5 | fit     4.8s | prob F1 1.000 AP 1.000
+12:34:40 INFO    experiment: [yago4_20] Simple_Class_10 | RIPPER  fold 3/5 | fit     4.8s | prob F1 1.000 AP 1.000
+12:34:46 INFO    experiment: [yago4_20] Simple_Class_10 | RIPPER  fold 4/5 | fit     5.0s | prob F1 1.000 AP 1.000
+12:34:52 INFO    experiment: [yago4_20] Simple_Class_10 | RIPPER  fold 5/5 | fit     5.0s | prob F1 1.000 AP 1.000
+12:34:52 INFO    experiment: [yago4_20] Simple_Class_10: finished in 30s
+12:34:52 INFO    train_evaluate: [yago4_20] Simple_Class_10 saved -- 10/20 targets done, 8 min elapsed, ~8 min left
+12:34:52 INFO    experiment: [yago4_20] Hard_Class_01: started (91904 individuals, 256 features, 9127 positives)
+12:35:01 INFO    experiment: [yago4_20] Hard_Class_01 | RIPPER  fold 1/5 | fit     6.9s | prob F1 1.000 AP 1.000
+12:35:09 INFO    experiment: [yago4_20] Hard_Class_01 | RIPPER  fold 2/5 | fit     6.8s | prob F1 1.000 AP 1.000
+12:35:18 INFO    experiment: [yago4_20] Hard_Class_01 | RIPPER  fold 3/5 | fit     6.6s | prob F1 1.000 AP 1.000
+12:35:26 INFO    experiment: [yago4_20] Hard_Class_01 | RIPPER  fold 4/5 | fit     6.8s | prob F1 1.000 AP 1.000
+12:35:35 INFO    experiment: [yago4_20] Hard_Class_01 | RIPPER  fold 5/5 | fit     7.1s | prob F1 1.000 AP 1.000
+12:35:35 INFO    experiment: [yago4_20] Hard_Class_01: finished in 42s
+12:35:35 INFO    train_evaluate: [yago4_20] Hard_Class_01 saved -- 11/20 targets done, 8 min elapsed, ~7 min left
+12:35:35 INFO    experiment: [yago4_20] Hard_Class_02: started (91904 individuals, 256 features, 14792 positives)
+12:35:44 INFO    experiment: [yago4_20] Hard_Class_02 | RIPPER  fold 1/5 | fit     6.7s | prob F1 1.000 AP 1.000
+12:35:52 INFO    experiment: [yago4_20] Hard_Class_02 | RIPPER  fold 2/5 | fit     6.8s | prob F1 1.000 AP 1.000
+12:36:01 INFO    experiment: [yago4_20] Hard_Class_02 | RIPPER  fold 3/5 | fit     6.8s | prob F1 1.000 AP 1.000
+12:36:10 INFO    experiment: [yago4_20] Hard_Class_02 | RIPPER  fold 4/5 | fit     6.8s | prob F1 1.000 AP 1.000
+12:36:18 INFO    experiment: [yago4_20] Hard_Class_02 | RIPPER  fold 5/5 | fit     6.7s | prob F1 1.000 AP 1.000
+12:36:18 INFO    experiment: [yago4_20] Hard_Class_02: finished in 43s
+12:36:18 INFO    train_evaluate: [yago4_20] Hard_Class_02 saved -- 12/20 targets done, 9 min elapsed, ~6 min left
+12:36:18 INFO    experiment: [yago4_20] Hard_Class_03: started (91904 individuals, 256 features, 32755 positives)
+12:36:32 INFO    experiment: [yago4_20] Hard_Class_03 | RIPPER  fold 1/5 | fit     9.2s | prob F1 1.000 AP 1.000
+12:36:45 INFO    experiment: [yago4_20] Hard_Class_03 | RIPPER  fold 2/5 | fit     8.9s | prob F1 1.000 AP 1.000
+12:36:58 INFO    experiment: [yago4_20] Hard_Class_03 | RIPPER  fold 3/5 | fit     9.1s | prob F1 1.000 AP 1.000
+12:37:11 INFO    experiment: [yago4_20] Hard_Class_03 | RIPPER  fold 4/5 | fit     9.2s | prob F1 1.000 AP 1.000
+12:37:24 INFO    experiment: [yago4_20] Hard_Class_03 | RIPPER  fold 5/5 | fit     9.0s | prob F1 1.000 AP 1.000
+12:37:25 INFO    experiment: [yago4_20] Hard_Class_03: finished in 66s
+12:37:25 INFO    train_evaluate: [yago4_20] Hard_Class_03 saved -- 13/20 targets done, 10 min elapsed, ~5 min left
+12:37:25 INFO    experiment: [yago4_20] Hard_Class_04: started (91904 individuals, 256 features, 5721 positives)
+12:37:33 INFO    experiment: [yago4_20] Hard_Class_04 | RIPPER  fold 1/5 | fit     6.9s | prob F1 1.000 AP 1.000
+12:37:40 INFO    experiment: [yago4_20] Hard_Class_04 | RIPPER  fold 2/5 | fit     6.4s | prob F1 1.000 AP 1.000
+12:37:48 INFO    experiment: [yago4_20] Hard_Class_04 | RIPPER  fold 3/5 | fit     6.4s | prob F1 1.000 AP 1.000
+12:37:56 INFO    experiment: [yago4_20] Hard_Class_04 | RIPPER  fold 4/5 | fit     6.4s | prob F1 1.000 AP 1.000
+12:38:04 INFO    experiment: [yago4_20] Hard_Class_04 | RIPPER  fold 5/5 | fit     6.5s | prob F1 1.000 AP 1.000
+12:38:04 INFO    experiment: [yago4_20] Hard_Class_04: finished in 39s
+12:38:04 INFO    train_evaluate: [yago4_20] Hard_Class_04 saved -- 14/20 targets done, 11 min elapsed, ~5 min left
+12:38:04 INFO    experiment: [yago4_20] Hard_Class_05: started (91904 individuals, 256 features, 13849 positives)
+12:38:10 INFO    experiment: [yago4_20] Hard_Class_05 | RIPPER  fold 1/5 | fit     5.2s | prob F1 1.000 AP 1.000
+12:38:17 INFO    experiment: [yago4_20] Hard_Class_05 | RIPPER  fold 2/5 | fit     5.2s | prob F1 1.000 AP 1.000
+12:38:24 INFO    experiment: [yago4_20] Hard_Class_05 | RIPPER  fold 3/5 | fit     5.2s | prob F1 1.000 AP 1.000
+12:38:30 INFO    experiment: [yago4_20] Hard_Class_05 | RIPPER  fold 4/5 | fit     5.3s | prob F1 1.000 AP 1.000
+12:38:37 INFO    experiment: [yago4_20] Hard_Class_05 | RIPPER  fold 5/5 | fit     5.3s | prob F1 1.000 AP 1.000
+12:38:37 INFO    experiment: [yago4_20] Hard_Class_05: finished in 34s
+12:38:37 INFO    train_evaluate: [yago4_20] Hard_Class_05 saved -- 15/20 targets done, 11 min elapsed, ~4 min left
+12:38:37 INFO    experiment: [yago4_20] Hard_Class_06: started (91904 individuals, 256 features, 27770 positives)
+12:38:45 INFO    experiment: [yago4_20] Hard_Class_06 | RIPPER  fold 1/5 | fit     5.8s | prob F1 1.000 AP 1.000
+12:38:53 INFO    experiment: [yago4_20] Hard_Class_06 | RIPPER  fold 2/5 | fit     5.9s | prob F1 1.000 AP 1.000
+12:39:02 INFO    experiment: [yago4_20] Hard_Class_06 | RIPPER  fold 3/5 | fit     5.9s | prob F1 1.000 AP 1.000
+12:39:10 INFO    experiment: [yago4_20] Hard_Class_06 | RIPPER  fold 4/5 | fit     5.8s | prob F1 1.000 AP 1.000
+12:39:18 INFO    experiment: [yago4_20] Hard_Class_06 | RIPPER  fold 5/5 | fit     5.8s | prob F1 1.000 AP 1.000
+12:39:18 INFO    experiment: [yago4_20] Hard_Class_06: finished in 40s
+12:39:18 INFO    train_evaluate: [yago4_20] Hard_Class_06 saved -- 16/20 targets done, 12 min elapsed, ~3 min left
+12:39:18 INFO    experiment: [yago4_20] Hard_Class_07: started (91904 individuals, 256 features, 12149 positives)
+12:39:24 INFO    experiment: [yago4_20] Hard_Class_07 | RIPPER  fold 1/5 | fit     5.4s | prob F1 1.000 AP 1.000
+12:39:31 INFO    experiment: [yago4_20] Hard_Class_07 | RIPPER  fold 2/5 | fit     5.5s | prob F1 1.000 AP 1.000
+12:39:38 INFO    experiment: [yago4_20] Hard_Class_07 | RIPPER  fold 3/5 | fit     5.7s | prob F1 1.000 AP 1.000
+12:39:45 INFO    experiment: [yago4_20] Hard_Class_07 | RIPPER  fold 4/5 | fit     5.6s | prob F1 1.000 AP 1.000
+12:39:52 INFO    experiment: [yago4_20] Hard_Class_07 | RIPPER  fold 5/5 | fit     5.5s | prob F1 1.000 AP 1.000
+12:39:52 INFO    experiment: [yago4_20] Hard_Class_07: finished in 35s
+12:39:52 INFO    train_evaluate: [yago4_20] Hard_Class_07 saved -- 17/20 targets done, 13 min elapsed, ~2 min left
+12:39:52 INFO    experiment: [yago4_20] Hard_Class_08: started (91904 individuals, 256 features, 18510 positives)
+12:40:01 INFO    experiment: [yago4_20] Hard_Class_08 | RIPPER  fold 1/5 | fit     6.9s | prob F1 1.000 AP 1.000
+12:40:11 INFO    experiment: [yago4_20] Hard_Class_08 | RIPPER  fold 2/5 | fit     7.1s | prob F1 1.000 AP 1.000
+12:40:20 INFO    experiment: [yago4_20] Hard_Class_08 | RIPPER  fold 3/5 | fit     6.9s | prob F1 1.000 AP 1.000
+12:40:29 INFO    experiment: [yago4_20] Hard_Class_08 | RIPPER  fold 4/5 | fit     6.7s | prob F1 1.000 AP 1.000
+12:40:37 INFO    experiment: [yago4_20] Hard_Class_08 | RIPPER  fold 5/5 | fit     6.7s | prob F1 1.000 AP 1.000
+12:40:37 INFO    experiment: [yago4_20] Hard_Class_08: finished in 45s
+12:40:37 INFO    train_evaluate: [yago4_20] Hard_Class_08 saved -- 18/20 targets done, 13 min elapsed, ~1 min left
+12:40:37 INFO    experiment: [yago4_20] Hard_Class_09: started (91904 individuals, 256 features, 5726 positives)
+12:40:43 INFO    experiment: [yago4_20] Hard_Class_09 | RIPPER  fold 1/5 | fit     4.9s | prob F1 1.000 AP 1.000
+12:40:49 INFO    experiment: [yago4_20] Hard_Class_09 | RIPPER  fold 2/5 | fit     4.9s | prob F1 1.000 AP 1.000
+12:40:56 INFO    experiment: [yago4_20] Hard_Class_09 | RIPPER  fold 3/5 | fit     5.1s | prob F1 1.000 AP 1.000
+12:41:02 INFO    experiment: [yago4_20] Hard_Class_09 | RIPPER  fold 4/5 | fit     5.1s | prob F1 1.000 AP 1.000
+12:41:08 INFO    experiment: [yago4_20] Hard_Class_09 | RIPPER  fold 5/5 | fit     5.2s | prob F1 1.000 AP 1.000
+12:41:08 INFO    experiment: [yago4_20] Hard_Class_09: finished in 31s
+12:41:08 INFO    train_evaluate: [yago4_20] Hard_Class_09 saved -- 19/20 targets done, 14 min elapsed, ~1 min left
+12:41:08 INFO    experiment: [yago4_20] Hard_Class_10: started (91904 individuals, 256 features, 4827 positives)
+12:41:14 INFO    experiment: [yago4_20] Hard_Class_10 | RIPPER  fold 1/5 | fit     5.0s | prob F1 1.000 AP 1.000
+12:41:20 INFO    experiment: [yago4_20] Hard_Class_10 | RIPPER  fold 2/5 | fit     5.0s | prob F1 1.000 AP 1.000
+12:41:26 INFO    experiment: [yago4_20] Hard_Class_10 | RIPPER  fold 3/5 | fit     5.1s | prob F1 1.000 AP 1.000
+12:41:32 INFO    experiment: [yago4_20] Hard_Class_10 | RIPPER  fold 4/5 | fit     5.0s | prob F1 1.000 AP 1.000
+12:41:38 INFO    experiment: [yago4_20] Hard_Class_10 | RIPPER  fold 5/5 | fit     5.1s | prob F1 1.000 AP 1.000
+12:41:38 INFO    experiment: [yago4_20] Hard_Class_10: finished in 30s
+12:41:38 INFO    train_evaluate: [yago4_20] Hard_Class_10 saved -- 20/20 targets done, 14 min elapsed, ~0 min left
+12:41:39 INFO    train_evaluate: [yago4_20] results in /Users/navis/Sviluppo/spmjournal/sphm4kg/out/yago4_20/ripper

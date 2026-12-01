@@ -1,0 +1,788 @@
+13:57:52 INFO    train_evaluate: Command: src/train_evaluate.py --datasets yago3_39k --missing-rate 0.5 --run-name mr05
+13:57:52 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/yago3_39k
+13:57:52 INFO    MBM.pipeline: KG 'yago3_39k': 37711 individuals, 46927 features {'class': 46892, 'some': 35, 'some_inv': 0, 'some_data': 0}, 1059365 memberships, non-empty features: 46926
+13:57:52 INFO    MBM.features: Feature selection: {'all': 46927, 'kinds': 46927, 'support': 7182, 'deduplicated': 7071, 'max_features': 256, 'selected': 256}
+13:57:53 INFO    train_evaluate: [yago3_39k] incompleteness: {'rate': 0.5, 'reclosure': True, 'memberships_available': 628419, 'hidden_raw': 0.49954, 'restored': 175474, 'hidden_effective': 0.22031}
+13:57:53 INFO    train_evaluate: [yago3_39k] X = (37711, 256) after variable reduction (jdset), 20 targets
+13:57:53 INFO    train_evaluate: [yago3_39k] Simple_Class_01: 2/2 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Simple_Class_02: 3/3 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Simple_Class_03: 3/3 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Simple_Class_04: 3/3 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Simple_Class_05: 3/3 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Simple_Class_06: 3/3 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Simple_Class_07: 3/3 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Simple_Class_08: 2/2 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Simple_Class_09: 2/2 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Simple_Class_10: 3/3 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Hard_Class_01: 4/4 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Hard_Class_02: 3/4 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Hard_Class_03: 4/4 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Hard_Class_04: 4/5 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Hard_Class_05: 6/6 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Hard_Class_06: 8/8 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Hard_Class_07: 3/4 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Hard_Class_08: 3/3 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Hard_Class_09: 6/6 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] Hard_Class_10: 7/8 target literals in the model input
+13:57:53 INFO    train_evaluate: [yago3_39k] training 20 targets x 7 models x 5 folds (1 jobs in parallel); progress is logged per model and fold
+13:57:53 INFO    experiment: [yago3_39k] Simple_Class_01: started (37711 individuals, 256 features, 4649 positives)
+13:57:53 INFO    experiment: [yago3_39k] Simple_Class_01 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.487 AP 0.934 | axiom F1 0.478 (0.0s)
+13:57:53 INFO    experiment: [yago3_39k] Simple_Class_01 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.490 AP 0.946 | axiom F1 0.500 (0.0s)
+13:57:53 INFO    experiment: [yago3_39k] Simple_Class_01 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.490 AP 0.932 | axiom F1 0.468 (0.0s)
+13:57:53 INFO    experiment: [yago3_39k] Simple_Class_01 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.485 AP 0.935 | axiom F1 0.500 (0.0s)
+13:57:53 INFO    experiment: [yago3_39k] Simple_Class_01 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.484 AP 0.939 | axiom F1 0.478 (0.0s)
+13:57:57 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_VB   fold 1/5 | fit     3.5s | prob F1 0.890 AP 0.944 | axiom F1 0.723 (0.1s)
+13:58:00 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_VB   fold 2/5 | fit     3.1s | prob F1 0.916 AP 0.955 | axiom F1 0.831 (0.1s)
+13:58:04 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_VB   fold 3/5 | fit     3.6s | prob F1 0.911 AP 0.948 | axiom F1 0.853 (0.1s)
+13:58:08 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_VB   fold 4/5 | fit     3.7s | prob F1 0.895 AP 0.946 | axiom F1 0.800 (0.1s)
+13:58:12 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_VB   fold 5/5 | fit     3.7s | prob F1 0.906 AP 0.955 | axiom F1 0.776 (0.1s)
+13:58:15 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_EM   fold 1/5 | fit     3.3s | prob F1 0.883 AP 0.944 | axiom F1 0.723 (0.1s)
+13:58:17 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_EM   fold 2/5 | fit     2.2s | prob F1 0.922 AP 0.958 | axiom F1 0.530 (0.1s)
+13:58:19 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_EM   fold 3/5 | fit     1.1s | prob F1 0.884 AP 0.942 | axiom F1 0.859 (0.1s)
+13:58:20 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_EM   fold 4/5 | fit     1.1s | prob F1 0.881 AP 0.944 | axiom F1 0.761 (0.1s)
+13:58:21 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_EM   fold 5/5 | fit     1.1s | prob F1 0.910 AP 0.959 | axiom F1 0.525 (0.1s)
+13:58:23 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_GD   fold 1/5 | fit     1.7s | prob F1 0.586 AP 0.935 | axiom F1 0.699 (0.1s)
+13:58:24 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_GD   fold 2/5 | fit     0.9s | prob F1 0.562 AP 0.887 | axiom F1 0.748 (0.1s)
+13:58:25 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_GD   fold 3/5 | fit     0.9s | prob F1 0.616 AP 0.878 | axiom F1 0.526 (0.1s)
+13:58:26 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_GD   fold 4/5 | fit     0.9s | prob F1 0.621 AP 0.936 | axiom F1 0.631 (0.1s)
+13:58:27 INFO    experiment: [yago3_39k] Simple_Class_01 | HB_GD   fold 5/5 | fit     0.9s | prob F1 0.543 AP 0.897 | axiom F1 0.705 (0.1s)
+13:58:27 INFO    experiment: [yago3_39k] Simple_Class_01 | Tree    fold 1/5 | fit     0.1s | prob F1 0.909 AP 0.876
+13:58:27 INFO    experiment: [yago3_39k] Simple_Class_01 | Tree    fold 2/5 | fit     0.1s | prob F1 0.926 AP 0.897
+13:58:27 INFO    experiment: [yago3_39k] Simple_Class_01 | Tree    fold 3/5 | fit     0.1s | prob F1 0.914 AP 0.882
+13:58:27 INFO    experiment: [yago3_39k] Simple_Class_01 | Tree    fold 4/5 | fit     0.1s | prob F1 0.899 AP 0.864
+13:58:28 INFO    experiment: [yago3_39k] Simple_Class_01 | Tree    fold 5/5 | fit     0.1s | prob F1 0.917 AP 0.885
+13:58:38 INFO    experiment: [yago3_39k] Simple_Class_01 | LogReg  fold 1/5 | fit    10.5s | prob F1 0.928 AP 0.950
+13:58:49 INFO    experiment: [yago3_39k] Simple_Class_01 | LogReg  fold 2/5 | fit    10.6s | prob F1 0.945 AP 0.962
+13:58:59 INFO    experiment: [yago3_39k] Simple_Class_01 | LogReg  fold 3/5 | fit    10.6s | prob F1 0.932 AP 0.953
+13:59:10 INFO    experiment: [yago3_39k] Simple_Class_01 | LogReg  fold 4/5 | fit    10.4s | prob F1 0.925 AP 0.947
+13:59:20 INFO    experiment: [yago3_39k] Simple_Class_01 | LogReg  fold 5/5 | fit    10.5s | prob F1 0.940 AP 0.959
+13:59:27 INFO    experiment: [yago3_39k] Simple_Class_01 | HLogReg fold 1/5 | fit     6.2s | prob F1 0.723 AP 0.811
+13:59:34 INFO    experiment: [yago3_39k] Simple_Class_01 | HLogReg fold 2/5 | fit     7.5s | prob F1 0.607 AP 0.715
+13:59:42 INFO    experiment: [yago3_39k] Simple_Class_01 | HLogReg fold 3/5 | fit     7.8s | prob F1 0.540 AP 0.705
+13:59:48 INFO    experiment: [yago3_39k] Simple_Class_01 | HLogReg fold 4/5 | fit     6.5s | prob F1 0.576 AP 0.747
+13:59:54 INFO    experiment: [yago3_39k] Simple_Class_01 | HLogReg fold 5/5 | fit     5.3s | prob F1 0.580 AP 0.746
+13:59:54 INFO    experiment: [yago3_39k] Simple_Class_01: finished in 121s
+13:59:54 INFO    train_evaluate: [yago3_39k] Simple_Class_01 saved -- 1/20 targets done, 2 min elapsed, ~38 min left
+13:59:54 INFO    experiment: [yago3_39k] Simple_Class_02: started (37711 individuals, 256 features, 8037 positives)
+13:59:54 INFO    experiment: [yago3_39k] Simple_Class_02 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.797 AP 0.949 | axiom F1 0.684 (0.0s)
+13:59:54 INFO    experiment: [yago3_39k] Simple_Class_02 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.793 AP 0.958 | axiom F1 0.698 (0.0s)
+13:59:54 INFO    experiment: [yago3_39k] Simple_Class_02 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.808 AP 0.954 | axiom F1 0.701 (0.0s)
+13:59:54 INFO    experiment: [yago3_39k] Simple_Class_02 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.795 AP 0.957 | axiom F1 0.685 (0.0s)
+13:59:54 INFO    experiment: [yago3_39k] Simple_Class_02 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.792 AP 0.951 | axiom F1 0.686 (0.0s)
+13:59:58 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_VB   fold 1/5 | fit     3.5s | prob F1 0.874 AP 0.962 | axiom F1 0.842 (0.1s)
+14:00:01 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_VB   fold 2/5 | fit     2.8s | prob F1 0.897 AP 0.971 | axiom F1 0.855 (0.1s)
+14:00:05 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_VB   fold 3/5 | fit     3.5s | prob F1 0.877 AP 0.964 | axiom F1 0.849 (0.1s)
+14:00:08 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_VB   fold 4/5 | fit     3.2s | prob F1 0.871 AP 0.964 | axiom F1 0.856 (0.1s)
+14:00:11 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_VB   fold 5/5 | fit     3.2s | prob F1 0.868 AP 0.963 | axiom F1 0.848 (0.1s)
+14:00:12 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_EM   fold 1/5 | fit     1.1s | prob F1 0.847 AP 0.941 | axiom F1 0.811 (0.1s)
+14:00:13 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_EM   fold 2/5 | fit     0.8s | prob F1 0.850 AP 0.945 | axiom F1 0.818 (0.1s)
+14:00:14 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_EM   fold 3/5 | fit     0.8s | prob F1 0.864 AP 0.947 | axiom F1 0.817 (0.1s)
+14:00:16 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_EM   fold 4/5 | fit     1.6s | prob F1 0.852 AP 0.942 | axiom F1 0.843 (0.1s)
+14:00:18 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_EM   fold 5/5 | fit     1.8s | prob F1 0.853 AP 0.945 | axiom F1 0.815 (0.1s)
+14:00:19 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_GD   fold 1/5 | fit     1.2s | prob F1 0.768 AP 0.907 | axiom F1 0.842 (0.0s)
+14:00:20 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_GD   fold 2/5 | fit     1.0s | prob F1 0.861 AP 0.923 | axiom F1 0.855 (0.0s)
+14:00:22 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_GD   fold 3/5 | fit     1.0s | prob F1 0.860 AP 0.926 | axiom F1 0.849 (0.0s)
+14:00:23 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_GD   fold 4/5 | fit     1.0s | prob F1 0.853 AP 0.928 | axiom F1 0.856 (0.0s)
+14:00:24 INFO    experiment: [yago3_39k] Simple_Class_02 | HB_GD   fold 5/5 | fit     1.0s | prob F1 0.787 AP 0.799 | axiom F1 0.848 (0.0s)
+14:00:24 INFO    experiment: [yago3_39k] Simple_Class_02 | Tree    fold 1/5 | fit     0.1s | prob F1 0.842 AP 0.883
+14:00:24 INFO    experiment: [yago3_39k] Simple_Class_02 | Tree    fold 2/5 | fit     0.1s | prob F1 0.855 AP 0.897
+14:00:24 INFO    experiment: [yago3_39k] Simple_Class_02 | Tree    fold 3/5 | fit     0.1s | prob F1 0.849 AP 0.892
+14:00:24 INFO    experiment: [yago3_39k] Simple_Class_02 | Tree    fold 4/5 | fit     0.1s | prob F1 0.856 AP 0.892
+14:00:24 INFO    experiment: [yago3_39k] Simple_Class_02 | Tree    fold 5/5 | fit     0.1s | prob F1 0.849 AP 0.886
+14:00:34 INFO    experiment: [yago3_39k] Simple_Class_02 | LogReg  fold 1/5 | fit     9.9s | prob F1 0.904 AP 0.975
+14:00:44 INFO    experiment: [yago3_39k] Simple_Class_02 | LogReg  fold 2/5 | fit     9.5s | prob F1 0.918 AP 0.982
+14:00:54 INFO    experiment: [yago3_39k] Simple_Class_02 | LogReg  fold 3/5 | fit    10.5s | prob F1 0.917 AP 0.979
+14:01:05 INFO    experiment: [yago3_39k] Simple_Class_02 | LogReg  fold 4/5 | fit    10.2s | prob F1 0.919 AP 0.978
+14:01:15 INFO    experiment: [yago3_39k] Simple_Class_02 | LogReg  fold 5/5 | fit    10.3s | prob F1 0.921 AP 0.978
+14:01:21 INFO    experiment: [yago3_39k] Simple_Class_02 | HLogReg fold 1/5 | fit     6.5s | prob F1 0.683 AP 0.695
+14:01:29 INFO    experiment: [yago3_39k] Simple_Class_02 | HLogReg fold 2/5 | fit     7.0s | prob F1 0.701 AP 0.710
+14:01:35 INFO    experiment: [yago3_39k] Simple_Class_02 | HLogReg fold 3/5 | fit     5.8s | prob F1 0.671 AP 0.686
+14:01:43 INFO    experiment: [yago3_39k] Simple_Class_02 | HLogReg fold 4/5 | fit     8.3s | prob F1 0.676 AP 0.693
+14:01:50 INFO    experiment: [yago3_39k] Simple_Class_02 | HLogReg fold 5/5 | fit     6.6s | prob F1 0.677 AP 0.674
+14:01:50 INFO    experiment: [yago3_39k] Simple_Class_02: finished in 116s
+14:01:50 INFO    train_evaluate: [yago3_39k] Simple_Class_02 saved -- 2/20 targets done, 4 min elapsed, ~36 min left
+14:01:50 INFO    experiment: [yago3_39k] Simple_Class_03: started (37711 individuals, 256 features, 17168 positives)
+14:01:50 INFO    experiment: [yago3_39k] Simple_Class_03 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.888 AP 0.976 | axiom F1 0.839 (0.0s)
+14:01:50 INFO    experiment: [yago3_39k] Simple_Class_03 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.890 AP 0.978 | axiom F1 0.841 (0.0s)
+14:01:50 INFO    experiment: [yago3_39k] Simple_Class_03 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.890 AP 0.978 | axiom F1 0.842 (0.0s)
+14:01:50 INFO    experiment: [yago3_39k] Simple_Class_03 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.899 AP 0.979 | axiom F1 0.847 (0.0s)
+14:01:50 INFO    experiment: [yago3_39k] Simple_Class_03 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.895 AP 0.977 | axiom F1 0.848 (0.0s)
+14:01:55 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_VB   fold 1/5 | fit     4.2s | prob F1 0.931 AP 0.987 | axiom F1 0.869 (0.1s)
+14:01:59 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_VB   fold 2/5 | fit     4.5s | prob F1 0.934 AP 0.988 | axiom F1 0.876 (0.1s)
+14:02:04 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_VB   fold 3/5 | fit     4.7s | prob F1 0.929 AP 0.988 | axiom F1 0.864 (0.1s)
+14:02:09 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_VB   fold 4/5 | fit     4.8s | prob F1 0.932 AP 0.988 | axiom F1 0.870 (0.1s)
+14:02:15 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_VB   fold 5/5 | fit     5.9s | prob F1 0.928 AP 0.986 | axiom F1 0.873 (0.1s)
+14:02:17 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_EM   fold 1/5 | fit     2.2s | prob F1 0.955 AP 0.990 | axiom F1 0.858 (0.1s)
+14:02:19 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_EM   fold 2/5 | fit     1.7s | prob F1 0.940 AP 0.988 | axiom F1 0.864 (0.1s)
+14:02:22 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_EM   fold 3/5 | fit     2.2s | prob F1 0.937 AP 0.989 | axiom F1 0.854 (0.1s)
+14:02:24 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_EM   fold 4/5 | fit     1.8s | prob F1 0.941 AP 0.989 | axiom F1 0.861 (0.1s)
+14:02:26 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_EM   fold 5/5 | fit     2.0s | prob F1 0.948 AP 0.989 | axiom F1 0.861 (0.1s)
+14:02:27 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_GD   fold 1/5 | fit     1.0s | prob F1 0.840 AP 0.958 | axiom F1 0.891 (0.1s)
+14:02:28 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_GD   fold 2/5 | fit     1.1s | prob F1 0.821 AP 0.967 | axiom F1 0.876 (0.1s)
+14:02:29 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_GD   fold 3/5 | fit     1.0s | prob F1 0.947 AP 0.988 | axiom F1 0.880 (0.1s)
+14:02:30 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_GD   fold 4/5 | fit     1.2s | prob F1 0.814 AP 0.975 | axiom F1 0.861 (0.0s)
+14:02:31 INFO    experiment: [yago3_39k] Simple_Class_03 | HB_GD   fold 5/5 | fit     0.9s | prob F1 0.883 AP 0.973 | axiom F1 0.861 (0.1s)
+14:02:32 INFO    experiment: [yago3_39k] Simple_Class_03 | Tree    fold 1/5 | fit     0.1s | prob F1 0.942 AP 0.961
+14:02:32 INFO    experiment: [yago3_39k] Simple_Class_03 | Tree    fold 2/5 | fit     0.1s | prob F1 0.945 AP 0.961
+14:02:32 INFO    experiment: [yago3_39k] Simple_Class_03 | Tree    fold 3/5 | fit     0.1s | prob F1 0.944 AP 0.962
+14:02:32 INFO    experiment: [yago3_39k] Simple_Class_03 | Tree    fold 4/5 | fit     0.1s | prob F1 0.951 AP 0.966
+14:02:32 INFO    experiment: [yago3_39k] Simple_Class_03 | Tree    fold 5/5 | fit     0.1s | prob F1 0.946 AP 0.962
+14:02:43 INFO    experiment: [yago3_39k] Simple_Class_03 | LogReg  fold 1/5 | fit    10.6s | prob F1 0.957 AP 0.992
+14:02:53 INFO    experiment: [yago3_39k] Simple_Class_03 | LogReg  fold 2/5 | fit    10.5s | prob F1 0.960 AP 0.991
+14:03:04 INFO    experiment: [yago3_39k] Simple_Class_03 | LogReg  fold 3/5 | fit    10.5s | prob F1 0.960 AP 0.992
+14:03:14 INFO    experiment: [yago3_39k] Simple_Class_03 | LogReg  fold 4/5 | fit    10.5s | prob F1 0.962 AP 0.992
+14:03:24 INFO    experiment: [yago3_39k] Simple_Class_03 | LogReg  fold 5/5 | fit    10.4s | prob F1 0.959 AP 0.993
+14:03:33 INFO    experiment: [yago3_39k] Simple_Class_03 | HLogReg fold 1/5 | fit     8.4s | prob F1 0.869 AP 0.930
+14:03:39 INFO    experiment: [yago3_39k] Simple_Class_03 | HLogReg fold 2/5 | fit     6.2s | prob F1 0.838 AP 0.926
+14:03:45 INFO    experiment: [yago3_39k] Simple_Class_03 | HLogReg fold 3/5 | fit     5.6s | prob F1 0.872 AP 0.939
+14:03:52 INFO    experiment: [yago3_39k] Simple_Class_03 | HLogReg fold 4/5 | fit     7.6s | prob F1 0.873 AP 0.941
+14:03:59 INFO    experiment: [yago3_39k] Simple_Class_03 | HLogReg fold 5/5 | fit     6.1s | prob F1 0.840 AP 0.933
+14:03:59 INFO    experiment: [yago3_39k] Simple_Class_03: finished in 129s
+14:03:59 INFO    train_evaluate: [yago3_39k] Simple_Class_03 saved -- 3/20 targets done, 6 min elapsed, ~35 min left
+14:03:59 INFO    experiment: [yago3_39k] Simple_Class_04: started (37711 individuals, 256 features, 3246 positives)
+14:03:59 INFO    experiment: [yago3_39k] Simple_Class_04 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.386 AP 0.888 | axiom F1 0.749 (0.0s)
+14:03:59 INFO    experiment: [yago3_39k] Simple_Class_04 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.394 AP 0.887 | axiom F1 0.738 (0.0s)
+14:03:59 INFO    experiment: [yago3_39k] Simple_Class_04 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.380 AP 0.884 | axiom F1 0.759 (0.0s)
+14:03:59 INFO    experiment: [yago3_39k] Simple_Class_04 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.396 AP 0.892 | axiom F1 0.771 (0.0s)
+14:03:59 INFO    experiment: [yago3_39k] Simple_Class_04 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.390 AP 0.869 | axiom F1 0.718 (0.0s)
+14:04:04 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_VB   fold 1/5 | fit     4.8s | prob F1 0.778 AP 0.895 | axiom F1 0.806 (0.1s)
+14:04:10 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_VB   fold 2/5 | fit     5.7s | prob F1 0.809 AP 0.903 | axiom F1 0.799 (0.1s)
+14:04:15 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_VB   fold 3/5 | fit     4.9s | prob F1 0.800 AP 0.897 | axiom F1 0.808 (0.1s)
+14:04:20 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_VB   fold 4/5 | fit     5.3s | prob F1 0.863 AP 0.920 | axiom F1 0.828 (0.1s)
+14:04:26 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_VB   fold 5/5 | fit     5.0s | prob F1 0.765 AP 0.871 | axiom F1 0.782 (0.1s)
+14:04:29 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_EM   fold 1/5 | fit     3.1s | prob F1 0.839 AP 0.905 | axiom F1 0.806 (0.1s)
+14:04:32 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_EM   fold 2/5 | fit     2.4s | prob F1 0.783 AP 0.900 | axiom F1 0.799 (0.1s)
+14:04:33 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_EM   fold 3/5 | fit     1.4s | prob F1 0.779 AP 0.894 | axiom F1 0.808 (0.1s)
+14:04:35 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_EM   fold 4/5 | fit     1.5s | prob F1 0.788 AP 0.903 | axiom F1 0.828 (0.1s)
+14:04:37 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_EM   fold 5/5 | fit     1.9s | prob F1 0.821 AP 0.889 | axiom F1 0.782 (0.1s)
+14:04:38 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_GD   fold 1/5 | fit     1.1s | prob F1 0.614 AP 0.757 | axiom F1 0.749 (0.1s)
+14:04:39 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_GD   fold 2/5 | fit     1.1s | prob F1 0.596 AP 0.781 | axiom F1 0.738 (0.0s)
+14:04:40 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_GD   fold 3/5 | fit     0.9s | prob F1 0.615 AP 0.746 | axiom F1 0.759 (0.1s)
+14:04:41 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_GD   fold 4/5 | fit     0.9s | prob F1 0.593 AP 0.776 | axiom F1 0.771 (0.0s)
+14:04:42 INFO    experiment: [yago3_39k] Simple_Class_04 | HB_GD   fold 5/5 | fit     1.1s | prob F1 0.589 AP 0.761 | axiom F1 0.718 (0.0s)
+14:04:43 INFO    experiment: [yago3_39k] Simple_Class_04 | Tree    fold 1/5 | fit     0.1s | prob F1 0.868 AP 0.824
+14:04:43 INFO    experiment: [yago3_39k] Simple_Class_04 | Tree    fold 2/5 | fit     0.1s | prob F1 0.856 AP 0.815
+14:04:43 INFO    experiment: [yago3_39k] Simple_Class_04 | Tree    fold 3/5 | fit     0.1s | prob F1 0.868 AP 0.820
+14:04:43 INFO    experiment: [yago3_39k] Simple_Class_04 | Tree    fold 4/5 | fit     0.1s | prob F1 0.874 AP 0.833
+14:04:43 INFO    experiment: [yago3_39k] Simple_Class_04 | Tree    fold 5/5 | fit     0.1s | prob F1 0.834 AP 0.793
+14:04:54 INFO    experiment: [yago3_39k] Simple_Class_04 | LogReg  fold 1/5 | fit    10.6s | prob F1 0.908 AP 0.933
+14:05:04 INFO    experiment: [yago3_39k] Simple_Class_04 | LogReg  fold 2/5 | fit    10.6s | prob F1 0.903 AP 0.932
+14:05:15 INFO    experiment: [yago3_39k] Simple_Class_04 | LogReg  fold 3/5 | fit    10.5s | prob F1 0.899 AP 0.924
+14:05:25 INFO    experiment: [yago3_39k] Simple_Class_04 | LogReg  fold 4/5 | fit    10.5s | prob F1 0.908 AP 0.933
+14:05:36 INFO    experiment: [yago3_39k] Simple_Class_04 | LogReg  fold 5/5 | fit    10.4s | prob F1 0.880 AP 0.912
+14:05:43 INFO    experiment: [yago3_39k] Simple_Class_04 | HLogReg fold 1/5 | fit     6.8s | prob F1 0.000 AP 0.345
+14:05:49 INFO    experiment: [yago3_39k] Simple_Class_04 | HLogReg fold 2/5 | fit     6.8s | prob F1 0.000 AP 0.276
+14:05:56 INFO    experiment: [yago3_39k] Simple_Class_04 | HLogReg fold 3/5 | fit     6.8s | prob F1 0.000 AP 0.281
+14:06:02 INFO    experiment: [yago3_39k] Simple_Class_04 | HLogReg fold 4/5 | fit     5.7s | prob F1 0.000 AP 0.273
+14:06:09 INFO    experiment: [yago3_39k] Simple_Class_04 | HLogReg fold 5/5 | fit     6.6s | prob F1 0.000 AP 0.426
+14:06:09 INFO    experiment: [yago3_39k] Simple_Class_04: finished in 130s
+14:06:09 INFO    train_evaluate: [yago3_39k] Simple_Class_04 saved -- 4/20 targets done, 8 min elapsed, ~33 min left
+14:06:09 INFO    experiment: [yago3_39k] Simple_Class_05: started (37711 individuals, 256 features, 10937 positives)
+14:06:09 INFO    experiment: [yago3_39k] Simple_Class_05 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.857 AP 0.939 | axiom F1 0.840 (0.0s)
+14:06:09 INFO    experiment: [yago3_39k] Simple_Class_05 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.857 AP 0.943 | axiom F1 0.851 (0.0s)
+14:06:09 INFO    experiment: [yago3_39k] Simple_Class_05 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.854 AP 0.939 | axiom F1 0.852 (0.0s)
+14:06:09 INFO    experiment: [yago3_39k] Simple_Class_05 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.850 AP 0.939 | axiom F1 0.845 (0.0s)
+14:06:09 INFO    experiment: [yago3_39k] Simple_Class_05 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.851 AP 0.939 | axiom F1 0.828 (0.0s)
+14:06:13 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_VB   fold 1/5 | fit     3.8s | prob F1 0.910 AP 0.971 | axiom F1 0.840 (0.1s)
+14:06:17 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_VB   fold 2/5 | fit     4.0s | prob F1 0.921 AP 0.977 | axiom F1 0.851 (0.1s)
+14:06:21 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_VB   fold 3/5 | fit     4.0s | prob F1 0.919 AP 0.973 | axiom F1 0.852 (0.1s)
+14:06:26 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_VB   fold 4/5 | fit     4.9s | prob F1 0.913 AP 0.973 | axiom F1 0.845 (0.1s)
+14:06:30 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_VB   fold 5/5 | fit     4.0s | prob F1 0.914 AP 0.970 | axiom F1 0.845 (0.1s)
+14:06:33 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_EM   fold 1/5 | fit     2.3s | prob F1 0.876 AP 0.959 | axiom F1 0.840 (0.1s)
+14:06:35 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_EM   fold 2/5 | fit     1.5s | prob F1 0.891 AP 0.965 | axiom F1 0.851 (0.1s)
+14:06:36 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_EM   fold 3/5 | fit     1.6s | prob F1 0.883 AP 0.961 | axiom F1 0.852 (0.1s)
+14:06:38 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_EM   fold 4/5 | fit     1.3s | prob F1 0.881 AP 0.960 | axiom F1 0.845 (0.1s)
+14:06:40 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_EM   fold 5/5 | fit     2.0s | prob F1 0.881 AP 0.958 | axiom F1 0.845 (0.1s)
+14:06:41 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_GD   fold 1/5 | fit     0.9s | prob F1 0.863 AP 0.953 | axiom F1 0.840 (0.1s)
+14:06:42 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_GD   fold 2/5 | fit     1.2s | prob F1 0.867 AP 0.958 | axiom F1 0.851 (0.1s)
+14:06:44 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_GD   fold 3/5 | fit     1.1s | prob F1 0.799 AP 0.915 | axiom F1 0.860 (0.1s)
+14:06:45 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_GD   fold 4/5 | fit     0.8s | prob F1 0.799 AP 0.917 | axiom F1 0.857 (0.1s)
+14:06:45 INFO    experiment: [yago3_39k] Simple_Class_05 | HB_GD   fold 5/5 | fit     0.8s | prob F1 0.870 AP 0.955 | axiom F1 0.845 (0.1s)
+14:06:46 INFO    experiment: [yago3_39k] Simple_Class_05 | Tree    fold 1/5 | fit     0.1s | prob F1 0.859 AP 0.887
+14:06:46 INFO    experiment: [yago3_39k] Simple_Class_05 | Tree    fold 2/5 | fit     0.1s | prob F1 0.868 AP 0.895
+14:06:46 INFO    experiment: [yago3_39k] Simple_Class_05 | Tree    fold 3/5 | fit     0.1s | prob F1 0.863 AP 0.892
+14:06:46 INFO    experiment: [yago3_39k] Simple_Class_05 | Tree    fold 4/5 | fit     0.1s | prob F1 0.862 AP 0.890
+14:06:46 INFO    experiment: [yago3_39k] Simple_Class_05 | Tree    fold 5/5 | fit     0.1s | prob F1 0.860 AP 0.888
+14:06:57 INFO    experiment: [yago3_39k] Simple_Class_05 | LogReg  fold 1/5 | fit    10.6s | prob F1 0.934 AP 0.983
+14:07:07 INFO    experiment: [yago3_39k] Simple_Class_05 | LogReg  fold 2/5 | fit    10.6s | prob F1 0.944 AP 0.987
+14:07:18 INFO    experiment: [yago3_39k] Simple_Class_05 | LogReg  fold 3/5 | fit    10.5s | prob F1 0.934 AP 0.983
+14:07:28 INFO    experiment: [yago3_39k] Simple_Class_05 | LogReg  fold 4/5 | fit    10.6s | prob F1 0.936 AP 0.984
+14:07:39 INFO    experiment: [yago3_39k] Simple_Class_05 | LogReg  fold 5/5 | fit    10.6s | prob F1 0.938 AP 0.984
+14:07:46 INFO    experiment: [yago3_39k] Simple_Class_05 | HLogReg fold 1/5 | fit     6.7s | prob F1 0.810 AP 0.792
+14:07:52 INFO    experiment: [yago3_39k] Simple_Class_05 | HLogReg fold 2/5 | fit     6.4s | prob F1 0.810 AP 0.791
+14:07:59 INFO    experiment: [yago3_39k] Simple_Class_05 | HLogReg fold 3/5 | fit     6.7s | prob F1 0.810 AP 0.777
+14:08:07 INFO    experiment: [yago3_39k] Simple_Class_05 | HLogReg fold 4/5 | fit     7.6s | prob F1 0.808 AP 0.789
+14:08:14 INFO    experiment: [yago3_39k] Simple_Class_05 | HLogReg fold 5/5 | fit     7.6s | prob F1 0.808 AP 0.780
+14:08:14 INFO    experiment: [yago3_39k] Simple_Class_05: finished in 126s
+14:08:14 INFO    train_evaluate: [yago3_39k] Simple_Class_05 saved -- 5/20 targets done, 10 min elapsed, ~31 min left
+14:08:14 INFO    experiment: [yago3_39k] Simple_Class_06: started (37711 individuals, 256 features, 18261 positives)
+14:08:14 INFO    experiment: [yago3_39k] Simple_Class_06 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.937 AP 0.972 | axiom F1 0.902 (0.0s)
+14:08:15 INFO    experiment: [yago3_39k] Simple_Class_06 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.931 AP 0.968 | axiom F1 0.898 (0.0s)
+14:08:15 INFO    experiment: [yago3_39k] Simple_Class_06 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.938 AP 0.974 | axiom F1 0.911 (0.0s)
+14:08:15 INFO    experiment: [yago3_39k] Simple_Class_06 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.935 AP 0.966 | axiom F1 0.902 (0.0s)
+14:08:15 INFO    experiment: [yago3_39k] Simple_Class_06 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.937 AP 0.967 | axiom F1 0.900 (0.0s)
+14:08:19 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_VB   fold 1/5 | fit     4.2s | prob F1 0.945 AP 0.980 | axiom F1 0.938 (0.1s)
+14:08:24 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_VB   fold 2/5 | fit     4.5s | prob F1 0.944 AP 0.980 | axiom F1 0.935 (0.1s)
+14:08:29 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_VB   fold 3/5 | fit     4.6s | prob F1 0.945 AP 0.982 | axiom F1 0.938 (0.1s)
+14:08:33 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_VB   fold 4/5 | fit     4.2s | prob F1 0.944 AP 0.977 | axiom F1 0.935 (0.1s)
+14:08:37 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_VB   fold 5/5 | fit     4.2s | prob F1 0.947 AP 0.981 | axiom F1 0.936 (0.1s)
+14:08:39 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_EM   fold 1/5 | fit     1.7s | prob F1 0.947 AP 0.988 | axiom F1 0.938 (0.1s)
+14:08:41 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_EM   fold 2/5 | fit     2.0s | prob F1 0.947 AP 0.986 | axiom F1 0.935 (0.1s)
+14:08:43 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_EM   fold 3/5 | fit     1.9s | prob F1 0.945 AP 0.987 | axiom F1 0.938 (0.1s)
+14:08:46 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_EM   fold 4/5 | fit     2.2s | prob F1 0.947 AP 0.987 | axiom F1 0.935 (0.1s)
+14:08:48 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_EM   fold 5/5 | fit     1.9s | prob F1 0.950 AP 0.988 | axiom F1 0.936 (0.1s)
+14:08:49 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_GD   fold 1/5 | fit     1.0s | prob F1 0.933 AP 0.982 | axiom F1 0.901 (0.0s)
+14:08:50 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_GD   fold 2/5 | fit     0.9s | prob F1 0.912 AP 0.961 | axiom F1 0.935 (0.1s)
+14:08:51 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_GD   fold 3/5 | fit     0.8s | prob F1 0.927 AP 0.963 | axiom F1 0.911 (0.0s)
+14:08:52 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_GD   fold 4/5 | fit     0.9s | prob F1 0.931 AP 0.982 | axiom F1 0.902 (0.0s)
+14:08:53 INFO    experiment: [yago3_39k] Simple_Class_06 | HB_GD   fold 5/5 | fit     1.0s | prob F1 0.924 AP 0.982 | axiom F1 0.900 (0.1s)
+14:08:53 INFO    experiment: [yago3_39k] Simple_Class_06 | Tree    fold 1/5 | fit     0.1s | prob F1 0.945 AP 0.971
+14:08:53 INFO    experiment: [yago3_39k] Simple_Class_06 | Tree    fold 2/5 | fit     0.1s | prob F1 0.941 AP 0.969
+14:08:53 INFO    experiment: [yago3_39k] Simple_Class_06 | Tree    fold 3/5 | fit     0.1s | prob F1 0.945 AP 0.971
+14:08:53 INFO    experiment: [yago3_39k] Simple_Class_06 | Tree    fold 4/5 | fit     0.1s | prob F1 0.942 AP 0.970
+14:08:54 INFO    experiment: [yago3_39k] Simple_Class_06 | Tree    fold 5/5 | fit     0.1s | prob F1 0.944 AP 0.972
+14:09:03 INFO    experiment: [yago3_39k] Simple_Class_06 | LogReg  fold 1/5 | fit     9.8s | prob F1 0.964 AP 0.993
+14:09:13 INFO    experiment: [yago3_39k] Simple_Class_06 | LogReg  fold 2/5 | fit     9.3s | prob F1 0.963 AP 0.992
+14:09:21 INFO    experiment: [yago3_39k] Simple_Class_06 | LogReg  fold 3/5 | fit     8.7s | prob F1 0.963 AP 0.993
+14:09:31 INFO    experiment: [yago3_39k] Simple_Class_06 | LogReg  fold 4/5 | fit     9.4s | prob F1 0.967 AP 0.993
+14:09:40 INFO    experiment: [yago3_39k] Simple_Class_06 | LogReg  fold 5/5 | fit     9.2s | prob F1 0.964 AP 0.993
+14:09:47 INFO    experiment: [yago3_39k] Simple_Class_06 | HLogReg fold 1/5 | fit     6.7s | prob F1 0.903 AP 0.949
+14:09:54 INFO    experiment: [yago3_39k] Simple_Class_06 | HLogReg fold 2/5 | fit     7.6s | prob F1 0.899 AP 0.929
+14:10:01 INFO    experiment: [yago3_39k] Simple_Class_06 | HLogReg fold 3/5 | fit     6.4s | prob F1 0.910 AP 0.958
+14:10:07 INFO    experiment: [yago3_39k] Simple_Class_06 | HLogReg fold 4/5 | fit     6.4s | prob F1 0.903 AP 0.946
+14:10:15 INFO    experiment: [yago3_39k] Simple_Class_06 | HLogReg fold 5/5 | fit     7.2s | prob F1 0.900 AP 0.941
+14:10:15 INFO    experiment: [yago3_39k] Simple_Class_06: finished in 120s
+14:10:15 INFO    train_evaluate: [yago3_39k] Simple_Class_06 saved -- 6/20 targets done, 12 min elapsed, ~29 min left
+14:10:15 INFO    experiment: [yago3_39k] Simple_Class_07: started (37711 individuals, 256 features, 4437 positives)
+14:10:15 INFO    experiment: [yago3_39k] Simple_Class_07 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.407 AP 0.916 | axiom F1 0.592 (0.0s)
+14:10:15 INFO    experiment: [yago3_39k] Simple_Class_07 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.412 AP 0.918 | axiom F1 0.601 (0.0s)
+14:10:15 INFO    experiment: [yago3_39k] Simple_Class_07 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.410 AP 0.934 | axiom F1 0.613 (0.0s)
+14:10:15 INFO    experiment: [yago3_39k] Simple_Class_07 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.408 AP 0.927 | axiom F1 0.591 (0.0s)
+14:10:15 INFO    experiment: [yago3_39k] Simple_Class_07 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.408 AP 0.928 | axiom F1 0.610 (0.0s)
+14:10:19 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_VB   fold 1/5 | fit     3.8s | prob F1 0.824 AP 0.913 | axiom F1 0.548 (0.1s)
+14:10:24 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_VB   fold 2/5 | fit     4.5s | prob F1 0.817 AP 0.922 | axiom F1 0.579 (0.1s)
+14:10:28 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_VB   fold 3/5 | fit     4.3s | prob F1 0.869 AP 0.940 | axiom F1 0.586 (0.1s)
+14:10:33 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_VB   fold 4/5 | fit     5.1s | prob F1 0.882 AP 0.937 | axiom F1 0.619 (0.1s)
+14:10:37 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_VB   fold 5/5 | fit     3.7s | prob F1 0.846 AP 0.928 | axiom F1 0.514 (0.1s)
+14:10:38 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_EM   fold 1/5 | fit     1.1s | prob F1 0.819 AP 0.923 | axiom F1 0.485 (0.1s)
+14:10:40 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_EM   fold 2/5 | fit     0.9s | prob F1 0.840 AP 0.927 | axiom F1 0.513 (0.1s)
+14:10:42 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_EM   fold 3/5 | fit     2.4s | prob F1 0.863 AP 0.945 | axiom F1 0.513 (0.1s)
+14:10:43 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_EM   fold 4/5 | fit     1.2s | prob F1 0.857 AP 0.942 | axiom F1 0.507 (0.1s)
+14:10:45 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_EM   fold 5/5 | fit     1.3s | prob F1 0.847 AP 0.935 | axiom F1 0.514 (0.1s)
+14:10:46 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_GD   fold 1/5 | fit     1.0s | prob F1 0.634 AP 0.847 | axiom F1 0.535 (0.1s)
+14:10:47 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_GD   fold 2/5 | fit     0.9s | prob F1 0.620 AP 0.830 | axiom F1 0.547 (0.1s)
+14:10:48 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_GD   fold 3/5 | fit     0.9s | prob F1 0.656 AP 0.798 | axiom F1 0.553 (0.1s)
+14:10:49 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_GD   fold 4/5 | fit     1.1s | prob F1 0.679 AP 0.844 | axiom F1 0.625 (0.1s)
+14:10:50 INFO    experiment: [yago3_39k] Simple_Class_07 | HB_GD   fold 5/5 | fit     1.0s | prob F1 0.651 AP 0.838 | axiom F1 0.543 (0.1s)
+14:10:50 INFO    experiment: [yago3_39k] Simple_Class_07 | Tree    fold 1/5 | fit     0.1s | prob F1 0.856 AP 0.809
+14:10:50 INFO    experiment: [yago3_39k] Simple_Class_07 | Tree    fold 2/5 | fit     0.1s | prob F1 0.884 AP 0.858
+14:10:51 INFO    experiment: [yago3_39k] Simple_Class_07 | Tree    fold 3/5 | fit     0.1s | prob F1 0.890 AP 0.874
+14:10:51 INFO    experiment: [yago3_39k] Simple_Class_07 | Tree    fold 4/5 | fit     0.1s | prob F1 0.861 AP 0.815
+14:10:51 INFO    experiment: [yago3_39k] Simple_Class_07 | Tree    fold 5/5 | fit     0.1s | prob F1 0.862 AP 0.816
+14:11:01 INFO    experiment: [yago3_39k] Simple_Class_07 | LogReg  fold 1/5 | fit    10.5s | prob F1 0.902 AP 0.945
+14:11:12 INFO    experiment: [yago3_39k] Simple_Class_07 | LogReg  fold 2/5 | fit    10.6s | prob F1 0.904 AP 0.936
+14:11:23 INFO    experiment: [yago3_39k] Simple_Class_07 | LogReg  fold 3/5 | fit    10.6s | prob F1 0.918 AP 0.953
+14:11:33 INFO    experiment: [yago3_39k] Simple_Class_07 | LogReg  fold 4/5 | fit    10.5s | prob F1 0.919 AP 0.950
+14:11:44 INFO    experiment: [yago3_39k] Simple_Class_07 | LogReg  fold 5/5 | fit    11.2s | prob F1 0.913 AP 0.947
+14:11:53 INFO    experiment: [yago3_39k] Simple_Class_07 | HLogReg fold 1/5 | fit     8.3s | prob F1 0.579 AP 0.691
+14:12:00 INFO    experiment: [yago3_39k] Simple_Class_07 | HLogReg fold 2/5 | fit     7.7s | prob F1 0.577 AP 0.720
+14:12:07 INFO    experiment: [yago3_39k] Simple_Class_07 | HLogReg fold 3/5 | fit     7.0s | prob F1 0.605 AP 0.757
+14:12:14 INFO    experiment: [yago3_39k] Simple_Class_07 | HLogReg fold 4/5 | fit     6.7s | prob F1 0.583 AP 0.691
+14:12:21 INFO    experiment: [yago3_39k] Simple_Class_07 | HLogReg fold 5/5 | fit     6.6s | prob F1 0.617 AP 0.711
+14:12:21 INFO    experiment: [yago3_39k] Simple_Class_07: finished in 126s
+14:12:21 INFO    train_evaluate: [yago3_39k] Simple_Class_07 saved -- 7/20 targets done, 14 min elapsed, ~27 min left
+14:12:21 INFO    experiment: [yago3_39k] Simple_Class_08: started (37711 individuals, 256 features, 8796 positives)
+14:12:21 INFO    experiment: [yago3_39k] Simple_Class_08 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.974 AP 0.995 | axiom F1 0.879 (0.0s)
+14:12:21 INFO    experiment: [yago3_39k] Simple_Class_08 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.969 AP 0.993 | axiom F1 0.876 (0.0s)
+14:12:21 INFO    experiment: [yago3_39k] Simple_Class_08 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.968 AP 0.993 | axiom F1 0.867 (0.0s)
+14:12:21 INFO    experiment: [yago3_39k] Simple_Class_08 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.969 AP 0.994 | axiom F1 0.874 (0.0s)
+14:12:21 INFO    experiment: [yago3_39k] Simple_Class_08 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.970 AP 0.994 | axiom F1 0.876 (0.0s)
+14:12:25 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_VB   fold 1/5 | fit     4.0s | prob F1 0.961 AP 0.993 | axiom F1 0.933 (0.1s)
+14:12:30 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_VB   fold 2/5 | fit     4.4s | prob F1 0.949 AP 0.992 | axiom F1 0.939 (0.1s)
+14:12:34 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_VB   fold 3/5 | fit     4.3s | prob F1 0.953 AP 0.993 | axiom F1 0.935 (0.1s)
+14:12:39 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_VB   fold 4/5 | fit     4.3s | prob F1 0.948 AP 0.991 | axiom F1 0.919 (0.1s)
+14:12:44 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_VB   fold 5/5 | fit     5.2s | prob F1 0.962 AP 0.994 | axiom F1 0.938 (0.1s)
+14:12:46 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_EM   fold 1/5 | fit     1.6s | prob F1 0.913 AP 0.987 | axiom F1 0.927 (0.1s)
+14:12:48 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_EM   fold 2/5 | fit     1.9s | prob F1 0.909 AP 0.986 | axiom F1 0.933 (0.1s)
+14:12:50 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_EM   fold 3/5 | fit     2.2s | prob F1 0.911 AP 0.987 | axiom F1 0.927 (0.1s)
+14:12:53 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_EM   fold 4/5 | fit     2.5s | prob F1 0.915 AP 0.986 | axiom F1 0.911 (0.1s)
+14:12:56 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_EM   fold 5/5 | fit     2.5s | prob F1 0.916 AP 0.989 | axiom F1 0.931 (0.1s)
+14:12:57 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_GD   fold 1/5 | fit     1.1s | prob F1 0.964 AP 0.993 | axiom F1 0.927 (0.0s)
+14:12:58 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_GD   fold 2/5 | fit     0.9s | prob F1 0.956 AP 0.992 | axiom F1 0.933 (0.0s)
+14:12:59 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_GD   fold 3/5 | fit     1.2s | prob F1 0.943 AP 0.991 | axiom F1 0.927 (0.0s)
+14:13:00 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_GD   fold 4/5 | fit     1.1s | prob F1 0.939 AP 0.990 | axiom F1 0.887 (0.0s)
+14:13:01 INFO    experiment: [yago3_39k] Simple_Class_08 | HB_GD   fold 5/5 | fit     1.0s | prob F1 0.951 AP 0.994 | axiom F1 0.931 (0.0s)
+14:13:01 INFO    experiment: [yago3_39k] Simple_Class_08 | Tree    fold 1/5 | fit     0.1s | prob F1 0.956 AP 0.968
+14:13:02 INFO    experiment: [yago3_39k] Simple_Class_08 | Tree    fold 2/5 | fit     0.1s | prob F1 0.957 AP 0.967
+14:13:02 INFO    experiment: [yago3_39k] Simple_Class_08 | Tree    fold 3/5 | fit     0.1s | prob F1 0.951 AP 0.960
+14:13:02 INFO    experiment: [yago3_39k] Simple_Class_08 | Tree    fold 4/5 | fit     0.1s | prob F1 0.942 AP 0.956
+14:13:02 INFO    experiment: [yago3_39k] Simple_Class_08 | Tree    fold 5/5 | fit     0.1s | prob F1 0.956 AP 0.968
+14:13:12 INFO    experiment: [yago3_39k] Simple_Class_08 | LogReg  fold 1/5 | fit    10.3s | prob F1 0.981 AP 0.997
+14:13:22 INFO    experiment: [yago3_39k] Simple_Class_08 | LogReg  fold 2/5 | fit    10.3s | prob F1 0.978 AP 0.995
+14:13:33 INFO    experiment: [yago3_39k] Simple_Class_08 | LogReg  fold 3/5 | fit    10.4s | prob F1 0.980 AP 0.996
+14:13:43 INFO    experiment: [yago3_39k] Simple_Class_08 | LogReg  fold 4/5 | fit    10.3s | prob F1 0.976 AP 0.995
+14:13:54 INFO    experiment: [yago3_39k] Simple_Class_08 | LogReg  fold 5/5 | fit    10.4s | prob F1 0.983 AP 0.996
+14:14:01 INFO    experiment: [yago3_39k] Simple_Class_08 | HLogReg fold 1/5 | fit     7.7s | prob F1 0.878 AP 0.935
+14:14:07 INFO    experiment: [yago3_39k] Simple_Class_08 | HLogReg fold 2/5 | fit     5.8s | prob F1 0.873 AP 0.923
+14:14:16 INFO    experiment: [yago3_39k] Simple_Class_08 | HLogReg fold 3/5 | fit     8.2s | prob F1 0.860 AP 0.916
+14:14:22 INFO    experiment: [yago3_39k] Simple_Class_08 | HLogReg fold 4/5 | fit     6.4s | prob F1 0.871 AP 0.913
+14:14:29 INFO    experiment: [yago3_39k] Simple_Class_08 | HLogReg fold 5/5 | fit     6.4s | prob F1 0.868 AP 0.935
+14:14:29 INFO    experiment: [yago3_39k] Simple_Class_08: finished in 128s
+14:14:29 INFO    train_evaluate: [yago3_39k] Simple_Class_08 saved -- 8/20 targets done, 17 min elapsed, ~25 min left
+14:14:29 INFO    experiment: [yago3_39k] Simple_Class_09: started (37711 individuals, 256 features, 14831 positives)
+14:14:29 INFO    experiment: [yago3_39k] Simple_Class_09 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.930 AP 0.998 | axiom F1 0.895 (0.0s)
+14:14:29 INFO    experiment: [yago3_39k] Simple_Class_09 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.929 AP 0.997 | axiom F1 0.895 (0.0s)
+14:14:29 INFO    experiment: [yago3_39k] Simple_Class_09 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.932 AP 0.998 | axiom F1 0.892 (0.0s)
+14:14:29 INFO    experiment: [yago3_39k] Simple_Class_09 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.929 AP 0.998 | axiom F1 0.895 (0.0s)
+14:14:29 INFO    experiment: [yago3_39k] Simple_Class_09 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.929 AP 0.997 | axiom F1 0.890 (0.0s)
+14:14:34 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_VB   fold 1/5 | fit     4.5s | prob F1 0.986 AP 0.999 | axiom F1 0.981 (0.1s)
+14:14:39 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_VB   fold 2/5 | fit     4.9s | prob F1 0.984 AP 0.999 | axiom F1 0.976 (0.1s)
+14:14:44 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_VB   fold 3/5 | fit     5.2s | prob F1 0.986 AP 0.999 | axiom F1 0.972 (0.1s)
+14:14:49 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_VB   fold 4/5 | fit     4.5s | prob F1 0.985 AP 0.999 | axiom F1 0.982 (0.1s)
+14:14:54 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_VB   fold 5/5 | fit     5.3s | prob F1 0.985 AP 0.999 | axiom F1 0.980 (0.1s)
+14:14:57 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_EM   fold 1/5 | fit     2.6s | prob F1 0.987 AP 0.999 | axiom F1 0.976 (0.1s)
+14:15:00 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_EM   fold 2/5 | fit     2.9s | prob F1 0.984 AP 0.999 | axiom F1 0.976 (0.1s)
+14:15:03 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_EM   fold 3/5 | fit     3.2s | prob F1 0.987 AP 0.999 | axiom F1 0.972 (0.1s)
+14:15:05 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_EM   fold 4/5 | fit     2.0s | prob F1 0.987 AP 0.999 | axiom F1 0.982 (0.1s)
+14:15:08 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_EM   fold 5/5 | fit     2.6s | prob F1 0.985 AP 0.999 | axiom F1 0.980 (0.1s)
+14:15:09 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_GD   fold 1/5 | fit     1.1s | prob F1 0.925 AP 0.995 | axiom F1 0.944 (0.0s)
+14:15:10 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_GD   fold 2/5 | fit     0.9s | prob F1 0.931 AP 0.996 | axiom F1 0.945 (0.1s)
+14:15:11 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_GD   fold 3/5 | fit     1.1s | prob F1 0.985 AP 0.999 | axiom F1 0.937 (0.0s)
+14:15:12 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_GD   fold 4/5 | fit     0.9s | prob F1 0.984 AP 0.999 | axiom F1 0.941 (0.1s)
+14:15:14 INFO    experiment: [yago3_39k] Simple_Class_09 | HB_GD   fold 5/5 | fit     1.0s | prob F1 0.983 AP 0.999 | axiom F1 0.943 (0.0s)
+14:15:14 INFO    experiment: [yago3_39k] Simple_Class_09 | Tree    fold 1/5 | fit     0.1s | prob F1 0.984 AP 0.996
+14:15:14 INFO    experiment: [yago3_39k] Simple_Class_09 | Tree    fold 2/5 | fit     0.1s | prob F1 0.979 AP 0.994
+14:15:14 INFO    experiment: [yago3_39k] Simple_Class_09 | Tree    fold 3/5 | fit     0.1s | prob F1 0.981 AP 0.994
+14:15:14 INFO    experiment: [yago3_39k] Simple_Class_09 | Tree    fold 4/5 | fit     0.1s | prob F1 0.984 AP 0.996
+14:15:14 INFO    experiment: [yago3_39k] Simple_Class_09 | Tree    fold 5/5 | fit     0.1s | prob F1 0.982 AP 0.995
+14:15:25 INFO    experiment: [yago3_39k] Simple_Class_09 | LogReg  fold 1/5 | fit    10.6s | prob F1 0.986 AP 0.999
+14:15:35 INFO    experiment: [yago3_39k] Simple_Class_09 | LogReg  fold 2/5 | fit    10.7s | prob F1 0.985 AP 0.999
+14:15:46 INFO    experiment: [yago3_39k] Simple_Class_09 | LogReg  fold 3/5 | fit    10.5s | prob F1 0.984 AP 0.999
+14:15:57 INFO    experiment: [yago3_39k] Simple_Class_09 | LogReg  fold 4/5 | fit    10.6s | prob F1 0.987 AP 0.999
+14:16:08 INFO    experiment: [yago3_39k] Simple_Class_09 | LogReg  fold 5/5 | fit    10.9s | prob F1 0.985 AP 0.999
+14:16:13 INFO    experiment: [yago3_39k] Simple_Class_09 | HLogReg fold 1/5 | fit     5.4s | prob F1 0.975 AP 0.997
+14:16:20 INFO    experiment: [yago3_39k] Simple_Class_09 | HLogReg fold 2/5 | fit     6.8s | prob F1 0.922 AP 0.977
+14:16:28 INFO    experiment: [yago3_39k] Simple_Class_09 | HLogReg fold 3/5 | fit     7.9s | prob F1 0.914 AP 0.981
+14:16:35 INFO    experiment: [yago3_39k] Simple_Class_09 | HLogReg fold 4/5 | fit     7.4s | prob F1 0.973 AP 0.996
+14:16:41 INFO    experiment: [yago3_39k] Simple_Class_09 | HLogReg fold 5/5 | fit     5.8s | prob F1 0.972 AP 0.996
+14:16:41 INFO    experiment: [yago3_39k] Simple_Class_09: finished in 133s
+14:16:41 INFO    train_evaluate: [yago3_39k] Simple_Class_09 saved -- 9/20 targets done, 19 min elapsed, ~23 min left
+14:16:41 INFO    experiment: [yago3_39k] Simple_Class_10: started (37711 individuals, 256 features, 4859 positives)
+14:16:41 INFO    experiment: [yago3_39k] Simple_Class_10 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.441 AP 0.912 | axiom F1 0.418 (0.0s)
+14:16:41 INFO    experiment: [yago3_39k] Simple_Class_10 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.435 AP 0.921 | axiom F1 0.418 (0.0s)
+14:16:41 INFO    experiment: [yago3_39k] Simple_Class_10 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.438 AP 0.912 | axiom F1 0.414 (0.0s)
+14:16:41 INFO    experiment: [yago3_39k] Simple_Class_10 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.443 AP 0.929 | axiom F1 0.425 (0.0s)
+14:16:41 INFO    experiment: [yago3_39k] Simple_Class_10 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.444 AP 0.931 | axiom F1 0.430 (0.0s)
+14:16:46 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_VB   fold 1/5 | fit     4.7s | prob F1 0.838 AP 0.925 | axiom F1 0.773 (0.1s)
+14:16:51 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_VB   fold 2/5 | fit     4.9s | prob F1 0.843 AP 0.926 | axiom F1 0.783 (0.1s)
+14:16:57 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_VB   fold 3/5 | fit     5.1s | prob F1 0.837 AP 0.920 | axiom F1 0.840 (0.1s)
+14:17:02 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_VB   fold 4/5 | fit     4.9s | prob F1 0.855 AP 0.941 | axiom F1 0.802 (0.1s)
+14:17:06 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_VB   fold 5/5 | fit     4.6s | prob F1 0.857 AP 0.940 | axiom F1 0.821 (0.1s)
+14:17:08 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_EM   fold 1/5 | fit     1.4s | prob F1 0.840 AP 0.924 | axiom F1 0.811 (0.1s)
+14:17:10 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_EM   fold 2/5 | fit     1.9s | prob F1 0.844 AP 0.925 | axiom F1 0.814 (0.1s)
+14:17:12 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_EM   fold 3/5 | fit     2.0s | prob F1 0.828 AP 0.919 | axiom F1 0.840 (0.1s)
+14:17:14 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_EM   fold 4/5 | fit     1.2s | prob F1 0.853 AP 0.941 | axiom F1 0.866 (0.1s)
+14:17:15 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_EM   fold 5/5 | fit     1.1s | prob F1 0.850 AP 0.941 | axiom F1 0.885 (0.1s)
+14:17:16 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_GD   fold 1/5 | fit     0.9s | prob F1 0.548 AP 0.816 | axiom F1 0.722 (0.1s)
+14:17:17 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_GD   fold 2/5 | fit     0.9s | prob F1 0.590 AP 0.805 | axiom F1 0.735 (0.1s)
+14:17:18 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_GD   fold 3/5 | fit     0.9s | prob F1 0.568 AP 0.812 | axiom F1 0.720 (0.1s)
+14:17:19 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_GD   fold 4/5 | fit     0.9s | prob F1 0.580 AP 0.802 | axiom F1 0.774 (0.1s)
+14:17:20 INFO    experiment: [yago3_39k] Simple_Class_10 | HB_GD   fold 5/5 | fit     0.9s | prob F1 0.525 AP 0.880 | axiom F1 0.740 (0.1s)
+14:17:20 INFO    experiment: [yago3_39k] Simple_Class_10 | Tree    fold 1/5 | fit     0.1s | prob F1 0.910 AP 0.869
+14:17:20 INFO    experiment: [yago3_39k] Simple_Class_10 | Tree    fold 2/5 | fit     0.1s | prob F1 0.917 AP 0.876
+14:17:20 INFO    experiment: [yago3_39k] Simple_Class_10 | Tree    fold 3/5 | fit     0.1s | prob F1 0.907 AP 0.867
+14:17:20 INFO    experiment: [yago3_39k] Simple_Class_10 | Tree    fold 4/5 | fit     0.1s | prob F1 0.920 AP 0.891
+14:17:20 INFO    experiment: [yago3_39k] Simple_Class_10 | Tree    fold 5/5 | fit     0.1s | prob F1 0.931 AP 0.897
+14:17:31 INFO    experiment: [yago3_39k] Simple_Class_10 | LogReg  fold 1/5 | fit    10.8s | prob F1 0.910 AP 0.934
+14:17:42 INFO    experiment: [yago3_39k] Simple_Class_10 | LogReg  fold 2/5 | fit    10.9s | prob F1 0.919 AP 0.941
+14:17:53 INFO    experiment: [yago3_39k] Simple_Class_10 | LogReg  fold 3/5 | fit    10.8s | prob F1 0.911 AP 0.934
+14:18:04 INFO    experiment: [yago3_39k] Simple_Class_10 | LogReg  fold 4/5 | fit    11.1s | prob F1 0.925 AP 0.952
+14:18:15 INFO    experiment: [yago3_39k] Simple_Class_10 | LogReg  fold 5/5 | fit    10.8s | prob F1 0.930 AP 0.949
+14:18:22 INFO    experiment: [yago3_39k] Simple_Class_10 | HLogReg fold 1/5 | fit     6.8s | prob F1 0.000 AP 0.328
+14:18:31 INFO    experiment: [yago3_39k] Simple_Class_10 | HLogReg fold 2/5 | fit     8.6s | prob F1 0.000 AP 0.288
+14:18:37 INFO    experiment: [yago3_39k] Simple_Class_10 | HLogReg fold 3/5 | fit     6.6s | prob F1 0.000 AP 0.330
+14:18:44 INFO    experiment: [yago3_39k] Simple_Class_10 | HLogReg fold 4/5 | fit     6.4s | prob F1 0.000 AP 0.311
+14:18:50 INFO    experiment: [yago3_39k] Simple_Class_10 | HLogReg fold 5/5 | fit     6.6s | prob F1 0.000 AP 0.280
+14:18:50 INFO    experiment: [yago3_39k] Simple_Class_10: finished in 129s
+14:18:50 INFO    train_evaluate: [yago3_39k] Simple_Class_10 saved -- 10/20 targets done, 21 min elapsed, ~21 min left
+14:18:50 INFO    experiment: [yago3_39k] Hard_Class_01: started (37711 individuals, 256 features, 3375 positives)
+14:18:50 INFO    experiment: [yago3_39k] Hard_Class_01 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.617 AP 0.789 | axiom F1 0.810 (0.0s)
+14:18:50 INFO    experiment: [yago3_39k] Hard_Class_01 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.610 AP 0.802 | axiom F1 0.823 (0.0s)
+14:18:51 INFO    experiment: [yago3_39k] Hard_Class_01 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.632 AP 0.810 | axiom F1 0.828 (0.0s)
+14:18:51 INFO    experiment: [yago3_39k] Hard_Class_01 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.622 AP 0.781 | axiom F1 0.796 (0.0s)
+14:18:51 INFO    experiment: [yago3_39k] Hard_Class_01 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.610 AP 0.796 | axiom F1 0.817 (0.0s)
+14:18:55 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_VB   fold 1/5 | fit     3.9s | prob F1 0.807 AP 0.897 | axiom F1 0.841 (0.1s)
+14:18:59 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_VB   fold 2/5 | fit     4.5s | prob F1 0.831 AP 0.918 | axiom F1 0.888 (0.1s)
+14:19:04 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_VB   fold 3/5 | fit     4.6s | prob F1 0.823 AP 0.911 | axiom F1 0.880 (0.1s)
+14:19:08 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_VB   fold 4/5 | fit     4.1s | prob F1 0.813 AP 0.885 | axiom F1 0.874 (0.1s)
+14:19:12 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_VB   fold 5/5 | fit     3.7s | prob F1 0.821 AP 0.907 | axiom F1 0.822 (0.1s)
+14:19:13 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_EM   fold 1/5 | fit     1.2s | prob F1 0.840 AP 0.910 | axiom F1 0.902 (0.1s)
+14:19:15 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_EM   fold 2/5 | fit     1.1s | prob F1 0.860 AP 0.925 | axiom F1 0.911 (0.1s)
+14:19:16 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_EM   fold 3/5 | fit     1.1s | prob F1 0.866 AP 0.929 | axiom F1 0.920 (0.1s)
+14:19:18 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_EM   fold 4/5 | fit     1.4s | prob F1 0.830 AP 0.901 | axiom F1 0.895 (0.1s)
+14:19:19 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_EM   fold 5/5 | fit     1.3s | prob F1 0.848 AP 0.919 | axiom F1 0.913 (0.1s)
+14:19:20 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_GD   fold 1/5 | fit     1.2s | prob F1 0.746 AP 0.869 | axiom F1 0.902 (0.1s)
+14:19:22 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_GD   fold 2/5 | fit     1.1s | prob F1 0.456 AP 0.902 | axiom F1 0.911 (0.1s)
+14:19:23 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_GD   fold 3/5 | fit     1.1s | prob F1 0.733 AP 0.875 | axiom F1 0.920 (0.1s)
+14:19:24 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_GD   fold 4/5 | fit     1.1s | prob F1 0.469 AP 0.871 | axiom F1 0.895 (0.1s)
+14:19:25 INFO    experiment: [yago3_39k] Hard_Class_01 | HB_GD   fold 5/5 | fit     1.1s | prob F1 0.477 AP 0.887 | axiom F1 0.913 (0.1s)
+14:19:25 INFO    experiment: [yago3_39k] Hard_Class_01 | Tree    fold 1/5 | fit     0.1s | prob F1 0.917 AP 0.928
+14:19:25 INFO    experiment: [yago3_39k] Hard_Class_01 | Tree    fold 2/5 | fit     0.1s | prob F1 0.927 AP 0.930
+14:19:26 INFO    experiment: [yago3_39k] Hard_Class_01 | Tree    fold 3/5 | fit     0.1s | prob F1 0.933 AP 0.945
+14:19:26 INFO    experiment: [yago3_39k] Hard_Class_01 | Tree    fold 4/5 | fit     0.1s | prob F1 0.910 AP 0.920
+14:19:26 INFO    experiment: [yago3_39k] Hard_Class_01 | Tree    fold 5/5 | fit     0.1s | prob F1 0.921 AP 0.932
+14:19:36 INFO    experiment: [yago3_39k] Hard_Class_01 | LogReg  fold 1/5 | fit    10.4s | prob F1 0.921 AP 0.958
+14:19:47 INFO    experiment: [yago3_39k] Hard_Class_01 | LogReg  fold 2/5 | fit    10.4s | prob F1 0.930 AP 0.959
+14:19:57 INFO    experiment: [yago3_39k] Hard_Class_01 | LogReg  fold 3/5 | fit    10.2s | prob F1 0.934 AP 0.962
+14:20:07 INFO    experiment: [yago3_39k] Hard_Class_01 | LogReg  fold 4/5 | fit    10.5s | prob F1 0.915 AP 0.942
+14:20:17 INFO    experiment: [yago3_39k] Hard_Class_01 | LogReg  fold 5/5 | fit    10.1s | prob F1 0.924 AP 0.959
+14:20:25 INFO    experiment: [yago3_39k] Hard_Class_01 | HLogReg fold 1/5 | fit     7.9s | prob F1 0.000 AP 0.558
+14:20:33 INFO    experiment: [yago3_39k] Hard_Class_01 | HLogReg fold 2/5 | fit     7.3s | prob F1 0.714 AP 0.741
+14:20:39 INFO    experiment: [yago3_39k] Hard_Class_01 | HLogReg fold 3/5 | fit     6.1s | prob F1 0.606 AP 0.716
+14:20:48 INFO    experiment: [yago3_39k] Hard_Class_01 | HLogReg fold 4/5 | fit     9.0s | prob F1 0.609 AP 0.716
+14:20:56 INFO    experiment: [yago3_39k] Hard_Class_01 | HLogReg fold 5/5 | fit     7.5s | prob F1 0.611 AP 0.712
+14:20:56 INFO    experiment: [yago3_39k] Hard_Class_01: finished in 125s
+14:20:56 INFO    train_evaluate: [yago3_39k] Hard_Class_01 saved -- 11/20 targets done, 23 min elapsed, ~19 min left
+14:20:56 INFO    experiment: [yago3_39k] Hard_Class_02: started (37711 individuals, 256 features, 6920 positives)
+14:20:56 INFO    experiment: [yago3_39k] Hard_Class_02 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.639 AP 0.816 | axiom F1 0.390 (0.0s)
+14:20:56 INFO    experiment: [yago3_39k] Hard_Class_02 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.640 AP 0.840 | axiom F1 0.387 (0.0s)
+14:20:56 INFO    experiment: [yago3_39k] Hard_Class_02 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.643 AP 0.808 | axiom F1 0.390 (0.0s)
+14:20:56 INFO    experiment: [yago3_39k] Hard_Class_02 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.642 AP 0.803 | axiom F1 0.388 (0.0s)
+14:20:56 INFO    experiment: [yago3_39k] Hard_Class_02 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.644 AP 0.821 | axiom F1 0.388 (0.0s)
+14:21:00 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_VB   fold 1/5 | fit     4.4s | prob F1 0.772 AP 0.861 | axiom F1 0.713 (0.1s)
+14:21:06 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_VB   fold 2/5 | fit     5.0s | prob F1 0.788 AP 0.889 | axiom F1 0.736 (0.1s)
+14:21:12 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_VB   fold 3/5 | fit     6.0s | prob F1 0.783 AP 0.862 | axiom F1 0.724 (0.1s)
+14:21:18 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_VB   fold 4/5 | fit     6.4s | prob F1 0.760 AP 0.848 | axiom F1 0.716 (0.2s)
+14:21:24 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_VB   fold 5/5 | fit     5.3s | prob F1 0.780 AP 0.862 | axiom F1 0.722 (0.1s)
+14:21:26 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_EM   fold 1/5 | fit     1.8s | prob F1 0.743 AP 0.852 | axiom F1 0.689 (0.1s)
+14:21:27 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_EM   fold 2/5 | fit     1.2s | prob F1 0.758 AP 0.887 | axiom F1 0.707 (0.1s)
+14:21:28 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_EM   fold 3/5 | fit     0.9s | prob F1 0.742 AP 0.851 | axiom F1 0.692 (0.1s)
+14:21:30 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_EM   fold 4/5 | fit     1.6s | prob F1 0.737 AP 0.845 | axiom F1 0.684 (0.1s)
+14:21:31 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_EM   fold 5/5 | fit     1.1s | prob F1 0.730 AP 0.849 | axiom F1 0.687 (0.1s)
+14:21:32 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_GD   fold 1/5 | fit     1.0s | prob F1 0.504 AP 0.820 | axiom F1 0.689 (0.1s)
+14:21:34 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_GD   fold 2/5 | fit     1.4s | prob F1 0.627 AP 0.829 | axiom F1 0.721 (0.1s)
+14:21:36 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_GD   fold 3/5 | fit     2.3s | prob F1 0.658 AP 0.795 | axiom F1 0.741 (0.1s)
+14:21:37 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_GD   fold 4/5 | fit     0.9s | prob F1 0.623 AP 0.801 | axiom F1 0.684 (0.0s)
+14:21:38 INFO    experiment: [yago3_39k] Hard_Class_02 | HB_GD   fold 5/5 | fit     1.0s | prob F1 0.627 AP 0.808 | axiom F1 0.697 (0.1s)
+14:21:39 INFO    experiment: [yago3_39k] Hard_Class_02 | Tree    fold 1/5 | fit     0.1s | prob F1 0.744 AP 0.819
+14:21:39 INFO    experiment: [yago3_39k] Hard_Class_02 | Tree    fold 2/5 | fit     0.1s | prob F1 0.744 AP 0.816
+14:21:39 INFO    experiment: [yago3_39k] Hard_Class_02 | Tree    fold 3/5 | fit     0.1s | prob F1 0.753 AP 0.812
+14:21:39 INFO    experiment: [yago3_39k] Hard_Class_02 | Tree    fold 4/5 | fit     0.1s | prob F1 0.779 AP 0.804
+14:21:39 INFO    experiment: [yago3_39k] Hard_Class_02 | Tree    fold 5/5 | fit     0.1s | prob F1 0.787 AP 0.818
+14:21:51 INFO    experiment: [yago3_39k] Hard_Class_02 | LogReg  fold 1/5 | fit    12.2s | prob F1 0.849 AP 0.932
+14:22:02 INFO    experiment: [yago3_39k] Hard_Class_02 | LogReg  fold 2/5 | fit    10.9s | prob F1 0.858 AP 0.931
+14:22:13 INFO    experiment: [yago3_39k] Hard_Class_02 | LogReg  fold 3/5 | fit    10.7s | prob F1 0.846 AP 0.929
+14:22:24 INFO    experiment: [yago3_39k] Hard_Class_02 | LogReg  fold 4/5 | fit    10.6s | prob F1 0.844 AP 0.922
+14:22:34 INFO    experiment: [yago3_39k] Hard_Class_02 | LogReg  fold 5/5 | fit    10.6s | prob F1 0.839 AP 0.924
+14:22:41 INFO    experiment: [yago3_39k] Hard_Class_02 | HLogReg fold 1/5 | fit     7.1s | prob F1 0.000 AP 0.418
+14:22:51 INFO    experiment: [yago3_39k] Hard_Class_02 | HLogReg fold 2/5 | fit     9.3s | prob F1 0.000 AP 0.412
+14:22:58 INFO    experiment: [yago3_39k] Hard_Class_02 | HLogReg fold 3/5 | fit     7.0s | prob F1 0.000 AP 0.422
+14:23:05 INFO    experiment: [yago3_39k] Hard_Class_02 | HLogReg fold 4/5 | fit     7.0s | prob F1 0.000 AP 0.421
+14:23:11 INFO    experiment: [yago3_39k] Hard_Class_02 | HLogReg fold 5/5 | fit     6.0s | prob F1 0.000 AP 0.431
+14:23:11 INFO    experiment: [yago3_39k] Hard_Class_02: finished in 135s
+14:23:11 INFO    train_evaluate: [yago3_39k] Hard_Class_02 saved -- 12/20 targets done, 25 min elapsed, ~17 min left
+14:23:11 INFO    experiment: [yago3_39k] Hard_Class_03: started (37711 individuals, 256 features, 12866 positives)
+14:23:11 INFO    experiment: [yago3_39k] Hard_Class_03 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.791 AP 0.856 | axiom F1 0.617 (0.0s)
+14:23:11 INFO    experiment: [yago3_39k] Hard_Class_03 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.801 AP 0.858 | axiom F1 0.620 (0.0s)
+14:23:11 INFO    experiment: [yago3_39k] Hard_Class_03 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.783 AP 0.859 | axiom F1 0.613 (0.0s)
+14:23:11 INFO    experiment: [yago3_39k] Hard_Class_03 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.782 AP 0.846 | axiom F1 0.619 (0.0s)
+14:23:11 INFO    experiment: [yago3_39k] Hard_Class_03 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.800 AP 0.859 | axiom F1 0.622 (0.0s)
+14:23:17 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_VB   fold 1/5 | fit     5.1s | prob F1 0.805 AP 0.920 | axiom F1 0.798 (0.1s)
+14:23:21 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_VB   fold 2/5 | fit     3.8s | prob F1 0.804 AP 0.921 | axiom F1 0.777 (0.1s)
+14:23:26 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_VB   fold 3/5 | fit     5.2s | prob F1 0.800 AP 0.916 | axiom F1 0.805 (0.1s)
+14:23:31 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_VB   fold 4/5 | fit     5.1s | prob F1 0.793 AP 0.914 | axiom F1 0.770 (0.1s)
+14:23:36 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_VB   fold 5/5 | fit     4.4s | prob F1 0.811 AP 0.924 | axiom F1 0.808 (0.1s)
+14:23:38 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_EM   fold 1/5 | fit     1.6s | prob F1 0.799 AP 0.920 | axiom F1 0.783 (0.1s)
+14:23:39 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_EM   fold 2/5 | fit     1.7s | prob F1 0.810 AP 0.927 | axiom F1 0.799 (0.1s)
+14:23:41 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_EM   fold 3/5 | fit     1.6s | prob F1 0.813 AP 0.922 | axiom F1 0.796 (0.1s)
+14:23:42 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_EM   fold 4/5 | fit     1.0s | prob F1 0.796 AP 0.915 | axiom F1 0.790 (0.1s)
+14:23:44 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_EM   fold 5/5 | fit     1.6s | prob F1 0.805 AP 0.926 | axiom F1 0.796 (0.1s)
+14:23:45 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_GD   fold 1/5 | fit     0.9s | prob F1 0.696 AP 0.839 | axiom F1 0.774 (0.1s)
+14:23:46 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_GD   fold 2/5 | fit     0.8s | prob F1 0.713 AP 0.850 | axiom F1 0.781 (0.1s)
+14:23:48 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_GD   fold 3/5 | fit     1.2s | prob F1 0.715 AP 0.829 | axiom F1 0.780 (0.1s)
+14:23:49 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_GD   fold 4/5 | fit     0.8s | prob F1 0.717 AP 0.830 | axiom F1 0.775 (0.1s)
+14:23:50 INFO    experiment: [yago3_39k] Hard_Class_03 | HB_GD   fold 5/5 | fit     0.8s | prob F1 0.702 AP 0.838 | axiom F1 0.778 (0.1s)
+14:23:50 INFO    experiment: [yago3_39k] Hard_Class_03 | Tree    fold 1/5 | fit     0.1s | prob F1 0.788 AP 0.880
+14:23:50 INFO    experiment: [yago3_39k] Hard_Class_03 | Tree    fold 2/5 | fit     0.1s | prob F1 0.788 AP 0.885
+14:23:50 INFO    experiment: [yago3_39k] Hard_Class_03 | Tree    fold 3/5 | fit     0.1s | prob F1 0.774 AP 0.880
+14:23:50 INFO    experiment: [yago3_39k] Hard_Class_03 | Tree    fold 4/5 | fit     0.1s | prob F1 0.767 AP 0.871
+14:23:50 INFO    experiment: [yago3_39k] Hard_Class_03 | Tree    fold 5/5 | fit     0.1s | prob F1 0.784 AP 0.884
+14:24:01 INFO    experiment: [yago3_39k] Hard_Class_03 | LogReg  fold 1/5 | fit    10.7s | prob F1 0.809 AP 0.933
+14:24:12 INFO    experiment: [yago3_39k] Hard_Class_03 | LogReg  fold 2/5 | fit    10.7s | prob F1 0.816 AP 0.937
+14:24:22 INFO    experiment: [yago3_39k] Hard_Class_03 | LogReg  fold 3/5 | fit    10.9s | prob F1 0.807 AP 0.934
+14:24:33 INFO    experiment: [yago3_39k] Hard_Class_03 | LogReg  fold 4/5 | fit    10.8s | prob F1 0.797 AP 0.926
+14:24:44 INFO    experiment: [yago3_39k] Hard_Class_03 | LogReg  fold 5/5 | fit    10.9s | prob F1 0.814 AP 0.938
+14:24:51 INFO    experiment: [yago3_39k] Hard_Class_03 | HLogReg fold 1/5 | fit     7.0s | prob F1 0.585 AP 0.573
+14:25:00 INFO    experiment: [yago3_39k] Hard_Class_03 | HLogReg fold 2/5 | fit     8.4s | prob F1 0.595 AP 0.583
+14:25:08 INFO    experiment: [yago3_39k] Hard_Class_03 | HLogReg fold 3/5 | fit     7.8s | prob F1 0.608 AP 0.586
+14:25:14 INFO    experiment: [yago3_39k] Hard_Class_03 | HLogReg fold 4/5 | fit     6.0s | prob F1 0.605 AP 0.590
+14:25:19 INFO    experiment: [yago3_39k] Hard_Class_03 | HLogReg fold 5/5 | fit     5.8s | prob F1 0.594 AP 0.596
+14:25:19 INFO    experiment: [yago3_39k] Hard_Class_03: finished in 129s
+14:25:19 INFO    train_evaluate: [yago3_39k] Hard_Class_03 saved -- 13/20 targets done, 27 min elapsed, ~15 min left
+14:25:19 INFO    experiment: [yago3_39k] Hard_Class_04: started (37711 individuals, 256 features, 3131 positives)
+14:25:20 INFO    experiment: [yago3_39k] Hard_Class_04 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.345 AP 0.822 | axiom F1 0.828 (0.0s)
+14:25:20 INFO    experiment: [yago3_39k] Hard_Class_04 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.340 AP 0.841 | axiom F1 0.849 (0.0s)
+14:25:20 INFO    experiment: [yago3_39k] Hard_Class_04 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.343 AP 0.817 | axiom F1 0.830 (0.0s)
+14:25:20 INFO    experiment: [yago3_39k] Hard_Class_04 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.346 AP 0.842 | axiom F1 0.846 (0.0s)
+14:25:20 INFO    experiment: [yago3_39k] Hard_Class_04 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.352 AP 0.847 | axiom F1 0.819 (0.0s)
+14:25:24 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_VB   fold 1/5 | fit     4.4s | prob F1 0.866 AP 0.931 | axiom F1 0.751 (0.1s)
+14:25:28 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_VB   fold 2/5 | fit     3.5s | prob F1 0.886 AP 0.949 | axiom F1 0.749 (0.1s)
+14:25:32 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_VB   fold 3/5 | fit     4.2s | prob F1 0.890 AP 0.945 | axiom F1 0.764 (0.1s)
+14:25:37 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_VB   fold 4/5 | fit     4.6s | prob F1 0.890 AP 0.944 | axiom F1 0.754 (0.1s)
+14:25:40 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_VB   fold 5/5 | fit     3.2s | prob F1 0.889 AP 0.936 | axiom F1 0.717 (0.1s)
+14:25:43 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_EM   fold 1/5 | fit     2.0s | prob F1 0.860 AP 0.924 | axiom F1 0.795 (0.1s)
+14:25:45 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_EM   fold 2/5 | fit     2.2s | prob F1 0.861 AP 0.941 | axiom F1 0.750 (0.1s)
+14:25:47 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_EM   fold 3/5 | fit     2.0s | prob F1 0.873 AP 0.933 | axiom F1 0.800 (0.1s)
+14:25:50 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_EM   fold 4/5 | fit     3.0s | prob F1 0.860 AP 0.935 | axiom F1 0.799 (0.1s)
+14:25:53 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_EM   fold 5/5 | fit     2.5s | prob F1 0.849 AP 0.922 | axiom F1 0.834 (0.1s)
+14:25:54 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_GD   fold 1/5 | fit     1.0s | prob F1 0.672 AP 0.728 | axiom F1 0.751 (0.1s)
+14:25:55 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_GD   fold 2/5 | fit     1.0s | prob F1 0.689 AP 0.747 | axiom F1 0.749 (0.1s)
+14:25:56 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_GD   fold 3/5 | fit     1.0s | prob F1 0.695 AP 0.761 | axiom F1 0.764 (0.1s)
+14:25:57 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_GD   fold 4/5 | fit     1.0s | prob F1 0.698 AP 0.725 | axiom F1 0.754 (0.1s)
+14:25:58 INFO    experiment: [yago3_39k] Hard_Class_04 | HB_GD   fold 5/5 | fit     1.0s | prob F1 0.687 AP 0.765 | axiom F1 0.717 (0.1s)
+14:25:58 INFO    experiment: [yago3_39k] Hard_Class_04 | Tree    fold 1/5 | fit     0.1s | prob F1 0.886 AP 0.905
+14:25:58 INFO    experiment: [yago3_39k] Hard_Class_04 | Tree    fold 2/5 | fit     0.1s | prob F1 0.890 AP 0.925
+14:25:59 INFO    experiment: [yago3_39k] Hard_Class_04 | Tree    fold 3/5 | fit     0.1s | prob F1 0.896 AP 0.914
+14:25:59 INFO    experiment: [yago3_39k] Hard_Class_04 | Tree    fold 4/5 | fit     0.1s | prob F1 0.894 AP 0.925
+14:25:59 INFO    experiment: [yago3_39k] Hard_Class_04 | Tree    fold 5/5 | fit     0.1s | prob F1 0.881 AP 0.895
+14:26:09 INFO    experiment: [yago3_39k] Hard_Class_04 | LogReg  fold 1/5 | fit    10.6s | prob F1 0.883 AP 0.928
+14:26:20 INFO    experiment: [yago3_39k] Hard_Class_04 | LogReg  fold 2/5 | fit    10.6s | prob F1 0.905 AP 0.942
+14:26:31 INFO    experiment: [yago3_39k] Hard_Class_04 | LogReg  fold 3/5 | fit    10.4s | prob F1 0.883 AP 0.930
+14:26:41 INFO    experiment: [yago3_39k] Hard_Class_04 | LogReg  fold 4/5 | fit    10.5s | prob F1 0.904 AP 0.948
+14:26:52 INFO    experiment: [yago3_39k] Hard_Class_04 | LogReg  fold 5/5 | fit    10.6s | prob F1 0.889 AP 0.937
+14:26:59 INFO    experiment: [yago3_39k] Hard_Class_04 | HLogReg fold 1/5 | fit     7.4s | prob F1 0.739 AP 0.801
+14:27:05 INFO    experiment: [yago3_39k] Hard_Class_04 | HLogReg fold 2/5 | fit     5.9s | prob F1 0.767 AP 0.852
+14:27:11 INFO    experiment: [yago3_39k] Hard_Class_04 | HLogReg fold 3/5 | fit     5.8s | prob F1 0.743 AP 0.835
+14:27:19 INFO    experiment: [yago3_39k] Hard_Class_04 | HLogReg fold 4/5 | fit     7.6s | prob F1 0.000 AP 0.243
+14:27:25 INFO    experiment: [yago3_39k] Hard_Class_04 | HLogReg fold 5/5 | fit     6.7s | prob F1 0.721 AP 0.834
+14:27:25 INFO    experiment: [yago3_39k] Hard_Class_04: finished in 126s
+14:27:25 INFO    train_evaluate: [yago3_39k] Hard_Class_04 saved -- 14/20 targets done, 30 min elapsed, ~13 min left
+14:27:25 INFO    experiment: [yago3_39k] Hard_Class_05: started (37711 individuals, 256 features, 6060 positives)
+14:27:25 INFO    experiment: [yago3_39k] Hard_Class_05 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.591 AP 0.839 | axiom F1 0.610 (0.0s)
+14:27:25 INFO    experiment: [yago3_39k] Hard_Class_05 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.587 AP 0.842 | axiom F1 0.607 (0.0s)
+14:27:26 INFO    experiment: [yago3_39k] Hard_Class_05 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.588 AP 0.842 | axiom F1 0.617 (0.0s)
+14:27:26 INFO    experiment: [yago3_39k] Hard_Class_05 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.565 AP 0.821 | axiom F1 0.599 (0.0s)
+14:27:26 INFO    experiment: [yago3_39k] Hard_Class_05 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.580 AP 0.823 | axiom F1 0.600 (0.0s)
+14:27:31 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_VB   fold 1/5 | fit     4.8s | prob F1 0.835 AP 0.929 | axiom F1 0.765 (0.1s)
+14:27:36 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_VB   fold 2/5 | fit     5.1s | prob F1 0.845 AP 0.923 | axiom F1 0.780 (0.1s)
+14:27:41 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_VB   fold 3/5 | fit     5.1s | prob F1 0.838 AP 0.916 | axiom F1 0.808 (0.1s)
+14:27:46 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_VB   fold 4/5 | fit     5.0s | prob F1 0.837 AP 0.926 | axiom F1 0.743 (0.1s)
+14:27:52 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_VB   fold 5/5 | fit     5.4s | prob F1 0.845 AP 0.927 | axiom F1 0.790 (0.1s)
+14:27:54 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_EM   fold 1/5 | fit     2.2s | prob F1 0.805 AP 0.921 | axiom F1 0.764 (0.1s)
+14:27:56 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_EM   fold 2/5 | fit     1.8s | prob F1 0.820 AP 0.928 | axiom F1 0.804 (0.1s)
+14:27:59 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_EM   fold 3/5 | fit     2.3s | prob F1 0.807 AP 0.921 | axiom F1 0.806 (0.1s)
+14:28:01 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_EM   fold 4/5 | fit     2.1s | prob F1 0.809 AP 0.921 | axiom F1 0.765 (0.1s)
+14:28:03 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_EM   fold 5/5 | fit     1.4s | prob F1 0.806 AP 0.924 | axiom F1 0.755 (0.1s)
+14:28:04 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_GD   fold 1/5 | fit     1.2s | prob F1 0.602 AP 0.873 | axiom F1 0.600 (0.0s)
+14:28:05 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_GD   fold 2/5 | fit     1.3s | prob F1 0.588 AP 0.705 | axiom F1 0.610 (0.0s)
+14:28:07 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_GD   fold 3/5 | fit     1.2s | prob F1 0.602 AP 0.879 | axiom F1 0.636 (0.0s)
+14:28:08 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_GD   fold 4/5 | fit     1.2s | prob F1 0.590 AP 0.868 | axiom F1 0.593 (0.0s)
+14:28:09 INFO    experiment: [yago3_39k] Hard_Class_05 | HB_GD   fold 5/5 | fit     1.0s | prob F1 0.607 AP 0.681 | axiom F1 0.582 (0.0s)
+14:28:09 INFO    experiment: [yago3_39k] Hard_Class_05 | Tree    fold 1/5 | fit     0.1s | prob F1 0.866 AP 0.884
+14:28:09 INFO    experiment: [yago3_39k] Hard_Class_05 | Tree    fold 2/5 | fit     0.1s | prob F1 0.847 AP 0.878
+14:28:09 INFO    experiment: [yago3_39k] Hard_Class_05 | Tree    fold 3/5 | fit     0.1s | prob F1 0.864 AP 0.881
+14:28:09 INFO    experiment: [yago3_39k] Hard_Class_05 | Tree    fold 4/5 | fit     0.1s | prob F1 0.844 AP 0.872
+14:28:10 INFO    experiment: [yago3_39k] Hard_Class_05 | Tree    fold 5/5 | fit     0.1s | prob F1 0.861 AP 0.881
+14:28:20 INFO    experiment: [yago3_39k] Hard_Class_05 | LogReg  fold 1/5 | fit    10.6s | prob F1 0.873 AP 0.927
+14:28:31 INFO    experiment: [yago3_39k] Hard_Class_05 | LogReg  fold 2/5 | fit    10.6s | prob F1 0.875 AP 0.931
+14:28:42 INFO    experiment: [yago3_39k] Hard_Class_05 | LogReg  fold 3/5 | fit    10.7s | prob F1 0.879 AP 0.932
+14:28:52 INFO    experiment: [yago3_39k] Hard_Class_05 | LogReg  fold 4/5 | fit    10.7s | prob F1 0.865 AP 0.926
+14:29:03 INFO    experiment: [yago3_39k] Hard_Class_05 | LogReg  fold 5/5 | fit    10.7s | prob F1 0.868 AP 0.924
+14:29:10 INFO    experiment: [yago3_39k] Hard_Class_05 | HLogReg fold 1/5 | fit     6.5s | prob F1 0.465 AP 0.771
+14:29:17 INFO    experiment: [yago3_39k] Hard_Class_05 | HLogReg fold 2/5 | fit     7.4s | prob F1 0.000 AP 0.488
+14:29:23 INFO    experiment: [yago3_39k] Hard_Class_05 | HLogReg fold 3/5 | fit     5.9s | prob F1 0.446 AP 0.773
+14:29:30 INFO    experiment: [yago3_39k] Hard_Class_05 | HLogReg fold 4/5 | fit     6.9s | prob F1 0.481 AP 0.771
+14:29:36 INFO    experiment: [yago3_39k] Hard_Class_05 | HLogReg fold 5/5 | fit     6.4s | prob F1 0.000 AP 0.469
+14:29:36 INFO    experiment: [yago3_39k] Hard_Class_05: finished in 131s
+14:29:36 INFO    train_evaluate: [yago3_39k] Hard_Class_05 saved -- 15/20 targets done, 32 min elapsed, ~11 min left
+14:29:36 INFO    experiment: [yago3_39k] Hard_Class_06: started (37711 individuals, 256 features, 13553 positives)
+14:29:36 INFO    experiment: [yago3_39k] Hard_Class_06 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.720 AP 0.746 | axiom F1 0.601 (0.0s)
+14:29:37 INFO    experiment: [yago3_39k] Hard_Class_06 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.718 AP 0.734 | axiom F1 0.600 (0.0s)
+14:29:37 INFO    experiment: [yago3_39k] Hard_Class_06 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.720 AP 0.727 | axiom F1 0.602 (0.0s)
+14:29:37 INFO    experiment: [yago3_39k] Hard_Class_06 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.735 AP 0.724 | axiom F1 0.610 (0.0s)
+14:29:37 INFO    experiment: [yago3_39k] Hard_Class_06 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.721 AP 0.732 | axiom F1 0.603 (0.0s)
+14:29:42 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_VB   fold 1/5 | fit     4.7s | prob F1 0.747 AP 0.852 | axiom F1 0.678 (0.1s)
+14:29:48 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_VB   fold 2/5 | fit     6.4s | prob F1 0.749 AP 0.840 | axiom F1 0.697 (0.1s)
+14:29:54 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_VB   fold 3/5 | fit     5.8s | prob F1 0.732 AP 0.833 | axiom F1 0.677 (0.1s)
+14:30:00 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_VB   fold 4/5 | fit     5.6s | prob F1 0.737 AP 0.841 | axiom F1 0.685 (0.1s)
+14:30:04 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_VB   fold 5/5 | fit     3.8s | prob F1 0.741 AP 0.833 | axiom F1 0.685 (0.1s)
+14:30:05 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_EM   fold 1/5 | fit     0.9s | prob F1 0.713 AP 0.831 | axiom F1 0.670 (0.2s)
+14:30:06 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_EM   fold 2/5 | fit     1.4s | prob F1 0.709 AP 0.823 | axiom F1 0.674 (0.2s)
+14:30:08 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_EM   fold 3/5 | fit     1.3s | prob F1 0.711 AP 0.823 | axiom F1 0.672 (0.2s)
+14:30:10 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_EM   fold 4/5 | fit     1.4s | prob F1 0.722 AP 0.834 | axiom F1 0.682 (0.2s)
+14:30:11 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_EM   fold 5/5 | fit     1.5s | prob F1 0.712 AP 0.825 | axiom F1 0.678 (0.2s)
+14:30:13 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_GD   fold 1/5 | fit     1.0s | prob F1 0.682 AP 0.778 | axiom F1 0.670 (0.0s)
+14:30:14 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_GD   fold 2/5 | fit     1.0s | prob F1 0.687 AP 0.705 | axiom F1 0.674 (0.0s)
+14:30:15 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_GD   fold 3/5 | fit     1.0s | prob F1 0.678 AP 0.709 | axiom F1 0.672 (0.1s)
+14:30:16 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_GD   fold 4/5 | fit     1.3s | prob F1 0.681 AP 0.715 | axiom F1 0.682 (0.0s)
+14:30:17 INFO    experiment: [yago3_39k] Hard_Class_06 | HB_GD   fold 5/5 | fit     1.1s | prob F1 0.680 AP 0.710 | axiom F1 0.678 (0.0s)
+14:30:17 INFO    experiment: [yago3_39k] Hard_Class_06 | Tree    fold 1/5 | fit     0.1s | prob F1 0.573 AP 0.748
+14:30:18 INFO    experiment: [yago3_39k] Hard_Class_06 | Tree    fold 2/5 | fit     0.1s | prob F1 0.561 AP 0.748
+14:30:18 INFO    experiment: [yago3_39k] Hard_Class_06 | Tree    fold 3/5 | fit     0.1s | prob F1 0.565 AP 0.746
+14:30:18 INFO    experiment: [yago3_39k] Hard_Class_06 | Tree    fold 4/5 | fit     0.1s | prob F1 0.574 AP 0.753
+14:30:18 INFO    experiment: [yago3_39k] Hard_Class_06 | Tree    fold 5/5 | fit     0.1s | prob F1 0.556 AP 0.743
+14:30:26 INFO    experiment: [yago3_39k] Hard_Class_06 | LogReg  fold 1/5 | fit     8.0s | prob F1 0.757 AP 0.896
+14:30:33 INFO    experiment: [yago3_39k] Hard_Class_06 | LogReg  fold 2/5 | fit     7.5s | prob F1 0.754 AP 0.889
+14:30:44 INFO    experiment: [yago3_39k] Hard_Class_06 | LogReg  fold 3/5 | fit    10.1s | prob F1 0.739 AP 0.884
+14:30:51 INFO    experiment: [yago3_39k] Hard_Class_06 | LogReg  fold 4/5 | fit     7.2s | prob F1 0.751 AP 0.893
+14:30:58 INFO    experiment: [yago3_39k] Hard_Class_06 | LogReg  fold 5/5 | fit     7.6s | prob F1 0.744 AP 0.887
+14:31:05 INFO    experiment: [yago3_39k] Hard_Class_06 | HLogReg fold 1/5 | fit     6.2s | prob F1 0.583 AP 0.573
+14:31:11 INFO    experiment: [yago3_39k] Hard_Class_06 | HLogReg fold 2/5 | fit     6.1s | prob F1 0.586 AP 0.579
+14:31:18 INFO    experiment: [yago3_39k] Hard_Class_06 | HLogReg fold 3/5 | fit     7.6s | prob F1 0.589 AP 0.585
+14:31:25 INFO    experiment: [yago3_39k] Hard_Class_06 | HLogReg fold 4/5 | fit     6.9s | prob F1 0.577 AP 0.585
+14:31:32 INFO    experiment: [yago3_39k] Hard_Class_06 | HLogReg fold 5/5 | fit     7.1s | prob F1 0.576 AP 0.569
+14:31:32 INFO    experiment: [yago3_39k] Hard_Class_06: finished in 116s
+14:31:32 INFO    train_evaluate: [yago3_39k] Hard_Class_06 saved -- 16/20 targets done, 34 min elapsed, ~8 min left
+14:31:32 INFO    experiment: [yago3_39k] Hard_Class_07: started (37711 individuals, 256 features, 4414 positives)
+14:31:32 INFO    experiment: [yago3_39k] Hard_Class_07 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.514 AP 0.750 | axiom F1 0.714 (0.0s)
+14:31:33 INFO    experiment: [yago3_39k] Hard_Class_07 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.515 AP 0.743 | axiom F1 0.713 (0.0s)
+14:31:33 INFO    experiment: [yago3_39k] Hard_Class_07 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.516 AP 0.730 | axiom F1 0.692 (0.0s)
+14:31:33 INFO    experiment: [yago3_39k] Hard_Class_07 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.514 AP 0.753 | axiom F1 0.718 (0.0s)
+14:31:33 INFO    experiment: [yago3_39k] Hard_Class_07 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.519 AP 0.762 | axiom F1 0.703 (0.0s)
+14:31:40 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_VB   fold 1/5 | fit     6.8s | prob F1 0.726 AP 0.844 | axiom F1 0.754 (0.1s)
+14:31:45 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_VB   fold 2/5 | fit     5.3s | prob F1 0.733 AP 0.855 | axiom F1 0.713 (0.0s)
+14:31:50 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_VB   fold 3/5 | fit     4.8s | prob F1 0.724 AP 0.830 | axiom F1 0.732 (0.1s)
+14:31:55 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_VB   fold 4/5 | fit     5.2s | prob F1 0.738 AP 0.857 | axiom F1 0.741 (0.1s)
+14:32:00 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_VB   fold 5/5 | fit     4.2s | prob F1 0.714 AP 0.827 | axiom F1 0.734 (0.0s)
+14:32:02 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_EM   fold 1/5 | fit     1.9s | prob F1 0.721 AP 0.857 | axiom F1 0.765 (0.1s)
+14:32:03 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_EM   fold 2/5 | fit     1.6s | prob F1 0.729 AP 0.870 | axiom F1 0.749 (0.1s)
+14:32:05 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_EM   fold 3/5 | fit     1.7s | prob F1 0.717 AP 0.853 | axiom F1 0.768 (0.1s)
+14:32:08 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_EM   fold 4/5 | fit     2.6s | prob F1 0.716 AP 0.853 | axiom F1 0.771 (0.1s)
+14:32:11 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_EM   fold 5/5 | fit     3.0s | prob F1 0.719 AP 0.850 | axiom F1 0.759 (0.1s)
+14:32:12 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_GD   fold 1/5 | fit     1.1s | prob F1 0.513 AP 0.795 | axiom F1 0.714 (0.0s)
+14:32:13 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_GD   fold 2/5 | fit     1.0s | prob F1 0.547 AP 0.789 | axiom F1 0.713 (0.0s)
+14:32:14 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_GD   fold 3/5 | fit     1.0s | prob F1 0.548 AP 0.773 | axiom F1 0.692 (0.0s)
+14:32:16 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_GD   fold 4/5 | fit     1.4s | prob F1 0.512 AP 0.794 | axiom F1 0.718 (0.0s)
+14:32:17 INFO    experiment: [yago3_39k] Hard_Class_07 | HB_GD   fold 5/5 | fit     1.1s | prob F1 0.567 AP 0.829 | axiom F1 0.703 (0.0s)
+14:32:17 INFO    experiment: [yago3_39k] Hard_Class_07 | Tree    fold 1/5 | fit     0.1s | prob F1 0.783 AP 0.827
+14:32:17 INFO    experiment: [yago3_39k] Hard_Class_07 | Tree    fold 2/5 | fit     0.1s | prob F1 0.771 AP 0.823
+14:32:17 INFO    experiment: [yago3_39k] Hard_Class_07 | Tree    fold 3/5 | fit     0.1s | prob F1 0.751 AP 0.816
+14:32:17 INFO    experiment: [yago3_39k] Hard_Class_07 | Tree    fold 4/5 | fit     0.1s | prob F1 0.777 AP 0.822
+14:32:17 INFO    experiment: [yago3_39k] Hard_Class_07 | Tree    fold 5/5 | fit     0.1s | prob F1 0.748 AP 0.807
+14:32:28 INFO    experiment: [yago3_39k] Hard_Class_07 | LogReg  fold 1/5 | fit    10.5s | prob F1 0.825 AP 0.905
+14:32:39 INFO    experiment: [yago3_39k] Hard_Class_07 | LogReg  fold 2/5 | fit    10.6s | prob F1 0.812 AP 0.905
+14:32:49 INFO    experiment: [yago3_39k] Hard_Class_07 | LogReg  fold 3/5 | fit    10.6s | prob F1 0.812 AP 0.894
+14:33:00 INFO    experiment: [yago3_39k] Hard_Class_07 | LogReg  fold 4/5 | fit    10.6s | prob F1 0.827 AP 0.910
+14:33:10 INFO    experiment: [yago3_39k] Hard_Class_07 | LogReg  fold 5/5 | fit    10.5s | prob F1 0.808 AP 0.902
+14:33:17 INFO    experiment: [yago3_39k] Hard_Class_07 | HLogReg fold 1/5 | fit     6.7s | prob F1 0.000 AP 0.509
+14:33:23 INFO    experiment: [yago3_39k] Hard_Class_07 | HLogReg fold 2/5 | fit     5.8s | prob F1 0.000 AP 0.510
+14:33:32 INFO    experiment: [yago3_39k] Hard_Class_07 | HLogReg fold 3/5 | fit     8.5s | prob F1 0.000 AP 0.495
+14:33:38 INFO    experiment: [yago3_39k] Hard_Class_07 | HLogReg fold 4/5 | fit     6.6s | prob F1 0.000 AP 0.502
+14:33:46 INFO    experiment: [yago3_39k] Hard_Class_07 | HLogReg fold 5/5 | fit     7.9s | prob F1 0.000 AP 0.504
+14:33:46 INFO    experiment: [yago3_39k] Hard_Class_07: finished in 134s
+14:33:46 INFO    train_evaluate: [yago3_39k] Hard_Class_07 saved -- 17/20 targets done, 36 min elapsed, ~6 min left
+14:33:46 INFO    experiment: [yago3_39k] Hard_Class_08: started (37711 individuals, 256 features, 8943 positives)
+14:33:46 INFO    experiment: [yago3_39k] Hard_Class_08 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.791 AP 0.784 | axiom F1 0.777 (0.0s)
+14:33:46 INFO    experiment: [yago3_39k] Hard_Class_08 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.784 AP 0.784 | axiom F1 0.771 (0.0s)
+14:33:46 INFO    experiment: [yago3_39k] Hard_Class_08 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.781 AP 0.781 | axiom F1 0.771 (0.0s)
+14:33:47 INFO    experiment: [yago3_39k] Hard_Class_08 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.783 AP 0.780 | axiom F1 0.770 (0.0s)
+14:33:47 INFO    experiment: [yago3_39k] Hard_Class_08 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.783 AP 0.765 | axiom F1 0.766 (0.0s)
+14:33:52 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_VB   fold 1/5 | fit     5.4s | prob F1 0.786 AP 0.916 | axiom F1 0.793 (0.1s)
+14:33:58 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_VB   fold 2/5 | fit     5.8s | prob F1 0.780 AP 0.906 | axiom F1 0.793 (0.1s)
+14:34:05 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_VB   fold 3/5 | fit     6.9s | prob F1 0.778 AP 0.899 | axiom F1 0.792 (0.1s)
+14:34:13 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_VB   fold 4/5 | fit     7.5s | prob F1 0.782 AP 0.903 | axiom F1 0.795 (0.1s)
+14:34:18 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_VB   fold 5/5 | fit     4.6s | prob F1 0.782 AP 0.911 | axiom F1 0.793 (0.1s)
+14:34:19 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_EM   fold 1/5 | fit     1.6s | prob F1 0.794 AP 0.913 | axiom F1 0.793 (0.1s)
+14:34:22 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_EM   fold 2/5 | fit     2.3s | prob F1 0.786 AP 0.906 | axiom F1 0.793 (0.1s)
+14:34:23 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_EM   fold 3/5 | fit     1.2s | prob F1 0.780 AP 0.904 | axiom F1 0.792 (0.1s)
+14:34:26 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_EM   fold 4/5 | fit     2.4s | prob F1 0.782 AP 0.908 | axiom F1 0.795 (0.1s)
+14:34:29 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_EM   fold 5/5 | fit     2.5s | prob F1 0.786 AP 0.913 | axiom F1 0.793 (0.1s)
+14:34:30 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_GD   fold 1/5 | fit     1.3s | prob F1 0.796 AP 0.848 | axiom F1 0.752 (0.0s)
+14:34:31 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_GD   fold 2/5 | fit     1.4s | prob F1 0.789 AP 0.878 | axiom F1 0.745 (0.0s)
+14:34:33 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_GD   fold 3/5 | fit     1.2s | prob F1 0.786 AP 0.836 | axiom F1 0.740 (0.0s)
+14:34:34 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_GD   fold 4/5 | fit     0.9s | prob F1 0.786 AP 0.837 | axiom F1 0.770 (0.0s)
+14:34:35 INFO    experiment: [yago3_39k] Hard_Class_08 | HB_GD   fold 5/5 | fit     1.0s | prob F1 0.714 AP 0.672 | axiom F1 0.733 (0.0s)
+14:34:35 INFO    experiment: [yago3_39k] Hard_Class_08 | Tree    fold 1/5 | fit     0.1s | prob F1 0.752 AP 0.865
+14:34:35 INFO    experiment: [yago3_39k] Hard_Class_08 | Tree    fold 2/5 | fit     0.1s | prob F1 0.733 AP 0.856
+14:34:35 INFO    experiment: [yago3_39k] Hard_Class_08 | Tree    fold 3/5 | fit     0.1s | prob F1 0.740 AP 0.858
+14:34:35 INFO    experiment: [yago3_39k] Hard_Class_08 | Tree    fold 4/5 | fit     0.1s | prob F1 0.741 AP 0.860
+14:34:35 INFO    experiment: [yago3_39k] Hard_Class_08 | Tree    fold 5/5 | fit     0.1s | prob F1 0.759 AP 0.867
+14:34:46 INFO    experiment: [yago3_39k] Hard_Class_08 | LogReg  fold 1/5 | fit    10.6s | prob F1 0.787 AP 0.921
+14:34:57 INFO    experiment: [yago3_39k] Hard_Class_08 | LogReg  fold 2/5 | fit    10.7s | prob F1 0.771 AP 0.913
+14:35:07 INFO    experiment: [yago3_39k] Hard_Class_08 | LogReg  fold 3/5 | fit    10.6s | prob F1 0.777 AP 0.915
+14:35:18 INFO    experiment: [yago3_39k] Hard_Class_08 | LogReg  fold 4/5 | fit    10.7s | prob F1 0.782 AP 0.916
+14:35:29 INFO    experiment: [yago3_39k] Hard_Class_08 | LogReg  fold 5/5 | fit    10.7s | prob F1 0.788 AP 0.920
+14:35:36 INFO    experiment: [yago3_39k] Hard_Class_08 | HLogReg fold 1/5 | fit     7.2s | prob F1 0.790 AP 0.808
+14:35:43 INFO    experiment: [yago3_39k] Hard_Class_08 | HLogReg fold 2/5 | fit     6.7s | prob F1 0.785 AP 0.801
+14:35:48 INFO    experiment: [yago3_39k] Hard_Class_08 | HLogReg fold 3/5 | fit     5.4s | prob F1 0.781 AP 0.792
+14:35:55 INFO    experiment: [yago3_39k] Hard_Class_08 | HLogReg fold 4/5 | fit     6.8s | prob F1 0.783 AP 0.797
+14:36:03 INFO    experiment: [yago3_39k] Hard_Class_08 | HLogReg fold 5/5 | fit     7.9s | prob F1 0.780 AP 0.796
+14:36:03 INFO    experiment: [yago3_39k] Hard_Class_08: finished in 137s
+14:36:03 INFO    train_evaluate: [yago3_39k] Hard_Class_08 saved -- 18/20 targets done, 38 min elapsed, ~4 min left
+14:36:03 INFO    experiment: [yago3_39k] Hard_Class_09: started (37711 individuals, 256 features, 11729 positives)
+14:36:03 INFO    experiment: [yago3_39k] Hard_Class_09 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.683 AP 0.777 | axiom F1 0.485 (0.0s)
+14:36:03 INFO    experiment: [yago3_39k] Hard_Class_09 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.684 AP 0.773 | axiom F1 0.487 (0.0s)
+14:36:03 INFO    experiment: [yago3_39k] Hard_Class_09 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.661 AP 0.764 | axiom F1 0.484 (0.0s)
+14:36:03 INFO    experiment: [yago3_39k] Hard_Class_09 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.668 AP 0.767 | axiom F1 0.486 (0.0s)
+14:36:04 INFO    experiment: [yago3_39k] Hard_Class_09 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.670 AP 0.765 | axiom F1 0.484 (0.0s)
+14:36:07 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_VB   fold 1/5 | fit     3.5s | prob F1 0.892 AP 0.949 | axiom F1 0.785 (0.1s)
+14:36:11 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_VB   fold 2/5 | fit     3.8s | prob F1 0.899 AP 0.955 | axiom F1 0.789 (0.1s)
+14:36:16 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_VB   fold 3/5 | fit     4.6s | prob F1 0.893 AP 0.950 | axiom F1 0.790 (0.1s)
+14:36:21 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_VB   fold 4/5 | fit     4.6s | prob F1 0.898 AP 0.954 | axiom F1 0.795 (0.1s)
+14:36:25 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_VB   fold 5/5 | fit     4.2s | prob F1 0.895 AP 0.950 | axiom F1 0.798 (0.1s)
+14:36:27 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_EM   fold 1/5 | fit     1.6s | prob F1 0.783 AP 0.885 | axiom F1 0.688 (0.1s)
+14:36:29 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_EM   fold 2/5 | fit     1.6s | prob F1 0.799 AP 0.897 | axiom F1 0.679 (0.1s)
+14:36:30 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_EM   fold 3/5 | fit     1.5s | prob F1 0.785 AP 0.885 | axiom F1 0.682 (0.1s)
+14:36:32 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_EM   fold 4/5 | fit     1.4s | prob F1 0.801 AP 0.892 | axiom F1 0.691 (0.1s)
+14:36:34 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_EM   fold 5/5 | fit     1.6s | prob F1 0.800 AP 0.894 | axiom F1 0.695 (0.1s)
+14:36:35 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_GD   fold 1/5 | fit     1.4s | prob F1 0.677 AP 0.797 | axiom F1 0.527 (0.0s)
+14:36:36 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_GD   fold 2/5 | fit     1.0s | prob F1 0.712 AP 0.817 | axiom F1 0.536 (0.0s)
+14:36:37 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_GD   fold 3/5 | fit     1.0s | prob F1 0.657 AP 0.897 | axiom F1 0.748 (0.1s)
+14:36:38 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_GD   fold 4/5 | fit     1.0s | prob F1 0.677 AP 0.819 | axiom F1 0.533 (0.0s)
+14:36:39 INFO    experiment: [yago3_39k] Hard_Class_09 | HB_GD   fold 5/5 | fit     1.0s | prob F1 0.687 AP 0.867 | axiom F1 0.758 (0.1s)
+14:36:40 INFO    experiment: [yago3_39k] Hard_Class_09 | Tree    fold 1/5 | fit     0.1s | prob F1 0.742 AP 0.810
+14:36:40 INFO    experiment: [yago3_39k] Hard_Class_09 | Tree    fold 2/5 | fit     0.1s | prob F1 0.732 AP 0.805
+14:36:40 INFO    experiment: [yago3_39k] Hard_Class_09 | Tree    fold 3/5 | fit     0.1s | prob F1 0.718 AP 0.797
+14:36:40 INFO    experiment: [yago3_39k] Hard_Class_09 | Tree    fold 4/5 | fit     0.1s | prob F1 0.727 AP 0.805
+14:36:40 INFO    experiment: [yago3_39k] Hard_Class_09 | Tree    fold 5/5 | fit     0.1s | prob F1 0.726 AP 0.806
+14:36:51 INFO    experiment: [yago3_39k] Hard_Class_09 | LogReg  fold 1/5 | fit    10.4s | prob F1 0.907 AP 0.951
+14:37:01 INFO    experiment: [yago3_39k] Hard_Class_09 | LogReg  fold 2/5 | fit    10.5s | prob F1 0.913 AP 0.955
+14:37:12 INFO    experiment: [yago3_39k] Hard_Class_09 | LogReg  fold 3/5 | fit    10.5s | prob F1 0.908 AP 0.953
+14:37:22 INFO    experiment: [yago3_39k] Hard_Class_09 | LogReg  fold 4/5 | fit    10.6s | prob F1 0.909 AP 0.955
+14:37:33 INFO    experiment: [yago3_39k] Hard_Class_09 | LogReg  fold 5/5 | fit    10.7s | prob F1 0.911 AP 0.953
+14:37:40 INFO    experiment: [yago3_39k] Hard_Class_09 | HLogReg fold 1/5 | fit     7.1s | prob F1 0.000 AP 0.473
+14:37:47 INFO    experiment: [yago3_39k] Hard_Class_09 | HLogReg fold 2/5 | fit     6.4s | prob F1 0.000 AP 0.473
+14:37:54 INFO    experiment: [yago3_39k] Hard_Class_09 | HLogReg fold 3/5 | fit     7.5s | prob F1 0.000 AP 0.477
+14:38:01 INFO    experiment: [yago3_39k] Hard_Class_09 | HLogReg fold 4/5 | fit     7.0s | prob F1 0.000 AP 0.427
+14:38:07 INFO    experiment: [yago3_39k] Hard_Class_09 | HLogReg fold 5/5 | fit     5.8s | prob F1 0.000 AP 0.474
+14:38:07 INFO    experiment: [yago3_39k] Hard_Class_09: finished in 124s
+14:38:07 INFO    train_evaluate: [yago3_39k] Hard_Class_09 saved -- 19/20 targets done, 40 min elapsed, ~2 min left
+14:38:07 INFO    experiment: [yago3_39k] Hard_Class_10: started (37711 individuals, 256 features, 2514 positives)
+14:38:07 INFO    experiment: [yago3_39k] Hard_Class_10 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.348 AP 0.444 | axiom F1 0.512 (0.0s)
+14:38:07 INFO    experiment: [yago3_39k] Hard_Class_10 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.365 AP 0.440 | axiom F1 0.547 (0.0s)
+14:38:07 INFO    experiment: [yago3_39k] Hard_Class_10 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.350 AP 0.473 | axiom F1 0.537 (0.0s)
+14:38:07 INFO    experiment: [yago3_39k] Hard_Class_10 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.358 AP 0.440 | axiom F1 0.517 (0.0s)
+14:38:07 INFO    experiment: [yago3_39k] Hard_Class_10 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.380 AP 0.504 | axiom F1 0.569 (0.0s)
+14:38:13 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_VB   fold 1/5 | fit     5.7s | prob F1 0.621 AP 0.659 | axiom F1 0.507 (0.0s)
+14:38:19 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_VB   fold 2/5 | fit     5.3s | prob F1 0.664 AP 0.686 | axiom F1 0.547 (0.0s)
+14:38:23 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_VB   fold 3/5 | fit     4.7s | prob F1 0.605 AP 0.672 | axiom F1 0.548 (0.0s)
+14:38:28 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_VB   fold 4/5 | fit     4.5s | prob F1 0.618 AP 0.648 | axiom F1 0.525 (0.0s)
+14:38:34 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_VB   fold 5/5 | fit     5.4s | prob F1 0.683 AP 0.732 | axiom F1 0.569 (0.0s)
+14:38:35 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_EM   fold 1/5 | fit     1.4s | prob F1 0.577 AP 0.553 | axiom F1 0.507 (0.1s)
+14:38:37 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_EM   fold 2/5 | fit     2.1s | prob F1 0.582 AP 0.569 | axiom F1 0.547 (0.1s)
+14:38:39 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_EM   fold 3/5 | fit     1.9s | prob F1 0.539 AP 0.538 | axiom F1 0.548 (0.1s)
+14:38:41 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_EM   fold 4/5 | fit     1.4s | prob F1 0.611 AP 0.620 | axiom F1 0.525 (0.1s)
+14:38:43 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_EM   fold 5/5 | fit     2.2s | prob F1 0.664 AP 0.689 | axiom F1 0.569 (0.1s)
+14:38:44 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_GD   fold 1/5 | fit     1.0s | prob F1 0.314 AP 0.468 | axiom F1 0.507 (0.0s)
+14:38:46 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_GD   fold 2/5 | fit     1.4s | prob F1 0.308 AP 0.442 | axiom F1 0.547 (0.0s)
+14:38:47 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_GD   fold 3/5 | fit     1.0s | prob F1 0.377 AP 0.453 | axiom F1 0.548 (0.0s)
+14:38:48 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_GD   fold 4/5 | fit     1.0s | prob F1 0.309 AP 0.428 | axiom F1 0.525 (0.0s)
+14:38:49 INFO    experiment: [yago3_39k] Hard_Class_10 | HB_GD   fold 5/5 | fit     1.0s | prob F1 0.415 AP 0.495 | axiom F1 0.569 (0.0s)
+14:38:49 INFO    experiment: [yago3_39k] Hard_Class_10 | Tree    fold 1/5 | fit     0.1s | prob F1 0.530 AP 0.536
+14:38:49 INFO    experiment: [yago3_39k] Hard_Class_10 | Tree    fold 2/5 | fit     0.1s | prob F1 0.594 AP 0.588
+14:38:49 INFO    experiment: [yago3_39k] Hard_Class_10 | Tree    fold 3/5 | fit     0.1s | prob F1 0.601 AP 0.577
+14:38:50 INFO    experiment: [yago3_39k] Hard_Class_10 | Tree    fold 4/5 | fit     0.1s | prob F1 0.578 AP 0.559
+14:38:50 INFO    experiment: [yago3_39k] Hard_Class_10 | Tree    fold 5/5 | fit     0.1s | prob F1 0.630 AP 0.626
+14:39:00 INFO    experiment: [yago3_39k] Hard_Class_10 | LogReg  fold 1/5 | fit    10.6s | prob F1 0.664 AP 0.748
+14:39:11 INFO    experiment: [yago3_39k] Hard_Class_10 | LogReg  fold 2/5 | fit    10.7s | prob F1 0.705 AP 0.776
+14:39:21 INFO    experiment: [yago3_39k] Hard_Class_10 | LogReg  fold 3/5 | fit    10.5s | prob F1 0.664 AP 0.747
+14:39:32 INFO    experiment: [yago3_39k] Hard_Class_10 | LogReg  fold 4/5 | fit    10.6s | prob F1 0.646 AP 0.743
+14:39:43 INFO    experiment: [yago3_39k] Hard_Class_10 | LogReg  fold 5/5 | fit    10.7s | prob F1 0.733 AP 0.816
+14:39:50 INFO    experiment: [yago3_39k] Hard_Class_10 | HLogReg fold 1/5 | fit     7.5s | prob F1 0.000 AP 0.200
+14:39:57 INFO    experiment: [yago3_39k] Hard_Class_10 | HLogReg fold 2/5 | fit     6.3s | prob F1 0.000 AP 0.208
+14:40:04 INFO    experiment: [yago3_39k] Hard_Class_10 | HLogReg fold 3/5 | fit     6.7s | prob F1 0.000 AP 0.202
+14:40:11 INFO    experiment: [yago3_39k] Hard_Class_10 | HLogReg fold 4/5 | fit     7.9s | prob F1 0.000 AP 0.207
+14:40:18 INFO    experiment: [yago3_39k] Hard_Class_10 | HLogReg fold 5/5 | fit     6.4s | prob F1 0.000 AP 0.211
+14:40:18 INFO    experiment: [yago3_39k] Hard_Class_10: finished in 131s
+14:40:18 INFO    train_evaluate: [yago3_39k] Hard_Class_10 saved -- 20/20 targets done, 42 min elapsed, ~0 min left
+14:40:18 INFO    train_evaluate: [yago3_39k] results in /Users/navis/Sviluppo/spmjournal/sphm4kg/out/yago3_39k/mr05

@@ -1,0 +1,593 @@
+16:17:42 INFO    train_evaluate: Command: src/train_evaluate.py --datasets era_95 --missing-rate 0.5 --run-name mr05
+16:17:42 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/era_95
+16:17:42 INFO    MBM.pipeline: KG 'era_95': 18046 individuals, 121 features {'class': 41, 'some': 80, 'some_inv': 0, 'some_data': 0}, 508321 memberships, non-empty features: 77
+16:17:42 INFO    MBM.features: Feature selection: {'all': 121, 'kinds': 121, 'support': 76, 'deduplicated': 48, 'selected': 48}
+16:17:42 INFO    train_evaluate: [era_95] incompleteness: {'rate': 0.5, 'reclosure': True, 'memberships_available': 331205, 'hidden_raw': 0.49971, 'restored': 44763, 'hidden_effective': 0.36456}
+16:17:42 INFO    train_evaluate: [era_95] X = (18046, 48) after variable reduction (jdset), 15 targets
+16:17:42 INFO    train_evaluate: [era_95] Hard_Class_01: 4/5 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Hard_Class_02: 3/4 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Hard_Class_03: 4/4 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Hard_Class_04: 5/6 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Hard_Class_05: 2/3 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Simple_Class_01: 2/2 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Simple_Class_02: 4/4 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Simple_Class_03: 2/2 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Simple_Class_04: 2/2 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Simple_Class_05: 4/4 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Simple_Class_06: 2/2 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Simple_Class_07: 1/3 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Simple_Class_08: 1/2 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Simple_Class_09: 3/4 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] Simple_Class_10: 2/4 target literals in the model input
+16:17:42 INFO    train_evaluate: [era_95] training 15 targets x 7 models x 5 folds (1 jobs in parallel); progress is logged per model and fold
+16:17:42 INFO    experiment: [era_95] Hard_Class_01: started (18046 individuals, 48 features, 2030 positives)
+16:17:42 INFO    experiment: [era_95] Hard_Class_01 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.481 AP 0.706 | axiom F1 0.372 (0.0s)
+16:17:42 INFO    experiment: [era_95] Hard_Class_01 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.455 AP 0.666 | axiom F1 0.373 (0.0s)
+16:17:42 INFO    experiment: [era_95] Hard_Class_01 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.480 AP 0.670 | axiom F1 0.368 (0.0s)
+16:17:42 INFO    experiment: [era_95] Hard_Class_01 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.474 AP 0.715 | axiom F1 0.368 (0.0s)
+16:17:42 INFO    experiment: [era_95] Hard_Class_01 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.472 AP 0.708 | axiom F1 0.368 (0.0s)
+16:17:45 INFO    experiment: [era_95] Hard_Class_01 | HB_VB   fold 1/5 | fit     3.2s | prob F1 0.757 AP 0.799 | axiom F1 0.362 (0.1s)
+16:17:48 INFO    experiment: [era_95] Hard_Class_01 | HB_VB   fold 2/5 | fit     2.8s | prob F1 0.719 AP 0.772 | axiom F1 0.373 (0.1s)
+16:17:51 INFO    experiment: [era_95] Hard_Class_01 | HB_VB   fold 3/5 | fit     3.0s | prob F1 0.718 AP 0.786 | axiom F1 0.373 (0.1s)
+16:17:54 INFO    experiment: [era_95] Hard_Class_01 | HB_VB   fold 4/5 | fit     2.9s | prob F1 0.764 AP 0.819 | axiom F1 0.370 (0.1s)
+16:17:57 INFO    experiment: [era_95] Hard_Class_01 | HB_VB   fold 5/5 | fit     3.2s | prob F1 0.756 AP 0.809 | axiom F1 0.379 (0.1s)
+16:17:58 INFO    experiment: [era_95] Hard_Class_01 | HB_EM   fold 1/5 | fit     0.4s | prob F1 0.746 AP 0.766 | axiom F1 0.362 (0.1s)
+16:17:58 INFO    experiment: [era_95] Hard_Class_01 | HB_EM   fold 2/5 | fit     0.2s | prob F1 0.701 AP 0.733 | axiom F1 0.376 (0.1s)
+16:17:59 INFO    experiment: [era_95] Hard_Class_01 | HB_EM   fold 3/5 | fit     0.4s | prob F1 0.715 AP 0.745 | axiom F1 0.369 (0.1s)
+16:17:59 INFO    experiment: [era_95] Hard_Class_01 | HB_EM   fold 4/5 | fit     0.4s | prob F1 0.740 AP 0.788 | axiom F1 0.369 (0.1s)
+16:17:59 INFO    experiment: [era_95] Hard_Class_01 | HB_EM   fold 5/5 | fit     0.3s | prob F1 0.746 AP 0.770 | axiom F1 0.373 (0.1s)
+16:18:01 INFO    experiment: [era_95] Hard_Class_01 | HB_GD   fold 1/5 | fit     1.4s | prob F1 0.729 AP 0.764 | axiom F1 0.372 (0.0s)
+16:18:02 INFO    experiment: [era_95] Hard_Class_01 | HB_GD   fold 2/5 | fit     0.6s | prob F1 0.675 AP 0.728 | axiom F1 0.373 (0.0s)
+16:18:02 INFO    experiment: [era_95] Hard_Class_01 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.720 AP 0.766 | axiom F1 0.390 (0.0s)
+16:18:03 INFO    experiment: [era_95] Hard_Class_01 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.759 AP 0.819 | axiom F1 0.368 (0.0s)
+16:18:03 INFO    experiment: [era_95] Hard_Class_01 | HB_GD   fold 5/5 | fit     0.6s | prob F1 0.715 AP 0.777 | axiom F1 0.373 (0.0s)
+16:18:03 INFO    experiment: [era_95] Hard_Class_01 | Tree    fold 1/5 | fit     0.0s | prob F1 0.604 AP 0.555
+16:18:04 INFO    experiment: [era_95] Hard_Class_01 | Tree    fold 2/5 | fit     0.0s | prob F1 0.556 AP 0.514
+16:18:04 INFO    experiment: [era_95] Hard_Class_01 | Tree    fold 3/5 | fit     0.0s | prob F1 0.572 AP 0.532
+16:18:04 INFO    experiment: [era_95] Hard_Class_01 | Tree    fold 4/5 | fit     0.0s | prob F1 0.625 AP 0.573
+16:18:04 INFO    experiment: [era_95] Hard_Class_01 | Tree    fold 5/5 | fit     0.0s | prob F1 0.576 AP 0.532
+16:18:04 INFO    experiment: [era_95] Hard_Class_01 | LogReg  fold 1/5 | fit     0.6s | prob F1 0.744 AP 0.792
+16:18:05 INFO    experiment: [era_95] Hard_Class_01 | LogReg  fold 2/5 | fit     0.6s | prob F1 0.717 AP 0.765
+16:18:05 INFO    experiment: [era_95] Hard_Class_01 | LogReg  fold 3/5 | fit     0.6s | prob F1 0.731 AP 0.777
+16:18:06 INFO    experiment: [era_95] Hard_Class_01 | LogReg  fold 4/5 | fit     0.5s | prob F1 0.757 AP 0.827
+16:18:07 INFO    experiment: [era_95] Hard_Class_01 | LogReg  fold 5/5 | fit     0.6s | prob F1 0.736 AP 0.791
+16:18:10 INFO    experiment: [era_95] Hard_Class_01 | HLogReg fold 1/5 | fit     3.3s | prob F1 0.620 AP 0.622
+16:18:13 INFO    experiment: [era_95] Hard_Class_01 | HLogReg fold 2/5 | fit     3.4s | prob F1 0.604 AP 0.572
+16:18:17 INFO    experiment: [era_95] Hard_Class_01 | HLogReg fold 3/5 | fit     3.5s | prob F1 0.601 AP 0.584
+16:18:20 INFO    experiment: [era_95] Hard_Class_01 | HLogReg fold 4/5 | fit     3.5s | prob F1 0.590 AP 0.590
+16:18:24 INFO    experiment: [era_95] Hard_Class_01 | HLogReg fold 5/5 | fit     3.4s | prob F1 0.617 AP 0.600
+16:18:24 INFO    experiment: [era_95] Hard_Class_01: finished in 42s
+16:18:24 INFO    train_evaluate: [era_95] Hard_Class_01 saved -- 1/15 targets done, 1 min elapsed, ~10 min left
+16:18:24 INFO    experiment: [era_95] Hard_Class_02: started (18046 individuals, 48 features, 5327 positives)
+16:18:24 INFO    experiment: [era_95] Hard_Class_02 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.735 AP 0.805 | axiom F1 0.722 (0.0s)
+16:18:24 INFO    experiment: [era_95] Hard_Class_02 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.735 AP 0.811 | axiom F1 0.708 (0.0s)
+16:18:24 INFO    experiment: [era_95] Hard_Class_02 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.729 AP 0.797 | axiom F1 0.710 (0.0s)
+16:18:24 INFO    experiment: [era_95] Hard_Class_02 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.747 AP 0.818 | axiom F1 0.721 (0.0s)
+16:18:24 INFO    experiment: [era_95] Hard_Class_02 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.748 AP 0.801 | axiom F1 0.722 (0.0s)
+16:18:27 INFO    experiment: [era_95] Hard_Class_02 | HB_VB   fold 1/5 | fit     3.3s | prob F1 0.855 AP 0.937 | axiom F1 0.738 (0.1s)
+16:18:31 INFO    experiment: [era_95] Hard_Class_02 | HB_VB   fold 2/5 | fit     3.4s | prob F1 0.849 AP 0.936 | axiom F1 0.735 (0.1s)
+16:18:34 INFO    experiment: [era_95] Hard_Class_02 | HB_VB   fold 3/5 | fit     3.3s | prob F1 0.835 AP 0.929 | axiom F1 0.727 (0.1s)
+16:18:38 INFO    experiment: [era_95] Hard_Class_02 | HB_VB   fold 4/5 | fit     3.3s | prob F1 0.834 AP 0.926 | axiom F1 0.746 (0.1s)
+16:18:41 INFO    experiment: [era_95] Hard_Class_02 | HB_VB   fold 5/5 | fit     3.2s | prob F1 0.832 AP 0.926 | axiom F1 0.744 (0.1s)
+16:18:42 INFO    experiment: [era_95] Hard_Class_02 | HB_EM   fold 1/5 | fit     0.5s | prob F1 0.847 AP 0.938 | axiom F1 0.738 (0.1s)
+16:18:42 INFO    experiment: [era_95] Hard_Class_02 | HB_EM   fold 2/5 | fit     0.4s | prob F1 0.857 AP 0.941 | axiom F1 0.735 (0.1s)
+16:18:43 INFO    experiment: [era_95] Hard_Class_02 | HB_EM   fold 3/5 | fit     0.5s | prob F1 0.835 AP 0.931 | axiom F1 0.727 (0.1s)
+16:18:43 INFO    experiment: [era_95] Hard_Class_02 | HB_EM   fold 4/5 | fit     0.5s | prob F1 0.843 AP 0.939 | axiom F1 0.746 (0.1s)
+16:18:44 INFO    experiment: [era_95] Hard_Class_02 | HB_EM   fold 5/5 | fit     0.4s | prob F1 0.830 AP 0.927 | axiom F1 0.744 (0.1s)
+16:18:44 INFO    experiment: [era_95] Hard_Class_02 | HB_GD   fold 1/5 | fit     0.6s | prob F1 0.852 AP 0.918 | axiom F1 0.738 (0.0s)
+16:18:45 INFO    experiment: [era_95] Hard_Class_02 | HB_GD   fold 2/5 | fit     0.6s | prob F1 0.859 AP 0.935 | axiom F1 0.735 (0.0s)
+16:18:46 INFO    experiment: [era_95] Hard_Class_02 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.799 AP 0.890 | axiom F1 0.710 (0.0s)
+16:18:46 INFO    experiment: [era_95] Hard_Class_02 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.773 AP 0.902 | axiom F1 0.738 (0.0s)
+16:18:47 INFO    experiment: [era_95] Hard_Class_02 | HB_GD   fold 5/5 | fit     0.6s | prob F1 0.841 AP 0.927 | axiom F1 0.744 (0.0s)
+16:18:47 INFO    experiment: [era_95] Hard_Class_02 | Tree    fold 1/5 | fit     0.0s | prob F1 0.708 AP 0.787
+16:18:47 INFO    experiment: [era_95] Hard_Class_02 | Tree    fold 2/5 | fit     0.0s | prob F1 0.712 AP 0.793
+16:18:47 INFO    experiment: [era_95] Hard_Class_02 | Tree    fold 3/5 | fit     0.0s | prob F1 0.712 AP 0.794
+16:18:47 INFO    experiment: [era_95] Hard_Class_02 | Tree    fold 4/5 | fit     0.0s | prob F1 0.691 AP 0.787
+16:18:47 INFO    experiment: [era_95] Hard_Class_02 | Tree    fold 5/5 | fit     0.0s | prob F1 0.691 AP 0.782
+16:18:48 INFO    experiment: [era_95] Hard_Class_02 | LogReg  fold 1/5 | fit     0.7s | prob F1 0.805 AP 0.905
+16:18:48 INFO    experiment: [era_95] Hard_Class_02 | LogReg  fold 2/5 | fit     0.4s | prob F1 0.819 AP 0.916
+16:18:49 INFO    experiment: [era_95] Hard_Class_02 | LogReg  fold 3/5 | fit     0.5s | prob F1 0.803 AP 0.899
+16:18:49 INFO    experiment: [era_95] Hard_Class_02 | LogReg  fold 4/5 | fit     0.4s | prob F1 0.803 AP 0.900
+16:18:50 INFO    experiment: [era_95] Hard_Class_02 | LogReg  fold 5/5 | fit     0.4s | prob F1 0.801 AP 0.901
+16:18:53 INFO    experiment: [era_95] Hard_Class_02 | HLogReg fold 1/5 | fit     3.6s | prob F1 0.706 AP 0.862
+16:18:57 INFO    experiment: [era_95] Hard_Class_02 | HLogReg fold 2/5 | fit     3.7s | prob F1 0.706 AP 0.861
+16:19:00 INFO    experiment: [era_95] Hard_Class_02 | HLogReg fold 3/5 | fit     3.2s | prob F1 0.719 AP 0.864
+16:19:04 INFO    experiment: [era_95] Hard_Class_02 | HLogReg fold 4/5 | fit     3.5s | prob F1 0.731 AP 0.867
+16:19:08 INFO    experiment: [era_95] Hard_Class_02 | HLogReg fold 5/5 | fit     3.8s | prob F1 0.715 AP 0.859
+16:19:08 INFO    experiment: [era_95] Hard_Class_02: finished in 44s
+16:19:08 INFO    train_evaluate: [era_95] Hard_Class_02 saved -- 2/15 targets done, 1 min elapsed, ~9 min left
+16:19:08 INFO    experiment: [era_95] Hard_Class_03: started (18046 individuals, 48 features, 6635 positives)
+16:19:08 INFO    experiment: [era_95] Hard_Class_03 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.842 AP 0.873 | axiom F1 0.799 (0.0s)
+16:19:08 INFO    experiment: [era_95] Hard_Class_03 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.842 AP 0.884 | axiom F1 0.796 (0.0s)
+16:19:08 INFO    experiment: [era_95] Hard_Class_03 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.840 AP 0.867 | axiom F1 0.806 (0.0s)
+16:19:08 INFO    experiment: [era_95] Hard_Class_03 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.852 AP 0.881 | axiom F1 0.811 (0.0s)
+16:19:08 INFO    experiment: [era_95] Hard_Class_03 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.841 AP 0.873 | axiom F1 0.804 (0.0s)
+16:19:11 INFO    experiment: [era_95] Hard_Class_03 | HB_VB   fold 1/5 | fit     3.3s | prob F1 0.881 AP 0.934 | axiom F1 0.799 (0.1s)
+16:19:14 INFO    experiment: [era_95] Hard_Class_03 | HB_VB   fold 2/5 | fit     2.9s | prob F1 0.874 AP 0.935 | axiom F1 0.836 (0.1s)
+16:19:17 INFO    experiment: [era_95] Hard_Class_03 | HB_VB   fold 3/5 | fit     2.9s | prob F1 0.878 AP 0.928 | axiom F1 0.822 (0.1s)
+16:19:20 INFO    experiment: [era_95] Hard_Class_03 | HB_VB   fold 4/5 | fit     3.0s | prob F1 0.892 AP 0.943 | axiom F1 0.811 (0.1s)
+16:19:24 INFO    experiment: [era_95] Hard_Class_03 | HB_VB   fold 5/5 | fit     3.2s | prob F1 0.885 AP 0.940 | axiom F1 0.838 (0.1s)
+16:19:24 INFO    experiment: [era_95] Hard_Class_03 | HB_EM   fold 1/5 | fit     0.4s | prob F1 0.891 AP 0.944 | axiom F1 0.839 (0.1s)
+16:19:25 INFO    experiment: [era_95] Hard_Class_03 | HB_EM   fold 2/5 | fit     0.4s | prob F1 0.887 AP 0.939 | axiom F1 0.836 (0.0s)
+16:19:25 INFO    experiment: [era_95] Hard_Class_03 | HB_EM   fold 3/5 | fit     0.4s | prob F1 0.883 AP 0.935 | axiom F1 0.837 (0.1s)
+16:19:26 INFO    experiment: [era_95] Hard_Class_03 | HB_EM   fold 4/5 | fit     0.3s | prob F1 0.899 AP 0.946 | axiom F1 0.847 (0.0s)
+16:19:26 INFO    experiment: [era_95] Hard_Class_03 | HB_EM   fold 5/5 | fit     0.4s | prob F1 0.889 AP 0.936 | axiom F1 0.838 (0.1s)
+16:19:27 INFO    experiment: [era_95] Hard_Class_03 | HB_GD   fold 1/5 | fit     0.6s | prob F1 0.846 AP 0.904 | axiom F1 0.794 (0.0s)
+16:19:27 INFO    experiment: [era_95] Hard_Class_03 | HB_GD   fold 2/5 | fit     0.6s | prob F1 0.841 AP 0.914 | axiom F1 0.836 (0.0s)
+16:19:28 INFO    experiment: [era_95] Hard_Class_03 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.851 AP 0.914 | axiom F1 0.837 (0.0s)
+16:19:29 INFO    experiment: [era_95] Hard_Class_03 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.855 AP 0.926 | axiom F1 0.847 (0.0s)
+16:19:29 INFO    experiment: [era_95] Hard_Class_03 | HB_GD   fold 5/5 | fit     0.6s | prob F1 0.853 AP 0.911 | axiom F1 0.838 (0.0s)
+16:19:30 INFO    experiment: [era_95] Hard_Class_03 | Tree    fold 1/5 | fit     0.0s | prob F1 0.859 AP 0.803
+16:19:30 INFO    experiment: [era_95] Hard_Class_03 | Tree    fold 2/5 | fit     0.0s | prob F1 0.860 AP 0.810
+16:19:30 INFO    experiment: [era_95] Hard_Class_03 | Tree    fold 3/5 | fit     0.0s | prob F1 0.857 AP 0.803
+16:19:30 INFO    experiment: [era_95] Hard_Class_03 | Tree    fold 4/5 | fit     0.0s | prob F1 0.869 AP 0.820
+16:19:30 INFO    experiment: [era_95] Hard_Class_03 | Tree    fold 5/5 | fit     0.0s | prob F1 0.859 AP 0.812
+16:19:30 INFO    experiment: [era_95] Hard_Class_03 | LogReg  fold 1/5 | fit     0.4s | prob F1 0.880 AP 0.929
+16:19:30 INFO    experiment: [era_95] Hard_Class_03 | LogReg  fold 2/5 | fit     0.2s | prob F1 0.862 AP 0.931
+16:19:31 INFO    experiment: [era_95] Hard_Class_03 | LogReg  fold 3/5 | fit     0.3s | prob F1 0.861 AP 0.916
+16:19:31 INFO    experiment: [era_95] Hard_Class_03 | LogReg  fold 4/5 | fit     0.6s | prob F1 0.878 AP 0.938
+16:19:32 INFO    experiment: [era_95] Hard_Class_03 | LogReg  fold 5/5 | fit     0.5s | prob F1 0.878 AP 0.938
+16:19:35 INFO    experiment: [era_95] Hard_Class_03 | HLogReg fold 1/5 | fit     3.6s | prob F1 0.867 AP 0.863
+16:19:39 INFO    experiment: [era_95] Hard_Class_03 | HLogReg fold 2/5 | fit     3.5s | prob F1 0.869 AP 0.870
+16:19:42 INFO    experiment: [era_95] Hard_Class_03 | HLogReg fold 3/5 | fit     3.5s | prob F1 0.868 AP 0.862
+16:19:46 INFO    experiment: [era_95] Hard_Class_03 | HLogReg fold 4/5 | fit     3.1s | prob F1 0.854 AP 0.862
+16:19:49 INFO    experiment: [era_95] Hard_Class_03 | HLogReg fold 5/5 | fit     3.5s | prob F1 0.867 AP 0.862
+16:19:49 INFO    experiment: [era_95] Hard_Class_03: finished in 42s
+16:19:49 INFO    train_evaluate: [era_95] Hard_Class_03 saved -- 3/15 targets done, 2 min elapsed, ~9 min left
+16:19:49 INFO    experiment: [era_95] Hard_Class_04: started (18046 individuals, 48 features, 1496 positives)
+16:19:49 INFO    experiment: [era_95] Hard_Class_04 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.395 AP 0.539 | axiom F1 0.287 (0.0s)
+16:19:49 INFO    experiment: [era_95] Hard_Class_04 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.400 AP 0.600 | axiom F1 0.286 (0.0s)
+16:19:49 INFO    experiment: [era_95] Hard_Class_04 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.412 AP 0.572 | axiom F1 0.297 (0.0s)
+16:19:49 INFO    experiment: [era_95] Hard_Class_04 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.399 AP 0.572 | axiom F1 0.290 (0.0s)
+16:19:49 INFO    experiment: [era_95] Hard_Class_04 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.387 AP 0.497 | axiom F1 0.283 (0.0s)
+16:19:53 INFO    experiment: [era_95] Hard_Class_04 | HB_VB   fold 1/5 | fit     3.1s | prob F1 0.708 AP 0.740 | axiom F1 0.287 (0.0s)
+16:19:56 INFO    experiment: [era_95] Hard_Class_04 | HB_VB   fold 2/5 | fit     3.1s | prob F1 0.701 AP 0.767 | axiom F1 0.286 (0.0s)
+16:19:58 INFO    experiment: [era_95] Hard_Class_04 | HB_VB   fold 3/5 | fit     2.6s | prob F1 0.719 AP 0.785 | axiom F1 0.297 (0.0s)
+16:20:02 INFO    experiment: [era_95] Hard_Class_04 | HB_VB   fold 4/5 | fit     3.4s | prob F1 0.646 AP 0.732 | axiom F1 0.300 (0.0s)
+16:20:05 INFO    experiment: [era_95] Hard_Class_04 | HB_VB   fold 5/5 | fit     3.3s | prob F1 0.643 AP 0.697 | axiom F1 0.283 (0.0s)
+16:20:06 INFO    experiment: [era_95] Hard_Class_04 | HB_EM   fold 1/5 | fit     0.3s | prob F1 0.722 AP 0.751 | axiom F1 0.287 (0.1s)
+16:20:06 INFO    experiment: [era_95] Hard_Class_04 | HB_EM   fold 2/5 | fit     0.3s | prob F1 0.700 AP 0.768 | axiom F1 0.286 (0.1s)
+16:20:07 INFO    experiment: [era_95] Hard_Class_04 | HB_EM   fold 3/5 | fit     0.3s | prob F1 0.646 AP 0.738 | axiom F1 0.297 (0.1s)
+16:20:07 INFO    experiment: [era_95] Hard_Class_04 | HB_EM   fold 4/5 | fit     0.5s | prob F1 0.664 AP 0.741 | axiom F1 0.300 (0.1s)
+16:20:07 INFO    experiment: [era_95] Hard_Class_04 | HB_EM   fold 5/5 | fit     0.2s | prob F1 0.619 AP 0.687 | axiom F1 0.283 (0.1s)
+16:20:08 INFO    experiment: [era_95] Hard_Class_04 | HB_GD   fold 1/5 | fit     0.6s | prob F1 0.630 AP 0.721 | axiom F1 0.287 (0.0s)
+16:20:09 INFO    experiment: [era_95] Hard_Class_04 | HB_GD   fold 2/5 | fit     0.6s | prob F1 0.662 AP 0.744 | axiom F1 0.286 (0.0s)
+16:20:09 INFO    experiment: [era_95] Hard_Class_04 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.673 AP 0.752 | axiom F1 0.297 (0.0s)
+16:20:10 INFO    experiment: [era_95] Hard_Class_04 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.634 AP 0.731 | axiom F1 0.290 (0.0s)
+16:20:11 INFO    experiment: [era_95] Hard_Class_04 | HB_GD   fold 5/5 | fit     0.6s | prob F1 0.592 AP 0.681 | axiom F1 0.283 (0.0s)
+16:20:11 INFO    experiment: [era_95] Hard_Class_04 | Tree    fold 1/5 | fit     0.0s | prob F1 0.642 AP 0.542
+16:20:11 INFO    experiment: [era_95] Hard_Class_04 | Tree    fold 2/5 | fit     0.0s | prob F1 0.647 AP 0.554
+16:20:11 INFO    experiment: [era_95] Hard_Class_04 | Tree    fold 3/5 | fit     0.0s | prob F1 0.642 AP 0.550
+16:20:11 INFO    experiment: [era_95] Hard_Class_04 | Tree    fold 4/5 | fit     0.0s | prob F1 0.607 AP 0.502
+16:20:11 INFO    experiment: [era_95] Hard_Class_04 | Tree    fold 5/5 | fit     0.0s | prob F1 0.596 AP 0.499
+16:20:11 INFO    experiment: [era_95] Hard_Class_04 | LogReg  fold 1/5 | fit     0.4s | prob F1 0.718 AP 0.733
+16:20:12 INFO    experiment: [era_95] Hard_Class_04 | LogReg  fold 2/5 | fit     0.5s | prob F1 0.720 AP 0.753
+16:20:13 INFO    experiment: [era_95] Hard_Class_04 | LogReg  fold 3/5 | fit     0.8s | prob F1 0.719 AP 0.761
+16:20:13 INFO    experiment: [era_95] Hard_Class_04 | LogReg  fold 4/5 | fit     0.4s | prob F1 0.689 AP 0.728
+16:20:13 INFO    experiment: [era_95] Hard_Class_04 | LogReg  fold 5/5 | fit     0.4s | prob F1 0.658 AP 0.707
+16:20:17 INFO    experiment: [era_95] Hard_Class_04 | HLogReg fold 1/5 | fit     3.6s | prob F1 0.429 AP 0.553
+16:20:21 INFO    experiment: [era_95] Hard_Class_04 | HLogReg fold 2/5 | fit     3.6s | prob F1 0.000 AP 0.460
+16:20:24 INFO    experiment: [era_95] Hard_Class_04 | HLogReg fold 3/5 | fit     3.5s | prob F1 0.472 AP 0.630
+16:20:28 INFO    experiment: [era_95] Hard_Class_04 | HLogReg fold 4/5 | fit     3.7s | prob F1 0.460 AP 0.591
+16:20:31 INFO    experiment: [era_95] Hard_Class_04 | HLogReg fold 5/5 | fit     3.5s | prob F1 0.352 AP 0.498
+16:20:31 INFO    experiment: [era_95] Hard_Class_04: finished in 42s
+16:20:31 INFO    train_evaluate: [era_95] Hard_Class_04 saved -- 4/15 targets done, 3 min elapsed, ~8 min left
+16:20:31 INFO    experiment: [era_95] Hard_Class_05: started (18046 individuals, 48 features, 1328 positives)
+16:20:31 INFO    experiment: [era_95] Hard_Class_05 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.397 AP 0.585 | axiom F1 0.268 (0.0s)
+16:20:31 INFO    experiment: [era_95] Hard_Class_05 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.423 AP 0.568 | axiom F1 0.259 (0.0s)
+16:20:32 INFO    experiment: [era_95] Hard_Class_05 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.425 AP 0.556 | axiom F1 0.267 (0.0s)
+16:20:32 INFO    experiment: [era_95] Hard_Class_05 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.390 AP 0.585 | axiom F1 0.256 (0.0s)
+16:20:32 INFO    experiment: [era_95] Hard_Class_05 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.415 AP 0.593 | axiom F1 0.269 (0.0s)
+16:20:35 INFO    experiment: [era_95] Hard_Class_05 | HB_VB   fold 1/5 | fit     3.2s | prob F1 0.703 AP 0.740 | axiom F1 0.268 (0.0s)
+16:20:38 INFO    experiment: [era_95] Hard_Class_05 | HB_VB   fold 2/5 | fit     2.8s | prob F1 0.702 AP 0.756 | axiom F1 0.259 (0.1s)
+16:20:41 INFO    experiment: [era_95] Hard_Class_05 | HB_VB   fold 3/5 | fit     3.0s | prob F1 0.651 AP 0.718 | axiom F1 0.267 (0.0s)
+16:20:44 INFO    experiment: [era_95] Hard_Class_05 | HB_VB   fold 4/5 | fit     3.0s | prob F1 0.744 AP 0.792 | axiom F1 0.256 (0.0s)
+16:20:47 INFO    experiment: [era_95] Hard_Class_05 | HB_VB   fold 5/5 | fit     3.0s | prob F1 0.731 AP 0.792 | axiom F1 0.262 (0.1s)
+16:20:48 INFO    experiment: [era_95] Hard_Class_05 | HB_EM   fold 1/5 | fit     0.5s | prob F1 0.704 AP 0.735 | axiom F1 0.262 (0.1s)
+16:20:48 INFO    experiment: [era_95] Hard_Class_05 | HB_EM   fold 2/5 | fit     0.4s | prob F1 0.702 AP 0.769 | axiom F1 0.259 (0.1s)
+16:20:49 INFO    experiment: [era_95] Hard_Class_05 | HB_EM   fold 3/5 | fit     0.4s | prob F1 0.670 AP 0.727 | axiom F1 0.267 (0.1s)
+16:20:49 INFO    experiment: [era_95] Hard_Class_05 | HB_EM   fold 4/5 | fit     0.4s | prob F1 0.678 AP 0.775 | axiom F1 0.256 (0.1s)
+16:20:49 INFO    experiment: [era_95] Hard_Class_05 | HB_EM   fold 5/5 | fit     0.3s | prob F1 0.683 AP 0.756 | axiom F1 0.262 (0.1s)
+16:20:50 INFO    experiment: [era_95] Hard_Class_05 | HB_GD   fold 1/5 | fit     0.6s | prob F1 0.615 AP 0.696 | axiom F1 0.268 (0.0s)
+16:20:51 INFO    experiment: [era_95] Hard_Class_05 | HB_GD   fold 2/5 | fit     0.6s | prob F1 0.649 AP 0.746 | axiom F1 0.259 (0.0s)
+16:20:51 INFO    experiment: [era_95] Hard_Class_05 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.611 AP 0.702 | axiom F1 0.267 (0.0s)
+16:20:52 INFO    experiment: [era_95] Hard_Class_05 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.607 AP 0.738 | axiom F1 0.256 (0.0s)
+16:20:53 INFO    experiment: [era_95] Hard_Class_05 | HB_GD   fold 5/5 | fit     0.6s | prob F1 0.663 AP 0.750 | axiom F1 0.269 (0.0s)
+16:20:53 INFO    experiment: [era_95] Hard_Class_05 | Tree    fold 1/5 | fit     0.0s | prob F1 0.626 AP 0.522
+16:20:53 INFO    experiment: [era_95] Hard_Class_05 | Tree    fold 2/5 | fit     0.0s | prob F1 0.630 AP 0.526
+16:20:53 INFO    experiment: [era_95] Hard_Class_05 | Tree    fold 3/5 | fit     0.0s | prob F1 0.619 AP 0.511
+16:20:53 INFO    experiment: [era_95] Hard_Class_05 | Tree    fold 4/5 | fit     0.0s | prob F1 0.659 AP 0.543
+16:20:53 INFO    experiment: [era_95] Hard_Class_05 | Tree    fold 5/5 | fit     0.0s | prob F1 0.648 AP 0.546
+16:20:54 INFO    experiment: [era_95] Hard_Class_05 | LogReg  fold 1/5 | fit     0.7s | prob F1 0.685 AP 0.749
+16:20:54 INFO    experiment: [era_95] Hard_Class_05 | LogReg  fold 2/5 | fit     0.7s | prob F1 0.697 AP 0.766
+16:20:55 INFO    experiment: [era_95] Hard_Class_05 | LogReg  fold 3/5 | fit     0.7s | prob F1 0.667 AP 0.747
+16:20:56 INFO    experiment: [era_95] Hard_Class_05 | LogReg  fold 4/5 | fit     0.6s | prob F1 0.725 AP 0.784
+16:20:57 INFO    experiment: [era_95] Hard_Class_05 | LogReg  fold 5/5 | fit     0.7s | prob F1 0.711 AP 0.775
+16:21:00 INFO    experiment: [era_95] Hard_Class_05 | HLogReg fold 1/5 | fit     3.5s | prob F1 0.490 AP 0.584
+16:21:04 INFO    experiment: [era_95] Hard_Class_05 | HLogReg fold 2/5 | fit     3.5s | prob F1 0.000 AP 0.622
+16:21:07 INFO    experiment: [era_95] Hard_Class_05 | HLogReg fold 3/5 | fit     3.3s | prob F1 0.000 AP 0.578
+16:21:10 INFO    experiment: [era_95] Hard_Class_05 | HLogReg fold 4/5 | fit     3.3s | prob F1 0.488 AP 0.630
+16:21:14 INFO    experiment: [era_95] Hard_Class_05 | HLogReg fold 5/5 | fit     3.8s | prob F1 0.503 AP 0.640
+16:21:14 INFO    experiment: [era_95] Hard_Class_05: finished in 43s
+16:21:14 INFO    train_evaluate: [era_95] Hard_Class_05 saved -- 5/15 targets done, 4 min elapsed, ~7 min left
+16:21:14 INFO    experiment: [era_95] Simple_Class_01: started (18046 individuals, 48 features, 2449 positives)
+16:21:14 INFO    experiment: [era_95] Simple_Class_01 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.576 AP 0.918 | axiom F1 0.437 (0.0s)
+16:21:14 INFO    experiment: [era_95] Simple_Class_01 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.569 AP 0.936 | axiom F1 0.422 (0.0s)
+16:21:14 INFO    experiment: [era_95] Simple_Class_01 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.589 AP 0.925 | axiom F1 0.433 (0.0s)
+16:21:14 INFO    experiment: [era_95] Simple_Class_01 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.609 AP 0.935 | axiom F1 0.427 (0.0s)
+16:21:14 INFO    experiment: [era_95] Simple_Class_01 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.583 AP 0.932 | axiom F1 0.435 (0.0s)
+16:21:17 INFO    experiment: [era_95] Simple_Class_01 | HB_VB   fold 1/5 | fit     3.1s | prob F1 0.897 AP 0.953 | axiom F1 0.504 (0.1s)
+16:21:20 INFO    experiment: [era_95] Simple_Class_01 | HB_VB   fold 2/5 | fit     3.0s | prob F1 0.913 AP 0.956 | axiom F1 0.431 (0.1s)
+16:21:24 INFO    experiment: [era_95] Simple_Class_01 | HB_VB   fold 3/5 | fit     3.0s | prob F1 0.919 AP 0.957 | axiom F1 0.431 (0.1s)
+16:21:27 INFO    experiment: [era_95] Simple_Class_01 | HB_VB   fold 4/5 | fit     3.0s | prob F1 0.910 AP 0.961 | axiom F1 0.435 (0.1s)
+16:21:30 INFO    experiment: [era_95] Simple_Class_01 | HB_VB   fold 5/5 | fit     2.9s | prob F1 0.920 AP 0.965 | axiom F1 0.458 (0.1s)
+16:21:31 INFO    experiment: [era_95] Simple_Class_01 | HB_EM   fold 1/5 | fit     0.6s | prob F1 0.914 AP 0.957 | axiom F1 0.463 (0.1s)
+16:21:32 INFO    experiment: [era_95] Simple_Class_01 | HB_EM   fold 2/5 | fit     1.0s | prob F1 0.924 AP 0.958 | axiom F1 0.422 (0.1s)
+16:21:32 INFO    experiment: [era_95] Simple_Class_01 | HB_EM   fold 3/5 | fit     0.4s | prob F1 0.919 AP 0.954 | axiom F1 0.445 (0.1s)
+16:21:33 INFO    experiment: [era_95] Simple_Class_01 | HB_EM   fold 4/5 | fit     0.5s | prob F1 0.934 AP 0.967 | axiom F1 0.430 (0.1s)
+16:21:33 INFO    experiment: [era_95] Simple_Class_01 | HB_EM   fold 5/5 | fit     0.4s | prob F1 0.934 AP 0.964 | axiom F1 0.475 (0.0s)
+16:21:34 INFO    experiment: [era_95] Simple_Class_01 | HB_GD   fold 1/5 | fit     0.6s | prob F1 0.891 AP 0.940 | axiom F1 0.490 (0.0s)
+16:21:35 INFO    experiment: [era_95] Simple_Class_01 | HB_GD   fold 2/5 | fit     1.3s | prob F1 0.927 AP 0.961 | axiom F1 0.422 (0.0s)
+16:21:36 INFO    experiment: [era_95] Simple_Class_01 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.901 AP 0.951 | axiom F1 0.488 (0.0s)
+16:21:37 INFO    experiment: [era_95] Simple_Class_01 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.899 AP 0.957 | axiom F1 0.504 (0.0s)
+16:21:37 INFO    experiment: [era_95] Simple_Class_01 | HB_GD   fold 5/5 | fit     0.6s | prob F1 0.894 AP 0.953 | axiom F1 0.552 (0.0s)
+16:21:37 INFO    experiment: [era_95] Simple_Class_01 | Tree    fold 1/5 | fit     0.0s | prob F1 0.795 AP 0.751
+16:21:37 INFO    experiment: [era_95] Simple_Class_01 | Tree    fold 2/5 | fit     0.0s | prob F1 0.790 AP 0.743
+16:21:37 INFO    experiment: [era_95] Simple_Class_01 | Tree    fold 3/5 | fit     0.0s | prob F1 0.793 AP 0.750
+16:21:37 INFO    experiment: [era_95] Simple_Class_01 | Tree    fold 4/5 | fit     0.0s | prob F1 0.811 AP 0.769
+16:21:37 INFO    experiment: [era_95] Simple_Class_01 | Tree    fold 5/5 | fit     0.0s | prob F1 0.829 AP 0.787
+16:21:38 INFO    experiment: [era_95] Simple_Class_01 | LogReg  fold 1/5 | fit     0.6s | prob F1 0.912 AP 0.942
+16:21:39 INFO    experiment: [era_95] Simple_Class_01 | LogReg  fold 2/5 | fit     0.6s | prob F1 0.924 AP 0.952
+16:21:39 INFO    experiment: [era_95] Simple_Class_01 | LogReg  fold 3/5 | fit     0.6s | prob F1 0.921 AP 0.944
+16:21:40 INFO    experiment: [era_95] Simple_Class_01 | LogReg  fold 4/5 | fit     0.7s | prob F1 0.931 AP 0.961
+16:21:41 INFO    experiment: [era_95] Simple_Class_01 | LogReg  fold 5/5 | fit     0.6s | prob F1 0.932 AP 0.958
+16:21:44 INFO    experiment: [era_95] Simple_Class_01 | HLogReg fold 1/5 | fit     3.2s | prob F1 0.715 AP 0.763
+16:21:47 INFO    experiment: [era_95] Simple_Class_01 | HLogReg fold 2/5 | fit     3.7s | prob F1 0.911 AP 0.949
+16:21:51 INFO    experiment: [era_95] Simple_Class_01 | HLogReg fold 3/5 | fit     3.7s | prob F1 0.876 AP 0.928
+16:21:55 INFO    experiment: [era_95] Simple_Class_01 | HLogReg fold 4/5 | fit     3.4s | prob F1 0.890 AP 0.939
+16:21:58 INFO    experiment: [era_95] Simple_Class_01 | HLogReg fold 5/5 | fit     3.5s | prob F1 0.752 AP 0.797
+16:21:58 INFO    experiment: [era_95] Simple_Class_01: finished in 44s
+16:21:58 INFO    train_evaluate: [era_95] Simple_Class_01 saved -- 6/15 targets done, 4 min elapsed, ~6 min left
+16:21:58 INFO    experiment: [era_95] Simple_Class_02: started (18046 individuals, 48 features, 3395 positives)
+16:21:58 INFO    experiment: [era_95] Simple_Class_02 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.732 AP 0.900 | axiom F1 0.343 (0.0s)
+16:21:58 INFO    experiment: [era_95] Simple_Class_02 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.711 AP 0.895 | axiom F1 0.343 (0.0s)
+16:21:58 INFO    experiment: [era_95] Simple_Class_02 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.738 AP 0.896 | axiom F1 0.352 (0.0s)
+16:21:58 INFO    experiment: [era_95] Simple_Class_02 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.727 AP 0.892 | axiom F1 0.359 (0.0s)
+16:21:58 INFO    experiment: [era_95] Simple_Class_02 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.744 AP 0.901 | axiom F1 0.349 (0.0s)
+16:22:01 INFO    experiment: [era_95] Simple_Class_02 | HB_VB   fold 1/5 | fit     2.7s | prob F1 0.910 AP 0.970 | axiom F1 0.354 (0.1s)
+16:22:04 INFO    experiment: [era_95] Simple_Class_02 | HB_VB   fold 2/5 | fit     2.8s | prob F1 0.900 AP 0.965 | axiom F1 0.365 (0.1s)
+16:22:07 INFO    experiment: [era_95] Simple_Class_02 | HB_VB   fold 3/5 | fit     3.2s | prob F1 0.906 AP 0.971 | axiom F1 0.370 (0.1s)
+16:22:10 INFO    experiment: [era_95] Simple_Class_02 | HB_VB   fold 4/5 | fit     3.1s | prob F1 0.900 AP 0.963 | axiom F1 0.353 (0.1s)
+16:22:14 INFO    experiment: [era_95] Simple_Class_02 | HB_VB   fold 5/5 | fit     3.0s | prob F1 0.904 AP 0.964 | axiom F1 0.371 (0.1s)
+16:22:14 INFO    experiment: [era_95] Simple_Class_02 | HB_EM   fold 1/5 | fit     0.4s | prob F1 0.899 AP 0.971 | axiom F1 0.384 (0.1s)
+16:22:15 INFO    experiment: [era_95] Simple_Class_02 | HB_EM   fold 2/5 | fit     0.5s | prob F1 0.890 AP 0.966 | axiom F1 0.370 (0.1s)
+16:22:15 INFO    experiment: [era_95] Simple_Class_02 | HB_EM   fold 3/5 | fit     0.5s | prob F1 0.886 AP 0.965 | axiom F1 0.373 (0.1s)
+16:22:16 INFO    experiment: [era_95] Simple_Class_02 | HB_EM   fold 4/5 | fit     0.5s | prob F1 0.874 AP 0.959 | axiom F1 0.391 (0.1s)
+16:22:16 INFO    experiment: [era_95] Simple_Class_02 | HB_EM   fold 5/5 | fit     0.3s | prob F1 0.883 AP 0.963 | axiom F1 0.375 (0.1s)
+16:22:17 INFO    experiment: [era_95] Simple_Class_02 | HB_GD   fold 1/5 | fit     0.6s | prob F1 0.897 AP 0.964 | axiom F1 0.373 (0.0s)
+16:22:17 INFO    experiment: [era_95] Simple_Class_02 | HB_GD   fold 2/5 | fit     0.6s | prob F1 0.857 AP 0.937 | axiom F1 0.353 (0.0s)
+16:22:18 INFO    experiment: [era_95] Simple_Class_02 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.884 AP 0.960 | axiom F1 0.350 (0.0s)
+16:22:19 INFO    experiment: [era_95] Simple_Class_02 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.860 AP 0.942 | axiom F1 0.374 (0.0s)
+16:22:19 INFO    experiment: [era_95] Simple_Class_02 | HB_GD   fold 5/5 | fit     0.6s | prob F1 0.850 AP 0.935 | axiom F1 0.365 (0.0s)
+16:22:20 INFO    experiment: [era_95] Simple_Class_02 | Tree    fold 1/5 | fit     0.0s | prob F1 0.753 AP 0.681
+16:22:20 INFO    experiment: [era_95] Simple_Class_02 | Tree    fold 2/5 | fit     0.0s | prob F1 0.739 AP 0.668
+16:22:20 INFO    experiment: [era_95] Simple_Class_02 | Tree    fold 3/5 | fit     0.0s | prob F1 0.707 AP 0.636
+16:22:20 INFO    experiment: [era_95] Simple_Class_02 | Tree    fold 4/5 | fit     0.0s | prob F1 0.727 AP 0.655
+16:22:20 INFO    experiment: [era_95] Simple_Class_02 | Tree    fold 5/5 | fit     0.0s | prob F1 0.731 AP 0.660
+16:22:20 INFO    experiment: [era_95] Simple_Class_02 | LogReg  fold 1/5 | fit     0.7s | prob F1 0.893 AP 0.956
+16:22:21 INFO    experiment: [era_95] Simple_Class_02 | LogReg  fold 2/5 | fit     0.6s | prob F1 0.893 AP 0.953
+16:22:21 INFO    experiment: [era_95] Simple_Class_02 | LogReg  fold 3/5 | fit     0.5s | prob F1 0.885 AP 0.954
+16:22:22 INFO    experiment: [era_95] Simple_Class_02 | LogReg  fold 4/5 | fit     0.9s | prob F1 0.883 AP 0.947
+16:22:23 INFO    experiment: [era_95] Simple_Class_02 | LogReg  fold 5/5 | fit     0.6s | prob F1 0.889 AP 0.956
+16:22:26 INFO    experiment: [era_95] Simple_Class_02 | HLogReg fold 1/5 | fit     3.0s | prob F1 0.769 AP 0.861
+16:22:29 INFO    experiment: [era_95] Simple_Class_02 | HLogReg fold 2/5 | fit     3.4s | prob F1 0.757 AP 0.847
+16:22:33 INFO    experiment: [era_95] Simple_Class_02 | HLogReg fold 3/5 | fit     3.7s | prob F1 0.816 AP 0.917
+16:22:37 INFO    experiment: [era_95] Simple_Class_02 | HLogReg fold 4/5 | fit     3.6s | prob F1 0.808 AP 0.924
+16:22:40 INFO    experiment: [era_95] Simple_Class_02 | HLogReg fold 5/5 | fit     3.6s | prob F1 0.733 AP 0.836
+16:22:40 INFO    experiment: [era_95] Simple_Class_02: finished in 42s
+16:22:40 INFO    train_evaluate: [era_95] Simple_Class_02 saved -- 7/15 targets done, 5 min elapsed, ~6 min left
+16:22:40 INFO    experiment: [era_95] Simple_Class_03: started (18046 individuals, 48 features, 6456 positives)
+16:22:40 INFO    experiment: [era_95] Simple_Class_03 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.812 AP 0.945 | axiom F1 0.665 (0.0s)
+16:22:40 INFO    experiment: [era_95] Simple_Class_03 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.802 AP 0.942 | axiom F1 0.668 (0.0s)
+16:22:40 INFO    experiment: [era_95] Simple_Class_03 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.814 AP 0.940 | axiom F1 0.668 (0.0s)
+16:22:40 INFO    experiment: [era_95] Simple_Class_03 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.813 AP 0.945 | axiom F1 0.663 (0.0s)
+16:22:40 INFO    experiment: [era_95] Simple_Class_03 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.814 AP 0.948 | axiom F1 0.661 (0.0s)
+16:22:43 INFO    experiment: [era_95] Simple_Class_03 | HB_VB   fold 1/5 | fit     2.8s | prob F1 0.940 AP 0.985 | axiom F1 0.709 (0.1s)
+16:22:46 INFO    experiment: [era_95] Simple_Class_03 | HB_VB   fold 2/5 | fit     2.8s | prob F1 0.931 AP 0.982 | axiom F1 0.691 (0.1s)
+16:22:50 INFO    experiment: [era_95] Simple_Class_03 | HB_VB   fold 3/5 | fit     3.2s | prob F1 0.943 AP 0.986 | axiom F1 0.697 (0.1s)
+16:22:53 INFO    experiment: [era_95] Simple_Class_03 | HB_VB   fold 4/5 | fit     3.1s | prob F1 0.932 AP 0.983 | axiom F1 0.693 (0.1s)
+16:22:56 INFO    experiment: [era_95] Simple_Class_03 | HB_VB   fold 5/5 | fit     3.2s | prob F1 0.936 AP 0.981 | axiom F1 0.704 (0.1s)
+16:22:56 INFO    experiment: [era_95] Simple_Class_03 | HB_EM   fold 1/5 | fit     0.2s | prob F1 0.930 AP 0.984 | axiom F1 0.685 (0.1s)
+16:22:57 INFO    experiment: [era_95] Simple_Class_03 | HB_EM   fold 2/5 | fit     0.2s | prob F1 0.919 AP 0.981 | axiom F1 0.691 (0.1s)
+16:22:57 INFO    experiment: [era_95] Simple_Class_03 | HB_EM   fold 3/5 | fit     0.2s | prob F1 0.935 AP 0.986 | axiom F1 0.679 (0.1s)
+16:22:58 INFO    experiment: [era_95] Simple_Class_03 | HB_EM   fold 4/5 | fit     0.3s | prob F1 0.928 AP 0.986 | axiom F1 0.677 (0.1s)
+16:22:58 INFO    experiment: [era_95] Simple_Class_03 | HB_EM   fold 5/5 | fit     0.5s | prob F1 0.936 AP 0.987 | axiom F1 0.701 (0.1s)
+16:22:59 INFO    experiment: [era_95] Simple_Class_03 | HB_GD   fold 1/5 | fit     0.6s | prob F1 0.886 AP 0.971 | axiom F1 0.685 (0.0s)
+16:23:00 INFO    experiment: [era_95] Simple_Class_03 | HB_GD   fold 2/5 | fit     0.7s | prob F1 0.891 AP 0.971 | axiom F1 0.691 (0.0s)
+16:23:00 INFO    experiment: [era_95] Simple_Class_03 | HB_GD   fold 3/5 | fit     0.7s | prob F1 0.900 AP 0.976 | axiom F1 0.679 (0.0s)
+16:23:01 INFO    experiment: [era_95] Simple_Class_03 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.903 AP 0.976 | axiom F1 0.677 (0.0s)
+16:23:02 INFO    experiment: [era_95] Simple_Class_03 | HB_GD   fold 5/5 | fit     0.7s | prob F1 0.906 AP 0.978 | axiom F1 0.688 (0.0s)
+16:23:02 INFO    experiment: [era_95] Simple_Class_03 | Tree    fold 1/5 | fit     0.0s | prob F1 0.796 AP 0.787
+16:23:02 INFO    experiment: [era_95] Simple_Class_03 | Tree    fold 2/5 | fit     0.0s | prob F1 0.797 AP 0.791
+16:23:02 INFO    experiment: [era_95] Simple_Class_03 | Tree    fold 3/5 | fit     0.0s | prob F1 0.803 AP 0.793
+16:23:02 INFO    experiment: [era_95] Simple_Class_03 | Tree    fold 4/5 | fit     0.0s | prob F1 0.802 AP 0.795
+16:23:02 INFO    experiment: [era_95] Simple_Class_03 | Tree    fold 5/5 | fit     0.0s | prob F1 0.812 AP 0.803
+16:23:03 INFO    experiment: [era_95] Simple_Class_03 | LogReg  fold 1/5 | fit     0.7s | prob F1 0.921 AP 0.980
+16:23:04 INFO    experiment: [era_95] Simple_Class_03 | LogReg  fold 2/5 | fit     0.7s | prob F1 0.918 AP 0.976
+16:23:04 INFO    experiment: [era_95] Simple_Class_03 | LogReg  fold 3/5 | fit     0.8s | prob F1 0.924 AP 0.980
+16:23:05 INFO    experiment: [era_95] Simple_Class_03 | LogReg  fold 4/5 | fit     0.7s | prob F1 0.920 AP 0.980
+16:23:06 INFO    experiment: [era_95] Simple_Class_03 | LogReg  fold 5/5 | fit     0.8s | prob F1 0.925 AP 0.981
+16:23:10 INFO    experiment: [era_95] Simple_Class_03 | HLogReg fold 1/5 | fit     3.7s | prob F1 0.851 AP 0.939
+16:23:13 INFO    experiment: [era_95] Simple_Class_03 | HLogReg fold 2/5 | fit     3.4s | prob F1 0.837 AP 0.930
+16:23:16 INFO    experiment: [era_95] Simple_Class_03 | HLogReg fold 3/5 | fit     3.2s | prob F1 0.820 AP 0.904
+16:23:20 INFO    experiment: [era_95] Simple_Class_03 | HLogReg fold 4/5 | fit     3.6s | prob F1 0.841 AP 0.943
+16:23:23 INFO    experiment: [era_95] Simple_Class_03 | HLogReg fold 5/5 | fit     3.1s | prob F1 0.840 AP 0.937
+16:23:23 INFO    experiment: [era_95] Simple_Class_03: finished in 43s
+16:23:23 INFO    train_evaluate: [era_95] Simple_Class_03 saved -- 8/15 targets done, 6 min elapsed, ~5 min left
+16:23:23 INFO    experiment: [era_95] Simple_Class_04: started (18046 individuals, 48 features, 1361 positives)
+16:23:23 INFO    experiment: [era_95] Simple_Class_04 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.771 AP 0.812 | axiom F1 0.155 (0.0s)
+16:23:23 INFO    experiment: [era_95] Simple_Class_04 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.806 AP 0.844 | axiom F1 0.146 (0.0s)
+16:23:23 INFO    experiment: [era_95] Simple_Class_04 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.790 AP 0.856 | axiom F1 0.146 (0.0s)
+16:23:23 INFO    experiment: [era_95] Simple_Class_04 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.822 AP 0.853 | axiom F1 0.138 (0.0s)
+16:23:23 INFO    experiment: [era_95] Simple_Class_04 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.805 AP 0.840 | axiom F1 0.151 (0.0s)
+16:23:26 INFO    experiment: [era_95] Simple_Class_04 | HB_VB   fold 1/5 | fit     2.8s | prob F1 0.766 AP 0.864 | axiom F1 0.296 (0.0s)
+16:23:28 INFO    experiment: [era_95] Simple_Class_04 | HB_VB   fold 2/5 | fit     2.1s | prob F1 0.797 AP 0.880 | axiom F1 0.221 (0.0s)
+16:23:31 INFO    experiment: [era_95] Simple_Class_04 | HB_VB   fold 3/5 | fit     2.5s | prob F1 0.812 AP 0.895 | axiom F1 0.183 (0.0s)
+16:23:33 INFO    experiment: [era_95] Simple_Class_04 | HB_VB   fold 4/5 | fit     2.7s | prob F1 0.814 AP 0.891 | axiom F1 0.416 (0.0s)
+16:23:36 INFO    experiment: [era_95] Simple_Class_04 | HB_VB   fold 5/5 | fit     2.7s | prob F1 0.811 AP 0.889 | axiom F1 0.383 (0.0s)
+16:23:36 INFO    experiment: [era_95] Simple_Class_04 | HB_EM   fold 1/5 | fit     0.2s | prob F1 0.701 AP 0.807 | axiom F1 0.376 (0.0s)
+16:23:37 INFO    experiment: [era_95] Simple_Class_04 | HB_EM   fold 2/5 | fit     0.4s | prob F1 0.695 AP 0.837 | axiom F1 0.231 (0.0s)
+16:23:37 INFO    experiment: [era_95] Simple_Class_04 | HB_EM   fold 3/5 | fit     0.5s | prob F1 0.735 AP 0.838 | axiom F1 0.311 (0.1s)
+16:23:38 INFO    experiment: [era_95] Simple_Class_04 | HB_EM   fold 4/5 | fit     0.5s | prob F1 0.737 AP 0.860 | axiom F1 0.482 (0.1s)
+16:23:38 INFO    experiment: [era_95] Simple_Class_04 | HB_EM   fold 5/5 | fit     0.2s | prob F1 0.729 AP 0.847 | axiom F1 0.452 (0.0s)
+16:23:39 INFO    experiment: [era_95] Simple_Class_04 | HB_GD   fold 1/5 | fit     0.7s | prob F1 0.676 AP 0.806 | axiom F1 0.299 (0.0s)
+16:23:40 INFO    experiment: [era_95] Simple_Class_04 | HB_GD   fold 2/5 | fit     0.6s | prob F1 0.656 AP 0.821 | axiom F1 0.192 (0.0s)
+16:23:40 INFO    experiment: [era_95] Simple_Class_04 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.711 AP 0.828 | axiom F1 0.353 (0.0s)
+16:23:41 INFO    experiment: [era_95] Simple_Class_04 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.709 AP 0.851 | axiom F1 0.423 (0.0s)
+16:23:42 INFO    experiment: [era_95] Simple_Class_04 | HB_GD   fold 5/5 | fit     0.7s | prob F1 0.697 AP 0.830 | axiom F1 0.381 (0.0s)
+16:23:42 INFO    experiment: [era_95] Simple_Class_04 | Tree    fold 1/5 | fit     0.0s | prob F1 0.704 AP 0.608
+16:23:42 INFO    experiment: [era_95] Simple_Class_04 | Tree    fold 2/5 | fit     0.0s | prob F1 0.768 AP 0.687
+16:23:42 INFO    experiment: [era_95] Simple_Class_04 | Tree    fold 3/5 | fit     0.0s | prob F1 0.746 AP 0.660
+16:23:42 INFO    experiment: [era_95] Simple_Class_04 | Tree    fold 4/5 | fit     0.0s | prob F1 0.752 AP 0.663
+16:23:42 INFO    experiment: [era_95] Simple_Class_04 | Tree    fold 5/5 | fit     0.0s | prob F1 0.745 AP 0.646
+16:23:43 INFO    experiment: [era_95] Simple_Class_04 | LogReg  fold 1/5 | fit     0.5s | prob F1 0.787 AP 0.851
+16:23:43 INFO    experiment: [era_95] Simple_Class_04 | LogReg  fold 2/5 | fit     0.5s | prob F1 0.817 AP 0.868
+16:23:44 INFO    experiment: [era_95] Simple_Class_04 | LogReg  fold 3/5 | fit     0.5s | prob F1 0.822 AP 0.869
+16:23:44 INFO    experiment: [era_95] Simple_Class_04 | LogReg  fold 4/5 | fit     0.5s | prob F1 0.829 AP 0.874
+16:23:45 INFO    experiment: [era_95] Simple_Class_04 | LogReg  fold 5/5 | fit     0.6s | prob F1 0.816 AP 0.861
+16:23:48 INFO    experiment: [era_95] Simple_Class_04 | HLogReg fold 1/5 | fit     3.5s | prob F1 0.585 AP 0.737
+16:23:52 INFO    experiment: [era_95] Simple_Class_04 | HLogReg fold 2/5 | fit     3.7s | prob F1 0.591 AP 0.743
+16:23:56 INFO    experiment: [era_95] Simple_Class_04 | HLogReg fold 3/5 | fit     3.8s | prob F1 0.547 AP 0.721
+16:23:59 INFO    experiment: [era_95] Simple_Class_04 | HLogReg fold 4/5 | fit     3.6s | prob F1 0.486 AP 0.722
+16:24:03 INFO    experiment: [era_95] Simple_Class_04 | HLogReg fold 5/5 | fit     3.5s | prob F1 0.000 AP 0.357
+16:24:03 INFO    experiment: [era_95] Simple_Class_04: finished in 40s
+16:24:03 INFO    train_evaluate: [era_95] Simple_Class_04 saved -- 9/15 targets done, 6 min elapsed, ~4 min left
+16:24:03 INFO    experiment: [era_95] Simple_Class_05: started (18046 individuals, 48 features, 2975 positives)
+16:24:03 INFO    experiment: [era_95] Simple_Class_05 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.631 AP 0.852 | axiom F1 0.323 (0.0s)
+16:24:03 INFO    experiment: [era_95] Simple_Class_05 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.636 AP 0.862 | axiom F1 0.327 (0.0s)
+16:24:03 INFO    experiment: [era_95] Simple_Class_05 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.678 AP 0.862 | axiom F1 0.325 (0.0s)
+16:24:03 INFO    experiment: [era_95] Simple_Class_05 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.618 AP 0.831 | axiom F1 0.340 (0.0s)
+16:24:03 INFO    experiment: [era_95] Simple_Class_05 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.652 AP 0.851 | axiom F1 0.332 (0.0s)
+16:24:06 INFO    experiment: [era_95] Simple_Class_05 | HB_VB   fold 1/5 | fit     2.8s | prob F1 0.859 AP 0.940 | axiom F1 0.350 (0.1s)
+16:24:09 INFO    experiment: [era_95] Simple_Class_05 | HB_VB   fold 2/5 | fit     3.0s | prob F1 0.869 AP 0.940 | axiom F1 0.348 (0.1s)
+16:24:12 INFO    experiment: [era_95] Simple_Class_05 | HB_VB   fold 3/5 | fit     2.5s | prob F1 0.871 AP 0.939 | axiom F1 0.372 (0.1s)
+16:24:14 INFO    experiment: [era_95] Simple_Class_05 | HB_VB   fold 4/5 | fit     2.6s | prob F1 0.846 AP 0.925 | axiom F1 0.354 (0.1s)
+16:24:17 INFO    experiment: [era_95] Simple_Class_05 | HB_VB   fold 5/5 | fit     2.4s | prob F1 0.852 AP 0.940 | axiom F1 0.340 (0.1s)
+16:24:17 INFO    experiment: [era_95] Simple_Class_05 | HB_EM   fold 1/5 | fit     0.5s | prob F1 0.821 AP 0.930 | axiom F1 0.373 (0.0s)
+16:24:18 INFO    experiment: [era_95] Simple_Class_05 | HB_EM   fold 2/5 | fit     0.3s | prob F1 0.827 AP 0.936 | axiom F1 0.375 (0.1s)
+16:24:18 INFO    experiment: [era_95] Simple_Class_05 | HB_EM   fold 3/5 | fit     0.4s | prob F1 0.823 AP 0.925 | axiom F1 0.387 (0.1s)
+16:24:19 INFO    experiment: [era_95] Simple_Class_05 | HB_EM   fold 4/5 | fit     0.3s | prob F1 0.821 AP 0.922 | axiom F1 0.373 (0.0s)
+16:24:19 INFO    experiment: [era_95] Simple_Class_05 | HB_EM   fold 5/5 | fit     0.2s | prob F1 0.820 AP 0.929 | axiom F1 0.362 (0.1s)
+16:24:20 INFO    experiment: [era_95] Simple_Class_05 | HB_GD   fold 1/5 | fit     0.6s | prob F1 0.835 AP 0.913 | axiom F1 0.349 (0.1s)
+16:24:20 INFO    experiment: [era_95] Simple_Class_05 | HB_GD   fold 2/5 | fit     0.6s | prob F1 0.820 AP 0.909 | axiom F1 0.348 (0.0s)
+16:24:21 INFO    experiment: [era_95] Simple_Class_05 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.794 AP 0.886 | axiom F1 0.370 (0.0s)
+16:24:22 INFO    experiment: [era_95] Simple_Class_05 | HB_GD   fold 4/5 | fit     0.7s | prob F1 0.786 AP 0.886 | axiom F1 0.353 (0.0s)
+16:24:23 INFO    experiment: [era_95] Simple_Class_05 | HB_GD   fold 5/5 | fit     0.7s | prob F1 0.813 AP 0.909 | axiom F1 0.340 (0.1s)
+16:24:23 INFO    experiment: [era_95] Simple_Class_05 | Tree    fold 1/5 | fit     0.0s | prob F1 0.727 AP 0.656
+16:24:23 INFO    experiment: [era_95] Simple_Class_05 | Tree    fold 2/5 | fit     0.0s | prob F1 0.711 AP 0.636
+16:24:23 INFO    experiment: [era_95] Simple_Class_05 | Tree    fold 3/5 | fit     0.0s | prob F1 0.647 AP 0.564
+16:24:23 INFO    experiment: [era_95] Simple_Class_05 | Tree    fold 4/5 | fit     0.0s | prob F1 0.646 AP 0.564
+16:24:23 INFO    experiment: [era_95] Simple_Class_05 | Tree    fold 5/5 | fit     0.0s | prob F1 0.737 AP 0.666
+16:24:23 INFO    experiment: [era_95] Simple_Class_05 | LogReg  fold 1/5 | fit     0.6s | prob F1 0.863 AP 0.917
+16:24:24 INFO    experiment: [era_95] Simple_Class_05 | LogReg  fold 2/5 | fit     0.5s | prob F1 0.875 AP 0.928
+16:24:24 INFO    experiment: [era_95] Simple_Class_05 | LogReg  fold 3/5 | fit     0.5s | prob F1 0.865 AP 0.924
+16:24:25 INFO    experiment: [era_95] Simple_Class_05 | LogReg  fold 4/5 | fit     0.6s | prob F1 0.844 AP 0.909
+16:24:26 INFO    experiment: [era_95] Simple_Class_05 | LogReg  fold 5/5 | fit     0.5s | prob F1 0.868 AP 0.921
+16:24:29 INFO    experiment: [era_95] Simple_Class_05 | HLogReg fold 1/5 | fit     3.4s | prob F1 0.647 AP 0.801
+16:24:32 INFO    experiment: [era_95] Simple_Class_05 | HLogReg fold 2/5 | fit     3.3s | prob F1 0.657 AP 0.822
+16:24:36 INFO    experiment: [era_95] Simple_Class_05 | HLogReg fold 3/5 | fit     3.3s | prob F1 0.526 AP 0.650
+16:24:39 INFO    experiment: [era_95] Simple_Class_05 | HLogReg fold 4/5 | fit     3.3s | prob F1 0.649 AP 0.814
+16:24:43 INFO    experiment: [era_95] Simple_Class_05 | HLogReg fold 5/5 | fit     3.6s | prob F1 0.640 AP 0.803
+16:24:43 INFO    experiment: [era_95] Simple_Class_05: finished in 40s
+16:24:43 INFO    train_evaluate: [era_95] Simple_Class_05 saved -- 10/15 targets done, 7 min elapsed, ~4 min left
+16:24:43 INFO    experiment: [era_95] Simple_Class_06: started (18046 individuals, 48 features, 2392 positives)
+16:24:43 INFO    experiment: [era_95] Simple_Class_06 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.872 AP 0.930 | axiom F1 0.321 (0.0s)
+16:24:43 INFO    experiment: [era_95] Simple_Class_06 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.846 AP 0.930 | axiom F1 0.351 (0.0s)
+16:24:43 INFO    experiment: [era_95] Simple_Class_06 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.872 AP 0.935 | axiom F1 0.344 (0.0s)
+16:24:43 INFO    experiment: [era_95] Simple_Class_06 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.886 AP 0.930 | axiom F1 0.367 (0.0s)
+16:24:43 INFO    experiment: [era_95] Simple_Class_06 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.885 AP 0.933 | axiom F1 0.380 (0.0s)
+16:24:46 INFO    experiment: [era_95] Simple_Class_06 | HB_VB   fold 1/5 | fit     3.2s | prob F1 0.926 AP 0.976 | axiom F1 0.508 (0.0s)
+16:24:49 INFO    experiment: [era_95] Simple_Class_06 | HB_VB   fold 2/5 | fit     3.4s | prob F1 0.935 AP 0.981 | axiom F1 0.260 (0.1s)
+16:24:53 INFO    experiment: [era_95] Simple_Class_06 | HB_VB   fold 3/5 | fit     3.6s | prob F1 0.944 AP 0.983 | axiom F1 0.490 (0.0s)
+16:24:57 INFO    experiment: [era_95] Simple_Class_06 | HB_VB   fold 4/5 | fit     3.4s | prob F1 0.928 AP 0.976 | axiom F1 0.585 (0.0s)
+16:25:00 INFO    experiment: [era_95] Simple_Class_06 | HB_VB   fold 5/5 | fit     2.9s | prob F1 0.928 AP 0.978 | axiom F1 0.517 (0.0s)
+16:25:00 INFO    experiment: [era_95] Simple_Class_06 | HB_EM   fold 1/5 | fit     0.3s | prob F1 0.873 AP 0.974 | axiom F1 0.321 (0.1s)
+16:25:00 INFO    experiment: [era_95] Simple_Class_06 | HB_EM   fold 2/5 | fit     0.3s | prob F1 0.887 AP 0.978 | axiom F1 0.351 (0.1s)
+16:25:01 INFO    experiment: [era_95] Simple_Class_06 | HB_EM   fold 3/5 | fit     0.3s | prob F1 0.884 AP 0.979 | axiom F1 0.344 (0.0s)
+16:25:01 INFO    experiment: [era_95] Simple_Class_06 | HB_EM   fold 4/5 | fit     0.4s | prob F1 0.892 AP 0.976 | axiom F1 0.359 (0.0s)
+16:25:02 INFO    experiment: [era_95] Simple_Class_06 | HB_EM   fold 5/5 | fit     0.3s | prob F1 0.875 AP 0.974 | axiom F1 0.302 (0.0s)
+16:25:02 INFO    experiment: [era_95] Simple_Class_06 | HB_GD   fold 1/5 | fit     0.6s | prob F1 0.865 AP 0.970 | axiom F1 0.321 (0.0s)
+16:25:03 INFO    experiment: [era_95] Simple_Class_06 | HB_GD   fold 2/5 | fit     0.6s | prob F1 0.883 AP 0.977 | axiom F1 0.351 (0.0s)
+16:25:04 INFO    experiment: [era_95] Simple_Class_06 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.870 AP 0.976 | axiom F1 0.344 (0.0s)
+16:25:04 INFO    experiment: [era_95] Simple_Class_06 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.882 AP 0.968 | axiom F1 0.367 (0.0s)
+16:25:05 INFO    experiment: [era_95] Simple_Class_06 | HB_GD   fold 5/5 | fit     0.6s | prob F1 0.848 AP 0.964 | axiom F1 0.506 (0.0s)
+16:25:05 INFO    experiment: [era_95] Simple_Class_06 | Tree    fold 1/5 | fit     0.0s | prob F1 0.834 AP 0.759
+16:25:05 INFO    experiment: [era_95] Simple_Class_06 | Tree    fold 2/5 | fit     0.0s | prob F1 0.835 AP 0.765
+16:25:05 INFO    experiment: [era_95] Simple_Class_06 | Tree    fold 3/5 | fit     0.0s | prob F1 0.853 AP 0.786
+16:25:05 INFO    experiment: [era_95] Simple_Class_06 | Tree    fold 4/5 | fit     0.0s | prob F1 0.831 AP 0.754
+16:25:05 INFO    experiment: [era_95] Simple_Class_06 | Tree    fold 5/5 | fit     0.0s | prob F1 0.830 AP 0.754
+16:25:06 INFO    experiment: [era_95] Simple_Class_06 | LogReg  fold 1/5 | fit     0.5s | prob F1 0.932 AP 0.971
+16:25:06 INFO    experiment: [era_95] Simple_Class_06 | LogReg  fold 2/5 | fit     0.7s | prob F1 0.934 AP 0.981
+16:25:07 INFO    experiment: [era_95] Simple_Class_06 | LogReg  fold 3/5 | fit     0.6s | prob F1 0.939 AP 0.982
+16:25:08 INFO    experiment: [era_95] Simple_Class_06 | LogReg  fold 4/5 | fit     0.6s | prob F1 0.932 AP 0.970
+16:25:08 INFO    experiment: [era_95] Simple_Class_06 | LogReg  fold 5/5 | fit     0.6s | prob F1 0.933 AP 0.975
+16:25:12 INFO    experiment: [era_95] Simple_Class_06 | HLogReg fold 1/5 | fit     3.6s | prob F1 0.716 AP 0.916
+16:25:15 INFO    experiment: [era_95] Simple_Class_06 | HLogReg fold 2/5 | fit     3.2s | prob F1 0.707 AP 0.909
+16:25:19 INFO    experiment: [era_95] Simple_Class_06 | HLogReg fold 3/5 | fit     3.7s | prob F1 0.734 AP 0.927
+16:25:22 INFO    experiment: [era_95] Simple_Class_06 | HLogReg fold 4/5 | fit     3.4s | prob F1 0.724 AP 0.916
+16:25:26 INFO    experiment: [era_95] Simple_Class_06 | HLogReg fold 5/5 | fit     3.7s | prob F1 0.714 AP 0.915
+16:25:26 INFO    experiment: [era_95] Simple_Class_06: finished in 43s
+16:25:26 INFO    train_evaluate: [era_95] Simple_Class_06 saved -- 11/15 targets done, 8 min elapsed, ~3 min left
+16:25:26 INFO    experiment: [era_95] Simple_Class_07: started (18046 individuals, 48 features, 1801 positives)
+16:25:26 INFO    experiment: [era_95] Simple_Class_07 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.637 AP 0.921 | axiom F1 0.470 (0.0s)
+16:25:26 INFO    experiment: [era_95] Simple_Class_07 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.636 AP 0.924 | axiom F1 0.434 (0.0s)
+16:25:26 INFO    experiment: [era_95] Simple_Class_07 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.660 AP 0.923 | axiom F1 0.434 (0.0s)
+16:25:26 INFO    experiment: [era_95] Simple_Class_07 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.614 AP 0.893 | axiom F1 0.450 (0.0s)
+16:25:26 INFO    experiment: [era_95] Simple_Class_07 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.618 AP 0.904 | axiom F1 0.425 (0.0s)
+16:25:30 INFO    experiment: [era_95] Simple_Class_07 | HB_VB   fold 1/5 | fit     3.4s | prob F1 0.944 AP 0.988 | axiom F1 0.646 (0.0s)
+16:25:33 INFO    experiment: [era_95] Simple_Class_07 | HB_VB   fold 2/5 | fit     3.2s | prob F1 0.945 AP 0.984 | axiom F1 0.616 (0.0s)
+16:25:36 INFO    experiment: [era_95] Simple_Class_07 | HB_VB   fold 3/5 | fit     3.0s | prob F1 0.923 AP 0.974 | axiom F1 0.607 (0.0s)
+16:25:39 INFO    experiment: [era_95] Simple_Class_07 | HB_VB   fold 4/5 | fit     3.3s | prob F1 0.926 AP 0.974 | axiom F1 0.612 (0.0s)
+16:25:42 INFO    experiment: [era_95] Simple_Class_07 | HB_VB   fold 5/5 | fit     2.8s | prob F1 0.924 AP 0.978 | axiom F1 0.596 (0.0s)
+16:25:43 INFO    experiment: [era_95] Simple_Class_07 | HB_EM   fold 1/5 | fit     0.3s | prob F1 0.944 AP 0.986 | axiom F1 0.628 (0.1s)
+16:25:43 INFO    experiment: [era_95] Simple_Class_07 | HB_EM   fold 2/5 | fit     0.3s | prob F1 0.941 AP 0.985 | axiom F1 0.576 (0.0s)
+16:25:44 INFO    experiment: [era_95] Simple_Class_07 | HB_EM   fold 3/5 | fit     0.5s | prob F1 0.926 AP 0.972 | axiom F1 0.590 (0.1s)
+16:25:44 INFO    experiment: [era_95] Simple_Class_07 | HB_EM   fold 4/5 | fit     0.3s | prob F1 0.923 AP 0.968 | axiom F1 0.612 (0.1s)
+16:25:45 INFO    experiment: [era_95] Simple_Class_07 | HB_EM   fold 5/5 | fit     0.5s | prob F1 0.930 AP 0.980 | axiom F1 0.648 (0.1s)
+16:25:45 INFO    experiment: [era_95] Simple_Class_07 | HB_GD   fold 1/5 | fit     0.6s | prob F1 0.950 AP 0.983 | axiom F1 0.470 (0.0s)
+16:25:46 INFO    experiment: [era_95] Simple_Class_07 | HB_GD   fold 2/5 | fit     0.6s | prob F1 0.945 AP 0.976 | axiom F1 0.434 (0.0s)
+16:25:47 INFO    experiment: [era_95] Simple_Class_07 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.921 AP 0.964 | axiom F1 0.434 (0.0s)
+16:25:47 INFO    experiment: [era_95] Simple_Class_07 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.928 AP 0.961 | axiom F1 0.460 (0.0s)
+16:25:48 INFO    experiment: [era_95] Simple_Class_07 | HB_GD   fold 5/5 | fit     0.6s | prob F1 0.934 AP 0.971 | axiom F1 0.432 (0.0s)
+16:25:48 INFO    experiment: [era_95] Simple_Class_07 | Tree    fold 1/5 | fit     0.0s | prob F1 0.847 AP 0.853
+16:25:48 INFO    experiment: [era_95] Simple_Class_07 | Tree    fold 2/5 | fit     0.0s | prob F1 0.829 AP 0.826
+16:25:48 INFO    experiment: [era_95] Simple_Class_07 | Tree    fold 3/5 | fit     0.0s | prob F1 0.839 AP 0.825
+16:25:48 INFO    experiment: [era_95] Simple_Class_07 | Tree    fold 4/5 | fit     0.0s | prob F1 0.813 AP 0.809
+16:25:48 INFO    experiment: [era_95] Simple_Class_07 | Tree    fold 5/5 | fit     0.0s | prob F1 0.835 AP 0.846
+16:25:49 INFO    experiment: [era_95] Simple_Class_07 | LogReg  fold 1/5 | fit     0.7s | prob F1 0.939 AP 0.987
+16:25:49 INFO    experiment: [era_95] Simple_Class_07 | LogReg  fold 2/5 | fit     0.5s | prob F1 0.943 AP 0.981
+16:25:50 INFO    experiment: [era_95] Simple_Class_07 | LogReg  fold 3/5 | fit     0.8s | prob F1 0.939 AP 0.971
+16:25:51 INFO    experiment: [era_95] Simple_Class_07 | LogReg  fold 4/5 | fit     0.5s | prob F1 0.918 AP 0.968
+16:25:51 INFO    experiment: [era_95] Simple_Class_07 | LogReg  fold 5/5 | fit     0.6s | prob F1 0.930 AP 0.975
+16:25:55 INFO    experiment: [era_95] Simple_Class_07 | HLogReg fold 1/5 | fit     3.5s | prob F1 0.866 AP 0.951
+16:25:58 INFO    experiment: [era_95] Simple_Class_07 | HLogReg fold 2/5 | fit     3.3s | prob F1 0.858 AP 0.941
+16:26:02 INFO    experiment: [era_95] Simple_Class_07 | HLogReg fold 3/5 | fit     3.6s | prob F1 0.866 AP 0.937
+16:26:05 INFO    experiment: [era_95] Simple_Class_07 | HLogReg fold 4/5 | fit     3.5s | prob F1 0.843 AP 0.925
+16:26:09 INFO    experiment: [era_95] Simple_Class_07 | HLogReg fold 5/5 | fit     3.5s | prob F1 0.844 AP 0.934
+16:26:09 INFO    experiment: [era_95] Simple_Class_07: finished in 43s
+16:26:09 INFO    train_evaluate: [era_95] Simple_Class_07 saved -- 12/15 targets done, 8 min elapsed, ~2 min left
+16:26:09 INFO    experiment: [era_95] Simple_Class_08: started (18046 individuals, 48 features, 1756 positives)
+16:26:09 INFO    experiment: [era_95] Simple_Class_08 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.764 AP 0.850 | axiom F1 0.312 (0.0s)
+16:26:09 INFO    experiment: [era_95] Simple_Class_08 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.722 AP 0.830 | axiom F1 0.313 (0.0s)
+16:26:09 INFO    experiment: [era_95] Simple_Class_08 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.751 AP 0.863 | axiom F1 0.374 (0.0s)
+16:26:09 INFO    experiment: [era_95] Simple_Class_08 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.742 AP 0.855 | axiom F1 0.393 (0.0s)
+16:26:09 INFO    experiment: [era_95] Simple_Class_08 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.726 AP 0.846 | axiom F1 0.381 (0.0s)
+16:26:12 INFO    experiment: [era_95] Simple_Class_08 | HB_VB   fold 1/5 | fit     3.1s | prob F1 0.861 AP 0.956 | axiom F1 0.462 (0.0s)
+16:26:15 INFO    experiment: [era_95] Simple_Class_08 | HB_VB   fold 2/5 | fit     2.8s | prob F1 0.833 AP 0.938 | axiom F1 0.488 (0.0s)
+16:26:18 INFO    experiment: [era_95] Simple_Class_08 | HB_VB   fold 3/5 | fit     2.9s | prob F1 0.877 AP 0.959 | axiom F1 0.470 (0.0s)
+16:26:20 INFO    experiment: [era_95] Simple_Class_08 | HB_VB   fold 4/5 | fit     2.4s | prob F1 0.880 AP 0.951 | axiom F1 0.488 (0.0s)
+16:26:23 INFO    experiment: [era_95] Simple_Class_08 | HB_VB   fold 5/5 | fit     2.4s | prob F1 0.878 AP 0.946 | axiom F1 0.501 (0.0s)
+16:26:23 INFO    experiment: [era_95] Simple_Class_08 | HB_EM   fold 1/5 | fit     0.5s | prob F1 0.793 AP 0.930 | axiom F1 0.312 (0.1s)
+16:26:24 INFO    experiment: [era_95] Simple_Class_08 | HB_EM   fold 2/5 | fit     0.5s | prob F1 0.771 AP 0.920 | axiom F1 0.313 (0.1s)
+16:26:25 INFO    experiment: [era_95] Simple_Class_08 | HB_EM   fold 3/5 | fit     0.5s | prob F1 0.788 AP 0.938 | axiom F1 0.374 (0.0s)
+16:26:25 INFO    experiment: [era_95] Simple_Class_08 | HB_EM   fold 4/5 | fit     0.3s | prob F1 0.767 AP 0.926 | axiom F1 0.393 (0.0s)
+16:26:26 INFO    experiment: [era_95] Simple_Class_08 | HB_EM   fold 5/5 | fit     0.5s | prob F1 0.769 AP 0.911 | axiom F1 0.347 (0.0s)
+16:26:26 INFO    experiment: [era_95] Simple_Class_08 | HB_GD   fold 1/5 | fit     0.6s | prob F1 0.786 AP 0.909 | axiom F1 0.312 (0.0s)
+16:26:27 INFO    experiment: [era_95] Simple_Class_08 | HB_GD   fold 2/5 | fit     0.6s | prob F1 0.756 AP 0.889 | axiom F1 0.313 (0.0s)
+16:26:27 INFO    experiment: [era_95] Simple_Class_08 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.776 AP 0.905 | axiom F1 0.374 (0.0s)
+16:26:28 INFO    experiment: [era_95] Simple_Class_08 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.751 AP 0.878 | axiom F1 0.393 (0.0s)
+16:26:29 INFO    experiment: [era_95] Simple_Class_08 | HB_GD   fold 5/5 | fit     0.6s | prob F1 0.755 AP 0.883 | axiom F1 0.347 (0.0s)
+16:26:29 INFO    experiment: [era_95] Simple_Class_08 | Tree    fold 1/5 | fit     0.0s | prob F1 0.829 AP 0.759
+16:26:29 INFO    experiment: [era_95] Simple_Class_08 | Tree    fold 2/5 | fit     0.0s | prob F1 0.810 AP 0.751
+16:26:29 INFO    experiment: [era_95] Simple_Class_08 | Tree    fold 3/5 | fit     0.0s | prob F1 0.847 AP 0.785
+16:26:29 INFO    experiment: [era_95] Simple_Class_08 | Tree    fold 4/5 | fit     0.0s | prob F1 0.833 AP 0.775
+16:26:29 INFO    experiment: [era_95] Simple_Class_08 | Tree    fold 5/5 | fit     0.0s | prob F1 0.811 AP 0.739
+16:26:29 INFO    experiment: [era_95] Simple_Class_08 | LogReg  fold 1/5 | fit     0.4s | prob F1 0.876 AP 0.942
+16:26:30 INFO    experiment: [era_95] Simple_Class_08 | LogReg  fold 2/5 | fit     0.5s | prob F1 0.855 AP 0.926
+16:26:30 INFO    experiment: [era_95] Simple_Class_08 | LogReg  fold 3/5 | fit     0.5s | prob F1 0.879 AP 0.945
+16:26:31 INFO    experiment: [era_95] Simple_Class_08 | LogReg  fold 4/5 | fit     0.5s | prob F1 0.866 AP 0.945
+16:26:31 INFO    experiment: [era_95] Simple_Class_08 | LogReg  fold 5/5 | fit     0.4s | prob F1 0.847 AP 0.929
+16:26:35 INFO    experiment: [era_95] Simple_Class_08 | HLogReg fold 1/5 | fit     3.3s | prob F1 0.666 AP 0.745
+16:26:38 INFO    experiment: [era_95] Simple_Class_08 | HLogReg fold 2/5 | fit     3.6s | prob F1 0.662 AP 0.734
+16:26:42 INFO    experiment: [era_95] Simple_Class_08 | HLogReg fold 3/5 | fit     3.5s | prob F1 0.680 AP 0.746
+16:26:45 INFO    experiment: [era_95] Simple_Class_08 | HLogReg fold 4/5 | fit     3.6s | prob F1 0.687 AP 0.729
+16:26:48 INFO    experiment: [era_95] Simple_Class_08 | HLogReg fold 5/5 | fit     3.0s | prob F1 0.701 AP 0.716
+16:26:48 INFO    experiment: [era_95] Simple_Class_08: finished in 40s
+16:26:48 INFO    train_evaluate: [era_95] Simple_Class_08 saved -- 13/15 targets done, 9 min elapsed, ~1 min left
+16:26:48 INFO    experiment: [era_95] Simple_Class_09: started (18046 individuals, 48 features, 2471 positives)
+16:26:48 INFO    experiment: [era_95] Simple_Class_09 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.575 AP 0.814 | axiom F1 0.325 (0.0s)
+16:26:49 INFO    experiment: [era_95] Simple_Class_09 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.601 AP 0.861 | axiom F1 0.354 (0.0s)
+16:26:49 INFO    experiment: [era_95] Simple_Class_09 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.573 AP 0.823 | axiom F1 0.282 (0.0s)
+16:26:49 INFO    experiment: [era_95] Simple_Class_09 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.569 AP 0.812 | axiom F1 0.324 (0.0s)
+16:26:49 INFO    experiment: [era_95] Simple_Class_09 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.578 AP 0.838 | axiom F1 0.348 (0.0s)
+16:26:51 INFO    experiment: [era_95] Simple_Class_09 | HB_VB   fold 1/5 | fit     2.3s | prob F1 0.826 AP 0.929 | axiom F1 0.353 (0.1s)
+16:26:54 INFO    experiment: [era_95] Simple_Class_09 | HB_VB   fold 2/5 | fit     2.3s | prob F1 0.850 AP 0.938 | axiom F1 0.368 (0.1s)
+16:26:56 INFO    experiment: [era_95] Simple_Class_09 | HB_VB   fold 3/5 | fit     2.4s | prob F1 0.845 AP 0.941 | axiom F1 0.307 (0.1s)
+16:26:58 INFO    experiment: [era_95] Simple_Class_09 | HB_VB   fold 4/5 | fit     2.3s | prob F1 0.845 AP 0.929 | axiom F1 0.333 (0.1s)
+16:27:01 INFO    experiment: [era_95] Simple_Class_09 | HB_VB   fold 5/5 | fit     2.7s | prob F1 0.844 AP 0.938 | axiom F1 0.395 (0.0s)
+16:27:02 INFO    experiment: [era_95] Simple_Class_09 | HB_EM   fold 1/5 | fit     0.5s | prob F1 0.823 AP 0.911 | axiom F1 0.337 (0.1s)
+16:27:02 INFO    experiment: [era_95] Simple_Class_09 | HB_EM   fold 2/5 | fit     0.3s | prob F1 0.813 AP 0.912 | axiom F1 0.368 (0.1s)
+16:27:03 INFO    experiment: [era_95] Simple_Class_09 | HB_EM   fold 3/5 | fit     0.3s | prob F1 0.850 AP 0.923 | axiom F1 0.318 (0.1s)
+16:27:03 INFO    experiment: [era_95] Simple_Class_09 | HB_EM   fold 4/5 | fit     0.3s | prob F1 0.814 AP 0.898 | axiom F1 0.337 (0.1s)
+16:27:03 INFO    experiment: [era_95] Simple_Class_09 | HB_EM   fold 5/5 | fit     0.3s | prob F1 0.828 AP 0.911 | axiom F1 0.355 (0.1s)
+16:27:04 INFO    experiment: [era_95] Simple_Class_09 | HB_GD   fold 1/5 | fit     0.7s | prob F1 0.792 AP 0.892 | axiom F1 0.337 (0.1s)
+16:27:05 INFO    experiment: [era_95] Simple_Class_09 | HB_GD   fold 2/5 | fit     0.7s | prob F1 0.798 AP 0.888 | axiom F1 0.390 (0.0s)
+16:27:06 INFO    experiment: [era_95] Simple_Class_09 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.812 AP 0.889 | axiom F1 0.328 (0.0s)
+16:27:06 INFO    experiment: [era_95] Simple_Class_09 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.783 AP 0.866 | axiom F1 0.351 (0.0s)
+16:27:07 INFO    experiment: [era_95] Simple_Class_09 | HB_GD   fold 5/5 | fit     0.6s | prob F1 0.801 AP 0.881 | axiom F1 0.355 (0.0s)
+16:27:07 INFO    experiment: [era_95] Simple_Class_09 | Tree    fold 1/5 | fit     0.0s | prob F1 0.662 AP 0.672
+16:27:07 INFO    experiment: [era_95] Simple_Class_09 | Tree    fold 2/5 | fit     0.0s | prob F1 0.669 AP 0.660
+16:27:07 INFO    experiment: [era_95] Simple_Class_09 | Tree    fold 3/5 | fit     0.0s | prob F1 0.624 AP 0.652
+16:27:07 INFO    experiment: [era_95] Simple_Class_09 | Tree    fold 4/5 | fit     0.0s | prob F1 0.628 AP 0.624
+16:27:07 INFO    experiment: [era_95] Simple_Class_09 | Tree    fold 5/5 | fit     0.0s | prob F1 0.668 AP 0.665
+16:27:07 INFO    experiment: [era_95] Simple_Class_09 | LogReg  fold 1/5 | fit     0.4s | prob F1 0.826 AP 0.909
+16:27:08 INFO    experiment: [era_95] Simple_Class_09 | LogReg  fold 2/5 | fit     0.4s | prob F1 0.826 AP 0.916
+16:27:08 INFO    experiment: [era_95] Simple_Class_09 | LogReg  fold 3/5 | fit     0.4s | prob F1 0.834 AP 0.925
+16:27:09 INFO    experiment: [era_95] Simple_Class_09 | LogReg  fold 4/5 | fit     0.4s | prob F1 0.817 AP 0.898
+16:27:09 INFO    experiment: [era_95] Simple_Class_09 | LogReg  fold 5/5 | fit     0.4s | prob F1 0.825 AP 0.908
+16:27:13 INFO    experiment: [era_95] Simple_Class_09 | HLogReg fold 1/5 | fit     3.4s | prob F1 0.700 AP 0.785
+16:27:16 INFO    experiment: [era_95] Simple_Class_09 | HLogReg fold 2/5 | fit     3.6s | prob F1 0.741 AP 0.827
+16:27:20 INFO    experiment: [era_95] Simple_Class_09 | HLogReg fold 3/5 | fit     3.5s | prob F1 0.702 AP 0.808
+16:27:23 INFO    experiment: [era_95] Simple_Class_09 | HLogReg fold 4/5 | fit     3.3s | prob F1 0.724 AP 0.825
+16:27:27 INFO    experiment: [era_95] Simple_Class_09 | HLogReg fold 5/5 | fit     3.7s | prob F1 0.714 AP 0.806
+16:27:27 INFO    experiment: [era_95] Simple_Class_09: finished in 38s
+16:27:27 INFO    train_evaluate: [era_95] Simple_Class_09 saved -- 14/15 targets done, 10 min elapsed, ~1 min left
+16:27:27 INFO    experiment: [era_95] Simple_Class_10: started (18046 individuals, 48 features, 1761 positives)
+16:27:27 INFO    experiment: [era_95] Simple_Class_10 | MBNB    fold 1/5 | fit     0.0s | prob F1 0.583 AP 0.794 | axiom F1 0.165 (0.0s)
+16:27:27 INFO    experiment: [era_95] Simple_Class_10 | MBNB    fold 2/5 | fit     0.0s | prob F1 0.594 AP 0.797 | axiom F1 0.158 (0.0s)
+16:27:27 INFO    experiment: [era_95] Simple_Class_10 | MBNB    fold 3/5 | fit     0.0s | prob F1 0.577 AP 0.798 | axiom F1 0.166 (0.0s)
+16:27:27 INFO    experiment: [era_95] Simple_Class_10 | MBNB    fold 4/5 | fit     0.0s | prob F1 0.585 AP 0.784 | axiom F1 0.160 (0.0s)
+16:27:27 INFO    experiment: [era_95] Simple_Class_10 | MBNB    fold 5/5 | fit     0.0s | prob F1 0.573 AP 0.790 | axiom F1 0.163 (0.0s)
+16:27:29 INFO    experiment: [era_95] Simple_Class_10 | HB_VB   fold 1/5 | fit     2.4s | prob F1 0.831 AP 0.913 | axiom F1 0.328 (0.0s)
+16:27:32 INFO    experiment: [era_95] Simple_Class_10 | HB_VB   fold 2/5 | fit     2.3s | prob F1 0.816 AP 0.911 | axiom F1 0.315 (0.0s)
+16:27:34 INFO    experiment: [era_95] Simple_Class_10 | HB_VB   fold 3/5 | fit     2.5s | prob F1 0.879 AP 0.942 | axiom F1 0.332 (0.0s)
+16:27:37 INFO    experiment: [era_95] Simple_Class_10 | HB_VB   fold 4/5 | fit     2.7s | prob F1 0.816 AP 0.912 | axiom F1 0.298 (0.0s)
+16:27:40 INFO    experiment: [era_95] Simple_Class_10 | HB_VB   fold 5/5 | fit     2.6s | prob F1 0.851 AP 0.924 | axiom F1 0.285 (0.0s)
+16:27:40 INFO    experiment: [era_95] Simple_Class_10 | HB_EM   fold 1/5 | fit     0.2s | prob F1 0.825 AP 0.901 | axiom F1 0.404 (0.0s)
+16:27:40 INFO    experiment: [era_95] Simple_Class_10 | HB_EM   fold 2/5 | fit     0.3s | prob F1 0.799 AP 0.893 | axiom F1 0.403 (0.0s)
+16:27:41 INFO    experiment: [era_95] Simple_Class_10 | HB_EM   fold 3/5 | fit     0.2s | prob F1 0.834 AP 0.914 | axiom F1 0.424 (0.0s)
+16:27:41 INFO    experiment: [era_95] Simple_Class_10 | HB_EM   fold 4/5 | fit     0.5s | prob F1 0.811 AP 0.897 | axiom F1 0.346 (0.0s)
+16:27:42 INFO    experiment: [era_95] Simple_Class_10 | HB_EM   fold 5/5 | fit     0.2s | prob F1 0.815 AP 0.903 | axiom F1 0.378 (0.0s)
+16:27:42 INFO    experiment: [era_95] Simple_Class_10 | HB_GD   fold 1/5 | fit     0.7s | prob F1 0.766 AP 0.880 | axiom F1 0.328 (0.0s)
+16:27:43 INFO    experiment: [era_95] Simple_Class_10 | HB_GD   fold 2/5 | fit     0.6s | prob F1 0.759 AP 0.886 | axiom F1 0.315 (0.0s)
+16:27:44 INFO    experiment: [era_95] Simple_Class_10 | HB_GD   fold 3/5 | fit     0.6s | prob F1 0.813 AP 0.915 | axiom F1 0.332 (0.0s)
+16:27:44 INFO    experiment: [era_95] Simple_Class_10 | HB_GD   fold 4/5 | fit     0.6s | prob F1 0.761 AP 0.881 | axiom F1 0.298 (0.0s)
+16:27:45 INFO    experiment: [era_95] Simple_Class_10 | HB_GD   fold 5/5 | fit     0.6s | prob F1 0.776 AP 0.876 | axiom F1 0.285 (0.0s)
+16:27:45 INFO    experiment: [era_95] Simple_Class_10 | Tree    fold 1/5 | fit     0.0s | prob F1 0.705 AP 0.595
+16:27:45 INFO    experiment: [era_95] Simple_Class_10 | Tree    fold 2/5 | fit     0.0s | prob F1 0.599 AP 0.582
+16:27:45 INFO    experiment: [era_95] Simple_Class_10 | Tree    fold 3/5 | fit     0.0s | prob F1 0.723 AP 0.610
+16:27:45 INFO    experiment: [era_95] Simple_Class_10 | Tree    fold 4/5 | fit     0.0s | prob F1 0.679 AP 0.563
+16:27:45 INFO    experiment: [era_95] Simple_Class_10 | Tree    fold 5/5 | fit     0.0s | prob F1 0.641 AP 0.625
+16:27:46 INFO    experiment: [era_95] Simple_Class_10 | LogReg  fold 1/5 | fit     0.6s | prob F1 0.820 AP 0.894
+16:27:46 INFO    experiment: [era_95] Simple_Class_10 | LogReg  fold 2/5 | fit     0.6s | prob F1 0.816 AP 0.884
+16:27:47 INFO    experiment: [era_95] Simple_Class_10 | LogReg  fold 3/5 | fit     0.5s | prob F1 0.863 AP 0.923
+16:27:47 INFO    experiment: [era_95] Simple_Class_10 | LogReg  fold 4/5 | fit     0.5s | prob F1 0.810 AP 0.885
+16:27:48 INFO    experiment: [era_95] Simple_Class_10 | LogReg  fold 5/5 | fit     0.5s | prob F1 0.854 AP 0.900
+16:27:52 INFO    experiment: [era_95] Simple_Class_10 | HLogReg fold 1/5 | fit     3.7s | prob F1 0.709 AP 0.790
+16:27:55 INFO    experiment: [era_95] Simple_Class_10 | HLogReg fold 2/5 | fit     3.7s | prob F1 0.000 AP 0.613
+16:27:59 INFO    experiment: [era_95] Simple_Class_10 | HLogReg fold 3/5 | fit     3.3s | prob F1 0.445 AP 0.831
+16:28:02 INFO    experiment: [era_95] Simple_Class_10 | HLogReg fold 4/5 | fit     3.6s | prob F1 0.719 AP 0.782
+16:28:06 INFO    experiment: [era_95] Simple_Class_10 | HLogReg fold 5/5 | fit     3.6s | prob F1 0.739 AP 0.816
+16:28:06 INFO    experiment: [era_95] Simple_Class_10: finished in 39s
+16:28:06 INFO    train_evaluate: [era_95] Simple_Class_10 saved -- 15/15 targets done, 10 min elapsed, ~0 min left
+16:28:06 INFO    train_evaluate: [era_95] results in /Users/navis/Sviluppo/spmjournal/sphm4kg/out/era_95/mr05
