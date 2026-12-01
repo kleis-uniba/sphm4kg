@@ -1,0 +1,208 @@
+17:57:38 INFO    train_evaluate: Command: src/train_evaluate.py --datasets yago3_39k --models LogReg_PU --missing-rate 0.5 --label-hiding 0.5 --run-name pu_mr05_lab05 --n-jobs 2
+17:57:38 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/yago3_39k
+17:57:38 INFO    MBM.pipeline: KG 'yago3_39k': 37711 individuals, 46927 features {'class': 46892, 'some': 35, 'some_inv': 0, 'some_data': 0}, 1059365 memberships, non-empty features: 46926
+17:57:38 INFO    MBM.features: Feature selection: {'all': 46927, 'kinds': 46927, 'support': 7182, 'deduplicated': 7071, 'max_features': 256, 'selected': 256}
+17:57:38 INFO    train_evaluate: [yago3_39k] incompleteness: {'rate': 0.5, 'reclosure': True, 'memberships_available': 628419, 'hidden_raw': 0.49954, 'restored': 175474, 'hidden_effective': 0.22031}
+17:57:38 INFO    train_evaluate: [yago3_39k] X = (37711, 256) after variable reduction (jdset), 20 targets
+17:57:38 INFO    train_evaluate: [yago3_39k] Simple_Class_01: 2/2 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Simple_Class_02: 3/3 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Simple_Class_03: 3/3 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Simple_Class_04: 3/3 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Simple_Class_05: 3/3 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Simple_Class_06: 3/3 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Simple_Class_07: 3/3 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Simple_Class_08: 2/2 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Simple_Class_09: 2/2 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Simple_Class_10: 3/3 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Hard_Class_01: 4/4 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Hard_Class_02: 3/4 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Hard_Class_03: 4/4 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Hard_Class_04: 4/5 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Hard_Class_05: 6/6 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Hard_Class_06: 8/8 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Hard_Class_07: 3/4 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Hard_Class_08: 3/3 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Hard_Class_09: 6/6 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] Hard_Class_10: 7/8 target literals in the model input
+17:57:38 INFO    train_evaluate: [yago3_39k] training 20 targets x 1 models x 5 folds (2 jobs in parallel); progress is logged per model and fold
+17:57:40 INFO    experiment: [yago3_39k] Simple_Class_02: started (37711 individuals, 256 features, 8037 positives)
+17:57:40 INFO    experiment: [yago3_39k] Simple_Class_01: started (37711 individuals, 256 features, 4649 positives)
+17:57:40 INFO    experiment: [yago3_39k] Simple_Class_01: label hiding ρ=0.5 -> labelled positives per training fold: [1847, 1860, 1817, 1832, 1898] (of [3719, 3720, 3719, 3719, 3719])
+17:57:40 INFO    experiment: [yago3_39k] Simple_Class_02: label hiding ρ=0.5 -> labelled positives per training fold: [3259, 3127, 3239, 3174, 3164] (of [6429, 6430, 6430, 6430, 6429])
+17:58:00 INFO    experiment: [yago3_39k] Simple_Class_02 | LogReg_PU fold 1/5 | fit    19.8s | prob F1 0.897 AP 0.960
+17:58:00 INFO    experiment: [yago3_39k] Simple_Class_01 | LogReg_PU fold 1/5 | fit    19.8s | prob F1 0.905 AP 0.945
+17:58:20 INFO    experiment: [yago3_39k] Simple_Class_02 | LogReg_PU fold 2/5 | fit    19.7s | prob F1 0.899 AP 0.970
+17:58:20 INFO    experiment: [yago3_39k] Simple_Class_01 | LogReg_PU fold 2/5 | fit    19.8s | prob F1 0.914 AP 0.957
+17:58:39 INFO    experiment: [yago3_39k] Simple_Class_01 | LogReg_PU fold 3/5 | fit    19.6s | prob F1 0.905 AP 0.948
+17:58:40 INFO    experiment: [yago3_39k] Simple_Class_02 | LogReg_PU fold 3/5 | fit    19.8s | prob F1 0.903 AP 0.968
+17:58:59 INFO    experiment: [yago3_39k] Simple_Class_01 | LogReg_PU fold 4/5 | fit    19.7s | prob F1 0.904 AP 0.940
+17:59:00 INFO    experiment: [yago3_39k] Simple_Class_02 | LogReg_PU fold 4/5 | fit    20.0s | prob F1 0.908 AP 0.966
+17:59:19 INFO    experiment: [yago3_39k] Simple_Class_01 | LogReg_PU fold 5/5 | fit    19.6s | prob F1 0.917 AP 0.953
+17:59:19 INFO    experiment: [yago3_39k] Simple_Class_01: finished in 99s
+17:59:19 INFO    train_evaluate: [yago3_39k] Simple_Class_01 saved -- 1/20 targets done, 2 min elapsed, ~32 min left
+17:59:19 INFO    experiment: [yago3_39k] Simple_Class_03: started (37711 individuals, 256 features, 17168 positives)
+17:59:19 INFO    experiment: [yago3_39k] Simple_Class_03: label hiding ρ=0.5 -> labelled positives per training fold: [6862, 6838, 6813, 6863, 6781] (of [13734, 13735, 13735, 13734, 13734])
+17:59:19 INFO    experiment: [yago3_39k] Simple_Class_02 | LogReg_PU fold 5/5 | fit    19.9s | prob F1 0.908 AP 0.956
+17:59:19 INFO    experiment: [yago3_39k] Simple_Class_02: finished in 99s
+17:59:19 INFO    train_evaluate: [yago3_39k] Simple_Class_02 saved -- 2/20 targets done, 2 min elapsed, ~15 min left
+17:59:20 INFO    experiment: [yago3_39k] Simple_Class_04: started (37711 individuals, 256 features, 3246 positives)
+17:59:20 INFO    experiment: [yago3_39k] Simple_Class_04: label hiding ρ=0.5 -> labelled positives per training fold: [1279, 1286, 1331, 1287, 1305] (of [2596, 2597, 2597, 2597, 2597])
+17:59:39 INFO    experiment: [yago3_39k] Simple_Class_03 | LogReg_PU fold 1/5 | fit    20.0s | prob F1 0.946 AP 0.988
+17:59:39 INFO    experiment: [yago3_39k] Simple_Class_04 | LogReg_PU fold 1/5 | fit    19.6s | prob F1 0.895 AP 0.920
+17:59:59 INFO    experiment: [yago3_39k] Simple_Class_04 | LogReg_PU fold 2/5 | fit    19.6s | prob F1 0.889 AP 0.911
+17:59:59 INFO    experiment: [yago3_39k] Simple_Class_03 | LogReg_PU fold 2/5 | fit    19.9s | prob F1 0.951 AP 0.987
+18:00:18 INFO    experiment: [yago3_39k] Simple_Class_04 | LogReg_PU fold 3/5 | fit    19.5s | prob F1 0.880 AP 0.911
+18:00:19 INFO    experiment: [yago3_39k] Simple_Class_03 | LogReg_PU fold 3/5 | fit    19.8s | prob F1 0.949 AP 0.989
+18:00:38 INFO    experiment: [yago3_39k] Simple_Class_04 | LogReg_PU fold 4/5 | fit    19.6s | prob F1 0.898 AP 0.921
+18:00:39 INFO    experiment: [yago3_39k] Simple_Class_03 | LogReg_PU fold 4/5 | fit    19.9s | prob F1 0.955 AP 0.989
+18:00:58 INFO    experiment: [yago3_39k] Simple_Class_04 | LogReg_PU fold 5/5 | fit    19.7s | prob F1 0.859 AP 0.899
+18:00:58 INFO    experiment: [yago3_39k] Simple_Class_04: finished in 98s
+18:00:58 INFO    experiment: [yago3_39k] Simple_Class_05: started (37711 individuals, 256 features, 10937 positives)
+18:00:58 INFO    experiment: [yago3_39k] Simple_Class_05: label hiding ρ=0.5 -> labelled positives per training fold: [4376, 4395, 4438, 4439, 4389] (of [8749, 8749, 8750, 8750, 8750])
+18:00:58 INFO    train_evaluate: [yago3_39k] Simple_Class_04 saved -- 3/20 targets done, 3 min elapsed, ~19 min left
+18:00:58 INFO    experiment: [yago3_39k] Simple_Class_03 | LogReg_PU fold 5/5 | fit    19.5s | prob F1 0.945 AP 0.988
+18:00:58 INFO    experiment: [yago3_39k] Simple_Class_03: finished in 99s
+18:00:58 INFO    train_evaluate: [yago3_39k] Simple_Class_03 saved -- 4/20 targets done, 3 min elapsed, ~13 min left
+18:00:58 INFO    experiment: [yago3_39k] Simple_Class_06: started (37711 individuals, 256 features, 18261 positives)
+18:00:58 INFO    experiment: [yago3_39k] Simple_Class_06: label hiding ρ=0.5 -> labelled positives per training fold: [7297, 7354, 7285, 7325, 7429] (of [14608, 14609, 14609, 14609, 14609])
+18:01:17 INFO    experiment: [yago3_39k] Simple_Class_05 | LogReg_PU fold 1/5 | fit    19.7s | prob F1 0.910 AP 0.971
+18:01:18 INFO    experiment: [yago3_39k] Simple_Class_06 | LogReg_PU fold 1/5 | fit    20.0s | prob F1 0.955 AP 0.982
+18:01:34 INFO    experiment: [yago3_39k] Simple_Class_05 | LogReg_PU fold 2/5 | fit    16.1s | prob F1 0.923 AP 0.980
+18:01:39 INFO    experiment: [yago3_39k] Simple_Class_06 | LogReg_PU fold 2/5 | fit    20.6s | prob F1 0.952 AP 0.981
+18:01:54 INFO    experiment: [yago3_39k] Simple_Class_05 | LogReg_PU fold 3/5 | fit    20.3s | prob F1 0.913 AP 0.976
+18:01:59 INFO    experiment: [yago3_39k] Simple_Class_06 | LogReg_PU fold 3/5 | fit    19.8s | prob F1 0.957 AP 0.983
+18:02:10 INFO    experiment: [yago3_39k] Simple_Class_05 | LogReg_PU fold 4/5 | fit    16.2s | prob F1 0.916 AP 0.976
+18:02:16 INFO    experiment: [yago3_39k] Simple_Class_06 | LogReg_PU fold 4/5 | fit    17.3s | prob F1 0.952 AP 0.983
+18:02:25 INFO    experiment: [yago3_39k] Simple_Class_05 | LogReg_PU fold 5/5 | fit    15.1s | prob F1 0.921 AP 0.976
+18:02:25 INFO    experiment: [yago3_39k] Simple_Class_05: finished in 88s
+18:02:25 INFO    experiment: [yago3_39k] Simple_Class_07: started (37711 individuals, 256 features, 4437 positives)
+18:02:25 INFO    experiment: [yago3_39k] Simple_Class_07: label hiding ρ=0.5 -> labelled positives per training fold: [1769, 1758, 1781, 1723, 1738] (of [3549, 3550, 3550, 3550, 3549])
+18:02:25 INFO    train_evaluate: [yago3_39k] Simple_Class_05 saved -- 5/20 targets done, 5 min elapsed, ~14 min left
+18:02:35 INFO    experiment: [yago3_39k] Simple_Class_06 | LogReg_PU fold 5/5 | fit    18.5s | prob F1 0.954 AP 0.980
+18:02:35 INFO    experiment: [yago3_39k] Simple_Class_06: finished in 96s
+18:02:35 INFO    experiment: [yago3_39k] Simple_Class_08: started (37711 individuals, 256 features, 8796 positives)
+18:02:35 INFO    train_evaluate: [yago3_39k] Simple_Class_06 saved -- 6/20 targets done, 5 min elapsed, ~12 min left
+18:02:35 INFO    experiment: [yago3_39k] Simple_Class_08: label hiding ρ=0.5 -> labelled positives per training fold: [3525, 3431, 3486, 3541, 3567] (of [7036, 7037, 7037, 7037, 7037])
+18:02:45 INFO    experiment: [yago3_39k] Simple_Class_07 | LogReg_PU fold 1/5 | fit    19.7s | prob F1 0.880 AP 0.935
+18:02:54 INFO    experiment: [yago3_39k] Simple_Class_08 | LogReg_PU fold 1/5 | fit    19.3s | prob F1 0.968 AP 0.993
+18:03:05 INFO    experiment: [yago3_39k] Simple_Class_07 | LogReg_PU fold 2/5 | fit    19.6s | prob F1 0.889 AP 0.931
+18:03:13 INFO    experiment: [yago3_39k] Simple_Class_08 | LogReg_PU fold 2/5 | fit    19.1s | prob F1 0.969 AP 0.993
+18:03:24 INFO    experiment: [yago3_39k] Simple_Class_07 | LogReg_PU fold 3/5 | fit    19.6s | prob F1 0.891 AP 0.939
+18:03:33 INFO    experiment: [yago3_39k] Simple_Class_08 | LogReg_PU fold 3/5 | fit    19.6s | prob F1 0.964 AP 0.992
+18:03:44 INFO    experiment: [yago3_39k] Simple_Class_07 | LogReg_PU fold 4/5 | fit    19.6s | prob F1 0.885 AP 0.949
+18:03:52 INFO    experiment: [yago3_39k] Simple_Class_08 | LogReg_PU fold 4/5 | fit    19.4s | prob F1 0.959 AP 0.994
+18:04:04 INFO    experiment: [yago3_39k] Simple_Class_07 | LogReg_PU fold 5/5 | fit    19.8s | prob F1 0.884 AP 0.938
+18:04:04 INFO    experiment: [yago3_39k] Simple_Class_07: finished in 99s
+18:04:04 INFO    experiment: [yago3_39k] Simple_Class_09: started (37711 individuals, 256 features, 14831 positives)
+18:04:04 INFO    train_evaluate: [yago3_39k] Simple_Class_07 saved -- 7/20 targets done, 6 min elapsed, ~12 min left
+18:04:04 INFO    experiment: [yago3_39k] Simple_Class_09: label hiding ρ=0.5 -> labelled positives per training fold: [5894, 5930, 5882, 5815, 5888] (of [11864, 11865, 11865, 11865, 11865])
+18:04:08 INFO    experiment: [yago3_39k] Simple_Class_08 | LogReg_PU fold 5/5 | fit    16.3s | prob F1 0.973 AP 0.995
+18:04:08 INFO    experiment: [yago3_39k] Simple_Class_08: finished in 94s
+18:04:08 INFO    train_evaluate: [yago3_39k] Simple_Class_08 saved -- 8/20 targets done, 7 min elapsed, ~10 min left
+18:04:08 INFO    experiment: [yago3_39k] Simple_Class_10: started (37711 individuals, 256 features, 4859 positives)
+18:04:08 INFO    experiment: [yago3_39k] Simple_Class_10: label hiding ρ=0.5 -> labelled positives per training fold: [1941, 1920, 1961, 1939, 1944] (of [3887, 3888, 3887, 3887, 3887])
+18:04:23 INFO    experiment: [yago3_39k] Simple_Class_09 | LogReg_PU fold 1/5 | fit    19.7s | prob F1 0.984 AP 0.998
+18:04:28 INFO    experiment: [yago3_39k] Simple_Class_10 | LogReg_PU fold 1/5 | fit    19.6s | prob F1 0.903 AP 0.925
+18:04:43 INFO    experiment: [yago3_39k] Simple_Class_09 | LogReg_PU fold 2/5 | fit    19.7s | prob F1 0.980 AP 0.998
+18:04:48 INFO    experiment: [yago3_39k] Simple_Class_10 | LogReg_PU fold 2/5 | fit    19.7s | prob F1 0.906 AP 0.932
+18:05:03 INFO    experiment: [yago3_39k] Simple_Class_09 | LogReg_PU fold 3/5 | fit    19.7s | prob F1 0.982 AP 0.998
+18:05:07 INFO    experiment: [yago3_39k] Simple_Class_10 | LogReg_PU fold 3/5 | fit    19.7s | prob F1 0.903 AP 0.924
+18:05:23 INFO    experiment: [yago3_39k] Simple_Class_09 | LogReg_PU fold 4/5 | fit    19.7s | prob F1 0.983 AP 0.998
+18:05:27 INFO    experiment: [yago3_39k] Simple_Class_10 | LogReg_PU fold 4/5 | fit    19.6s | prob F1 0.921 AP 0.940
+18:05:42 INFO    experiment: [yago3_39k] Simple_Class_09 | LogReg_PU fold 5/5 | fit    19.7s | prob F1 0.981 AP 0.998
+18:05:42 INFO    experiment: [yago3_39k] Simple_Class_09: finished in 99s
+18:05:42 INFO    experiment: [yago3_39k] Hard_Class_01: started (37711 individuals, 256 features, 3375 positives)
+18:05:42 INFO    experiment: [yago3_39k] Hard_Class_01: label hiding ρ=0.5 -> labelled positives per training fold: [1330, 1351, 1390, 1364, 1380] (of [2700, 2700, 2700, 2700, 2700])
+18:05:42 INFO    train_evaluate: [yago3_39k] Simple_Class_09 saved -- 9/20 targets done, 8 min elapsed, ~10 min left
+18:05:47 INFO    experiment: [yago3_39k] Simple_Class_10 | LogReg_PU fold 5/5 | fit    19.7s | prob F1 0.925 AP 0.942
+18:05:47 INFO    experiment: [yago3_39k] Simple_Class_10: finished in 98s
+18:05:47 INFO    experiment: [yago3_39k] Hard_Class_02: started (37711 individuals, 256 features, 6920 positives)
+18:05:47 INFO    experiment: [yago3_39k] Hard_Class_02: label hiding ρ=0.5 -> labelled positives per training fold: [2768, 2854, 2818, 2779, 2778] (of [5536, 5536, 5536, 5536, 5536])
+18:05:47 INFO    train_evaluate: [yago3_39k] Simple_Class_10 saved -- 10/20 targets done, 8 min elapsed, ~8 min left
+18:06:01 INFO    experiment: [yago3_39k] Hard_Class_01 | LogReg_PU fold 1/5 | fit    18.9s | prob F1 0.907 AP 0.954
+18:06:07 INFO    experiment: [yago3_39k] Hard_Class_02 | LogReg_PU fold 1/5 | fit    19.8s | prob F1 0.834 AP 0.922
+18:06:20 INFO    experiment: [yago3_39k] Hard_Class_01 | LogReg_PU fold 2/5 | fit    18.7s | prob F1 0.922 AP 0.958
+18:06:26 INFO    experiment: [yago3_39k] Hard_Class_02 | LogReg_PU fold 2/5 | fit    19.5s | prob F1 0.847 AP 0.918
+18:06:39 INFO    experiment: [yago3_39k] Hard_Class_01 | LogReg_PU fold 3/5 | fit    18.9s | prob F1 0.928 AP 0.961
+18:06:46 INFO    experiment: [yago3_39k] Hard_Class_02 | LogReg_PU fold 3/5 | fit    19.6s | prob F1 0.820 AP 0.913
+18:06:58 INFO    experiment: [yago3_39k] Hard_Class_01 | LogReg_PU fold 4/5 | fit    18.9s | prob F1 0.909 AP 0.941
+18:07:05 INFO    experiment: [yago3_39k] Hard_Class_02 | LogReg_PU fold 4/5 | fit    19.6s | prob F1 0.827 AP 0.913
+18:07:17 INFO    experiment: [yago3_39k] Hard_Class_01 | LogReg_PU fold 5/5 | fit    19.0s | prob F1 0.920 AP 0.960
+18:07:17 INFO    experiment: [yago3_39k] Hard_Class_01: finished in 95s
+18:07:17 INFO    experiment: [yago3_39k] Hard_Class_03: started (37711 individuals, 256 features, 12866 positives)
+18:07:17 INFO    experiment: [yago3_39k] Hard_Class_03: label hiding ρ=0.5 -> labelled positives per training fold: [5202, 5202, 5146, 5191, 5171] (of [10292, 10293, 10293, 10293, 10293])
+18:07:17 INFO    train_evaluate: [yago3_39k] Hard_Class_01 saved -- 11/20 targets done, 10 min elapsed, ~8 min left
+18:07:25 INFO    experiment: [yago3_39k] Hard_Class_02 | LogReg_PU fold 5/5 | fit    19.8s | prob F1 0.828 AP 0.915
+18:07:25 INFO    experiment: [yago3_39k] Hard_Class_02: finished in 98s
+18:07:25 INFO    experiment: [yago3_39k] Hard_Class_04: started (37711 individuals, 256 features, 3131 positives)
+18:07:25 INFO    train_evaluate: [yago3_39k] Hard_Class_02 saved -- 12/20 targets done, 10 min elapsed, ~7 min left
+18:07:25 INFO    experiment: [yago3_39k] Hard_Class_04: label hiding ρ=0.5 -> labelled positives per training fold: [1271, 1223, 1275, 1197, 1228] (of [2504, 2505, 2505, 2505, 2505])
+18:07:37 INFO    experiment: [yago3_39k] Hard_Class_03 | LogReg_PU fold 1/5 | fit    19.6s | prob F1 0.813 AP 0.929
+18:07:45 INFO    experiment: [yago3_39k] Hard_Class_04 | LogReg_PU fold 1/5 | fit    19.8s | prob F1 0.866 AP 0.900
+18:07:56 INFO    experiment: [yago3_39k] Hard_Class_03 | LogReg_PU fold 2/5 | fit    19.7s | prob F1 0.814 AP 0.929
+18:08:05 INFO    experiment: [yago3_39k] Hard_Class_04 | LogReg_PU fold 2/5 | fit    19.6s | prob F1 0.876 AP 0.924
+18:08:16 INFO    experiment: [yago3_39k] Hard_Class_03 | LogReg_PU fold 3/5 | fit    19.6s | prob F1 0.810 AP 0.926
+18:08:24 INFO    experiment: [yago3_39k] Hard_Class_04 | LogReg_PU fold 3/5 | fit    19.7s | prob F1 0.851 AP 0.899
+18:08:36 INFO    experiment: [yago3_39k] Hard_Class_03 | LogReg_PU fold 4/5 | fit    19.6s | prob F1 0.805 AP 0.923
+18:08:44 INFO    experiment: [yago3_39k] Hard_Class_04 | LogReg_PU fold 4/5 | fit    19.7s | prob F1 0.877 AP 0.930
+18:08:56 INFO    experiment: [yago3_39k] Hard_Class_03 | LogReg_PU fold 5/5 | fit    19.8s | prob F1 0.812 AP 0.929
+18:08:56 INFO    experiment: [yago3_39k] Hard_Class_03: finished in 99s
+18:08:56 INFO    experiment: [yago3_39k] Hard_Class_05: started (37711 individuals, 256 features, 6060 positives)
+18:08:56 INFO    experiment: [yago3_39k] Hard_Class_05: label hiding ρ=0.5 -> labelled positives per training fold: [2431, 2453, 2435, 2462, 2460] (of [4848, 4848, 4848, 4848, 4848])
+18:08:56 INFO    train_evaluate: [yago3_39k] Hard_Class_03 saved -- 13/20 targets done, 11 min elapsed, ~6 min left
+18:09:04 INFO    experiment: [yago3_39k] Hard_Class_04 | LogReg_PU fold 5/5 | fit    19.7s | prob F1 0.857 AP 0.918
+18:09:04 INFO    experiment: [yago3_39k] Hard_Class_04: finished in 98s
+18:09:04 INFO    experiment: [yago3_39k] Hard_Class_06: started (37711 individuals, 256 features, 13553 positives)
+18:09:04 INFO    train_evaluate: [yago3_39k] Hard_Class_04 saved -- 14/20 targets done, 11 min elapsed, ~5 min left
+18:09:04 INFO    experiment: [yago3_39k] Hard_Class_06: label hiding ρ=0.5 -> labelled positives per training fold: [5425, 5359, 5410, 5326, 5479] (of [10842, 10842, 10842, 10843, 10843])
+18:09:15 INFO    experiment: [yago3_39k] Hard_Class_05 | LogReg_PU fold 1/5 | fit    19.6s | prob F1 0.865 AP 0.916
+18:09:20 INFO    experiment: [yago3_39k] Hard_Class_06 | LogReg_PU fold 1/5 | fit    16.6s | prob F1 0.777 AP 0.887
+18:09:35 INFO    experiment: [yago3_39k] Hard_Class_05 | LogReg_PU fold 2/5 | fit    19.6s | prob F1 0.870 AP 0.917
+18:09:38 INFO    experiment: [yago3_39k] Hard_Class_06 | LogReg_PU fold 2/5 | fit    17.3s | prob F1 0.766 AP 0.869
+18:09:55 INFO    experiment: [yago3_39k] Hard_Class_05 | LogReg_PU fold 3/5 | fit    19.6s | prob F1 0.875 AP 0.923
+18:09:57 INFO    experiment: [yago3_39k] Hard_Class_06 | LogReg_PU fold 3/5 | fit    19.5s | prob F1 0.752 AP 0.870
+18:10:14 INFO    experiment: [yago3_39k] Hard_Class_05 | LogReg_PU fold 4/5 | fit    19.5s | prob F1 0.858 AP 0.909
+18:10:14 INFO    experiment: [yago3_39k] Hard_Class_06 | LogReg_PU fold 4/5 | fit    17.0s | prob F1 0.764 AP 0.877
+18:10:33 INFO    experiment: [yago3_39k] Hard_Class_06 | LogReg_PU fold 5/5 | fit    18.7s | prob F1 0.757 AP 0.867
+18:10:33 INFO    experiment: [yago3_39k] Hard_Class_06: finished in 89s
+18:10:33 INFO    train_evaluate: [yago3_39k] Hard_Class_06 saved -- 15/20 targets done, 13 min elapsed, ~4 min left
+18:10:33 INFO    experiment: [yago3_39k] Hard_Class_07: started (37711 individuals, 256 features, 4414 positives)
+18:10:33 INFO    experiment: [yago3_39k] Hard_Class_07: label hiding ρ=0.5 -> labelled positives per training fold: [1750, 1778, 1748, 1741, 1778] (of [3531, 3532, 3531, 3531, 3531])
+18:10:34 INFO    experiment: [yago3_39k] Hard_Class_05 | LogReg_PU fold 5/5 | fit    19.6s | prob F1 0.870 AP 0.915
+18:10:34 INFO    experiment: [yago3_39k] Hard_Class_05: finished in 98s
+18:10:34 INFO    experiment: [yago3_39k] Hard_Class_08: started (37711 individuals, 256 features, 8943 positives)
+18:10:34 INFO    experiment: [yago3_39k] Hard_Class_08: label hiding ρ=0.5 -> labelled positives per training fold: [3514, 3630, 3561, 3598, 3593] (of [7154, 7155, 7155, 7154, 7154])
+18:10:34 INFO    train_evaluate: [yago3_39k] Hard_Class_05 saved -- 16/20 targets done, 13 min elapsed, ~3 min left
+18:10:53 INFO    experiment: [yago3_39k] Hard_Class_07 | LogReg_PU fold 1/5 | fit    19.6s | prob F1 0.819 AP 0.891
+18:10:54 INFO    experiment: [yago3_39k] Hard_Class_08 | LogReg_PU fold 1/5 | fit    19.7s | prob F1 0.792 AP 0.917
+18:11:13 INFO    experiment: [yago3_39k] Hard_Class_07 | LogReg_PU fold 2/5 | fit    19.9s | prob F1 0.805 AP 0.886
+18:11:13 INFO    experiment: [yago3_39k] Hard_Class_08 | LogReg_PU fold 2/5 | fit    19.7s | prob F1 0.790 AP 0.905
+18:11:32 INFO    experiment: [yago3_39k] Hard_Class_07 | LogReg_PU fold 3/5 | fit    19.7s | prob F1 0.798 AP 0.872
+18:11:33 INFO    experiment: [yago3_39k] Hard_Class_08 | LogReg_PU fold 3/5 | fit    19.6s | prob F1 0.792 AP 0.911
+18:11:53 INFO    experiment: [yago3_39k] Hard_Class_07 | LogReg_PU fold 4/5 | fit    20.4s | prob F1 0.814 AP 0.882
+18:11:53 INFO    experiment: [yago3_39k] Hard_Class_08 | LogReg_PU fold 4/5 | fit    20.4s | prob F1 0.794 AP 0.911
+18:12:13 INFO    experiment: [yago3_39k] Hard_Class_07 | LogReg_PU fold 5/5 | fit    19.9s | prob F1 0.807 AP 0.883
+18:12:13 INFO    experiment: [yago3_39k] Hard_Class_07: finished in 100s
+18:12:13 INFO    experiment: [yago3_39k] Hard_Class_09: started (37711 individuals, 256 features, 11729 positives)
+18:12:13 INFO    experiment: [yago3_39k] Hard_Class_09: label hiding ρ=0.5 -> labelled positives per training fold: [4737, 4718, 4734, 4730, 4703] (of [9383, 9383, 9383, 9383, 9384])
+18:12:13 INFO    train_evaluate: [yago3_39k] Hard_Class_07 saved -- 17/20 targets done, 15 min elapsed, ~3 min left
+18:12:13 INFO    experiment: [yago3_39k] Hard_Class_08 | LogReg_PU fold 5/5 | fit    19.7s | prob F1 0.800 AP 0.912
+18:12:13 INFO    experiment: [yago3_39k] Hard_Class_08: finished in 99s
+18:12:13 INFO    experiment: [yago3_39k] Hard_Class_10: started (37711 individuals, 256 features, 2514 positives)
+18:12:13 INFO    train_evaluate: [yago3_39k] Hard_Class_08 saved -- 18/20 targets done, 15 min elapsed, ~2 min left
+18:12:13 INFO    experiment: [yago3_39k] Hard_Class_10: label hiding ρ=0.5 -> labelled positives per training fold: [1021, 1012, 1019, 994, 987] (of [2011, 2012, 2011, 2011, 2011])
+18:12:32 INFO    experiment: [yago3_39k] Hard_Class_09 | LogReg_PU fold 1/5 | fit    19.7s | prob F1 0.898 AP 0.942
+18:12:33 INFO    experiment: [yago3_39k] Hard_Class_10 | LogReg_PU fold 1/5 | fit    19.6s | prob F1 0.665 AP 0.702
+18:12:52 INFO    experiment: [yago3_39k] Hard_Class_09 | LogReg_PU fold 2/5 | fit    19.6s | prob F1 0.904 AP 0.947
+18:12:52 INFO    experiment: [yago3_39k] Hard_Class_10 | LogReg_PU fold 2/5 | fit    19.6s | prob F1 0.706 AP 0.741
+18:13:06 INFO    experiment: [yago3_39k] Hard_Class_09 | LogReg_PU fold 3/5 | fit    13.5s | prob F1 0.900 AP 0.941
+18:13:12 INFO    experiment: [yago3_39k] Hard_Class_10 | LogReg_PU fold 3/5 | fit    19.7s | prob F1 0.663 AP 0.708
+18:13:22 INFO    experiment: [yago3_39k] Hard_Class_09 | LogReg_PU fold 4/5 | fit    16.0s | prob F1 0.901 AP 0.946
+18:13:32 INFO    experiment: [yago3_39k] Hard_Class_10 | LogReg_PU fold 4/5 | fit    19.7s | prob F1 0.658 AP 0.713
+18:13:38 INFO    experiment: [yago3_39k] Hard_Class_09 | LogReg_PU fold 5/5 | fit    16.6s | prob F1 0.899 AP 0.943
+18:13:38 INFO    experiment: [yago3_39k] Hard_Class_09: finished in 86s
+18:13:38 INFO    train_evaluate: [yago3_39k] Hard_Class_09 saved -- 19/20 targets done, 16 min elapsed, ~1 min left
+18:13:51 INFO    experiment: [yago3_39k] Hard_Class_10 | LogReg_PU fold 5/5 | fit    19.2s | prob F1 0.734 AP 0.778
+18:13:51 INFO    experiment: [yago3_39k] Hard_Class_10: finished in 98s
+18:13:51 INFO    train_evaluate: [yago3_39k] Hard_Class_10 saved -- 20/20 targets done, 16 min elapsed, ~0 min left
+18:13:51 INFO    train_evaluate: [yago3_39k] results in /Users/navis/Sviluppo/spmjournal/sphm4kg/out/yago3_39k/pu_mr05_lab05

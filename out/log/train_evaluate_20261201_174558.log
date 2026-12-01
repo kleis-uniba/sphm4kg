@@ -1,0 +1,158 @@
+17:45:58 INFO    train_evaluate: Command: src/train_evaluate.py --datasets era_95 --models RIPPER --missing-rate 0.5 --label-hiding 0.5 --run-name ripper_mr05_lab05 --n-jobs 2
+17:45:58 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/era_95
+17:45:58 INFO    MBM.pipeline: KG 'era_95': 18046 individuals, 121 features {'class': 41, 'some': 80, 'some_inv': 0, 'some_data': 0}, 508321 memberships, non-empty features: 77
+17:45:58 INFO    MBM.features: Feature selection: {'all': 121, 'kinds': 121, 'support': 76, 'deduplicated': 48, 'selected': 48}
+17:45:58 INFO    train_evaluate: [era_95] incompleteness: {'rate': 0.5, 'reclosure': True, 'memberships_available': 331205, 'hidden_raw': 0.49971, 'restored': 44763, 'hidden_effective': 0.36456}
+17:45:58 INFO    train_evaluate: [era_95] X = (18046, 48) after variable reduction (jdset), 15 targets
+17:45:58 INFO    train_evaluate: [era_95] Hard_Class_01: 4/5 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Hard_Class_02: 3/4 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Hard_Class_03: 4/4 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Hard_Class_04: 5/6 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Hard_Class_05: 2/3 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Simple_Class_01: 2/2 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Simple_Class_02: 4/4 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Simple_Class_03: 2/2 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Simple_Class_04: 2/2 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Simple_Class_05: 4/4 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Simple_Class_06: 2/2 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Simple_Class_07: 1/3 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Simple_Class_08: 1/2 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Simple_Class_09: 3/4 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] Simple_Class_10: 2/4 target literals in the model input
+17:45:58 INFO    train_evaluate: [era_95] training 15 targets x 1 models x 5 folds (2 jobs in parallel); progress is logged per model and fold
+17:46:00 INFO    experiment: [era_95] Hard_Class_01: started (18046 individuals, 48 features, 2030 positives)
+17:46:00 INFO    experiment: [era_95] Hard_Class_02: started (18046 individuals, 48 features, 5327 positives)
+17:46:00 INFO    experiment: [era_95] Hard_Class_01: label hiding ρ=0.5 -> labelled positives per training fold: [801, 832, 812, 816, 836] (of [1624, 1624, 1624, 1624, 1624])
+17:46:00 INFO    experiment: [era_95] Hard_Class_02: label hiding ρ=0.5 -> labelled positives per training fold: [2140, 2193, 2167, 2157, 2162] (of [4261, 4262, 4262, 4262, 4261])
+17:46:09 INFO    experiment: [era_95] Hard_Class_01 | RIPPER  fold 1/5 | fit     7.1s | prob F1 0.592 AP 0.451
+17:46:15 INFO    experiment: [era_95] Hard_Class_02 | RIPPER  fold 1/5 | fit    11.3s | prob F1 0.361 AP 0.440
+17:46:19 INFO    experiment: [era_95] Hard_Class_01 | RIPPER  fold 2/5 | fit     7.0s | prob F1 0.562 AP 0.409
+17:46:26 INFO    experiment: [era_95] Hard_Class_02 | RIPPER  fold 2/5 | fit     8.6s | prob F1 0.355 AP 0.444
+17:46:30 INFO    experiment: [era_95] Hard_Class_01 | RIPPER  fold 3/5 | fit     8.1s | prob F1 0.472 AP 0.373
+17:46:42 INFO    experiment: [era_95] Hard_Class_01 | RIPPER  fold 4/5 | fit     9.0s | prob F1 0.481 AP 0.373
+17:46:46 INFO    experiment: [era_95] Hard_Class_02 | RIPPER  fold 3/5 | fit    16.0s | prob F1 0.318 AP 0.426
+17:46:53 INFO    experiment: [era_95] Hard_Class_01 | RIPPER  fold 5/5 | fit     8.5s | prob F1 0.558 AP 0.406
+17:46:53 INFO    experiment: [era_95] Hard_Class_01: finished in 53s
+17:46:53 INFO    train_evaluate: [era_95] Hard_Class_01 saved -- 1/15 targets done, 1 min elapsed, ~13 min left
+17:46:53 INFO    experiment: [era_95] Hard_Class_03: started (18046 individuals, 48 features, 6635 positives)
+17:46:53 INFO    experiment: [era_95] Hard_Class_03: label hiding ρ=0.5 -> labelled positives per training fold: [2654, 2681, 2694, 2705, 2701] (of [5308, 5308, 5308, 5308, 5308])
+17:46:57 INFO    experiment: [era_95] Hard_Class_02 | RIPPER  fold 4/5 | fit     8.5s | prob F1 0.343 AP 0.434
+17:47:05 INFO    experiment: [era_95] Hard_Class_03 | RIPPER  fold 1/5 | fit    10.6s | prob F1 0.182 AP 0.423
+17:47:06 INFO    experiment: [era_95] Hard_Class_02 | RIPPER  fold 5/5 | fit     6.3s | prob F1 0.454 AP 0.491
+17:47:06 INFO    experiment: [era_95] Hard_Class_02: finished in 66s
+17:47:06 INFO    train_evaluate: [era_95] Hard_Class_02 saved -- 2/15 targets done, 1 min elapsed, ~7 min left
+17:47:06 INFO    experiment: [era_95] Hard_Class_04: started (18046 individuals, 48 features, 1496 positives)
+17:47:06 INFO    experiment: [era_95] Hard_Class_04: label hiding ρ=0.5 -> labelled positives per training fold: [605, 578, 601, 577, 598] (of [1196, 1197, 1197, 1197, 1197])
+17:47:12 INFO    experiment: [era_95] Hard_Class_04 | RIPPER  fold 1/5 | fit     5.2s | prob F1 0.464 AP 0.351
+17:47:18 INFO    experiment: [era_95] Hard_Class_04 | RIPPER  fold 2/5 | fit     4.5s | prob F1 0.493 AP 0.374
+17:47:22 INFO    experiment: [era_95] Hard_Class_03 | RIPPER  fold 2/5 | fit    15.9s | prob F1 0.498 AP 0.567
+17:47:23 INFO    experiment: [era_95] Hard_Class_04 | RIPPER  fold 3/5 | fit     4.9s | prob F1 0.372 AP 0.284
+17:47:30 INFO    experiment: [era_95] Hard_Class_04 | RIPPER  fold 4/5 | fit     5.5s | prob F1 0.415 AP 0.314
+17:47:34 INFO    experiment: [era_95] Hard_Class_04 | RIPPER  fold 5/5 | fit     3.8s | prob F1 0.456 AP 0.333
+17:47:34 INFO    experiment: [era_95] Hard_Class_04: finished in 28s
+17:47:34 INFO    experiment: [era_95] Hard_Class_05: started (18046 individuals, 48 features, 1328 positives)
+17:47:34 INFO    experiment: [era_95] Hard_Class_05: label hiding ρ=0.5 -> labelled positives per training fold: [567, 539, 516, 530, 557] (of [1062, 1063, 1063, 1062, 1062])
+17:47:34 INFO    train_evaluate: [era_95] Hard_Class_04 saved -- 3/15 targets done, 2 min elapsed, ~6 min left
+17:47:38 INFO    experiment: [era_95] Hard_Class_03 | RIPPER  fold 3/5 | fit    14.0s | prob F1 0.401 AP 0.510
+17:47:39 INFO    experiment: [era_95] Hard_Class_05 | RIPPER  fold 1/5 | fit     4.2s | prob F1 0.388 AP 0.271
+17:47:43 INFO    experiment: [era_95] Hard_Class_05 | RIPPER  fold 2/5 | fit     2.8s | prob F1 0.579 AP 0.406
+17:47:49 INFO    experiment: [era_95] Hard_Class_03 | RIPPER  fold 4/5 | fit    10.2s | prob F1 0.191 AP 0.426
+17:47:50 INFO    experiment: [era_95] Hard_Class_05 | RIPPER  fold 3/5 | fit     6.0s | prob F1 0.343 AP 0.260
+17:47:54 INFO    experiment: [era_95] Hard_Class_05 | RIPPER  fold 4/5 | fit     3.8s | prob F1 0.458 AP 0.324
+17:47:58 INFO    experiment: [era_95] Hard_Class_03 | RIPPER  fold 5/5 | fit     7.4s | prob F1 0.413 AP 0.524
+17:47:58 INFO    experiment: [era_95] Hard_Class_03: finished in 65s
+17:47:58 INFO    experiment: [era_95] Simple_Class_01: started (18046 individuals, 48 features, 2449 positives)
+17:47:58 INFO    experiment: [era_95] Simple_Class_01: label hiding ρ=0.5 -> labelled positives per training fold: [970, 979, 954, 952, 1010] (of [1959, 1960, 1959, 1959, 1959])
+17:47:58 INFO    train_evaluate: [era_95] Hard_Class_03 saved -- 4/15 targets done, 2 min elapsed, ~5 min left
+17:47:59 INFO    experiment: [era_95] Hard_Class_05 | RIPPER  fold 5/5 | fit     4.2s | prob F1 0.582 AP 0.449
+17:47:59 INFO    experiment: [era_95] Hard_Class_05: finished in 25s
+17:47:59 INFO    experiment: [era_95] Simple_Class_02: started (18046 individuals, 48 features, 3395 positives)
+17:47:59 INFO    train_evaluate: [era_95] Hard_Class_05 saved -- 5/15 targets done, 2 min elapsed, ~4 min left
+17:47:59 INFO    experiment: [era_95] Simple_Class_02: label hiding ρ=0.5 -> labelled positives per training fold: [1379, 1320, 1361, 1297, 1347] (of [2716, 2716, 2716, 2716, 2716])
+17:48:15 INFO    experiment: [era_95] Simple_Class_01 | RIPPER  fold 1/5 | fit    11.9s | prob F1 0.616 AP 0.520
+17:48:20 INFO    experiment: [era_95] Simple_Class_02 | RIPPER  fold 1/5 | fit    12.2s | prob F1 0.755 AP 0.686
+17:48:34 INFO    experiment: [era_95] Simple_Class_01 | RIPPER  fold 2/5 | fit    13.4s | prob F1 0.704 AP 0.605
+17:48:39 INFO    experiment: [era_95] Simple_Class_02 | RIPPER  fold 2/5 | fit     9.6s | prob F1 0.796 AP 0.736
+17:48:50 INFO    experiment: [era_95] Simple_Class_01 | RIPPER  fold 3/5 | fit    10.1s | prob F1 0.722 AP 0.624
+17:49:00 INFO    experiment: [era_95] Simple_Class_02 | RIPPER  fold 3/5 | fit    11.1s | prob F1 0.733 AP 0.675
+17:49:11 INFO    experiment: [era_95] Simple_Class_01 | RIPPER  fold 4/5 | fit    14.5s | prob F1 0.678 AP 0.575
+17:49:23 INFO    experiment: [era_95] Simple_Class_02 | RIPPER  fold 4/5 | fit    13.5s | prob F1 0.686 AP 0.633
+17:49:27 INFO    experiment: [era_95] Simple_Class_01 | RIPPER  fold 5/5 | fit    10.3s | prob F1 0.729 AP 0.629
+17:49:27 INFO    experiment: [era_95] Simple_Class_01: finished in 89s
+17:49:27 INFO    experiment: [era_95] Simple_Class_03: started (18046 individuals, 48 features, 6456 positives)
+17:49:27 INFO    experiment: [era_95] Simple_Class_03: label hiding ρ=0.5 -> labelled positives per training fold: [2601, 2595, 2542, 2636, 2577] (of [5164, 5165, 5165, 5165, 5165])
+17:49:27 INFO    train_evaluate: [era_95] Simple_Class_01 saved -- 6/15 targets done, 3 min elapsed, ~5 min left
+17:49:40 INFO    experiment: [era_95] Simple_Class_02 | RIPPER  fold 5/5 | fit     9.0s | prob F1 0.797 AP 0.737
+17:49:40 INFO    experiment: [era_95] Simple_Class_02: finished in 100s
+17:49:40 INFO    experiment: [era_95] Simple_Class_04: started (18046 individuals, 48 features, 1361 positives)
+17:49:40 INFO    train_evaluate: [era_95] Simple_Class_02 saved -- 7/15 targets done, 4 min elapsed, ~4 min left
+17:49:40 INFO    experiment: [era_95] Simple_Class_04: label hiding ρ=0.5 -> labelled positives per training fold: [534, 547, 559, 550, 548] (of [1088, 1089, 1089, 1089, 1089])
+17:49:44 INFO    experiment: [era_95] Simple_Class_04 | RIPPER  fold 1/5 | fit     3.0s | prob F1 0.598 AP 0.477
+17:49:47 INFO    experiment: [era_95] Simple_Class_04 | RIPPER  fold 2/5 | fit     2.1s | prob F1 0.676 AP 0.534
+17:49:50 INFO    experiment: [era_95] Simple_Class_04 | RIPPER  fold 3/5 | fit     2.2s | prob F1 0.740 AP 0.614
+17:49:53 INFO    experiment: [era_95] Simple_Class_04 | RIPPER  fold 4/5 | fit     2.1s | prob F1 0.792 AP 0.668
+17:49:54 INFO    experiment: [era_95] Simple_Class_03 | RIPPER  fold 1/5 | fit    22.6s | prob F1 0.370 AP 0.500
+17:49:56 INFO    experiment: [era_95] Simple_Class_04 | RIPPER  fold 5/5 | fit     1.7s | prob F1 0.700 AP 0.557
+17:49:56 INFO    experiment: [era_95] Simple_Class_04: finished in 17s
+17:49:56 INFO    experiment: [era_95] Simple_Class_05: started (18046 individuals, 48 features, 2975 positives)
+17:49:56 INFO    experiment: [era_95] Simple_Class_05: label hiding ρ=0.5 -> labelled positives per training fold: [1181, 1164, 1240, 1215, 1170] (of [2380, 2380, 2380, 2380, 2380])
+17:49:56 INFO    train_evaluate: [era_95] Simple_Class_04 saved -- 8/15 targets done, 4 min elapsed, ~3 min left
+17:50:10 INFO    experiment: [era_95] Simple_Class_05 | RIPPER  fold 1/5 | fit     9.1s | prob F1 0.685 AP 0.589
+17:50:26 INFO    experiment: [era_95] Simple_Class_05 | RIPPER  fold 2/5 | fit    10.0s | prob F1 0.709 AP 0.633
+17:50:28 INFO    experiment: [era_95] Simple_Class_03 | RIPPER  fold 2/5 | fit    28.6s | prob F1 0.339 AP 0.481
+17:50:42 INFO    experiment: [era_95] Simple_Class_05 | RIPPER  fold 3/5 | fit     9.4s | prob F1 0.674 AP 0.566
+17:50:47 INFO    experiment: [era_95] Simple_Class_03 | RIPPER  fold 3/5 | fit    15.5s | prob F1 0.286 AP 0.463
+17:51:00 INFO    experiment: [era_95] Simple_Class_03 | RIPPER  fold 4/5 | fit     7.5s | prob F1 0.663 AP 0.658
+17:51:02 INFO    experiment: [era_95] Simple_Class_05 | RIPPER  fold 4/5 | fit    13.0s | prob F1 0.684 AP 0.566
+17:51:19 INFO    experiment: [era_95] Simple_Class_05 | RIPPER  fold 5/5 | fit    10.9s | prob F1 0.671 AP 0.550
+17:51:19 INFO    experiment: [era_95] Simple_Class_05: finished in 83s
+17:51:19 INFO    experiment: [era_95] Simple_Class_06: started (18046 individuals, 48 features, 2392 positives)
+17:51:19 INFO    experiment: [era_95] Simple_Class_06: label hiding ρ=0.5 -> labelled positives per training fold: [956, 959, 928, 972, 980] (of [1913, 1914, 1914, 1914, 1913])
+17:51:19 INFO    train_evaluate: [era_95] Simple_Class_05 saved -- 9/15 targets done, 5 min elapsed, ~4 min left
+17:51:30 INFO    experiment: [era_95] Simple_Class_03 | RIPPER  fold 5/5 | fit    21.0s | prob F1 0.762 AP 0.727
+17:51:30 INFO    experiment: [era_95] Simple_Class_03: finished in 123s
+17:51:30 INFO    experiment: [era_95] Simple_Class_07: started (18046 individuals, 48 features, 1801 positives)
+17:51:30 INFO    experiment: [era_95] Simple_Class_07: label hiding ρ=0.5 -> labelled positives per training fold: [716, 726, 702, 717, 710] (of [1440, 1441, 1441, 1441, 1441])
+17:51:30 INFO    train_evaluate: [era_95] Simple_Class_03 saved -- 10/15 targets done, 6 min elapsed, ~3 min left
+17:51:30 INFO    experiment: [era_95] Simple_Class_06 | RIPPER  fold 1/5 | fit     5.6s | prob F1 0.873 AP 0.832
+17:51:43 INFO    experiment: [era_95] Simple_Class_06 | RIPPER  fold 2/5 | fit     6.8s | prob F1 0.834 AP 0.751
+17:51:45 INFO    experiment: [era_95] Simple_Class_07 | RIPPER  fold 1/5 | fit     9.1s | prob F1 0.778 AP 0.704
+17:51:54 INFO    experiment: [era_95] Simple_Class_07 | RIPPER  fold 2/5 | fit     5.2s | prob F1 0.839 AP 0.793
+17:51:57 INFO    experiment: [era_95] Simple_Class_06 | RIPPER  fold 3/5 | fit     7.4s | prob F1 0.840 AP 0.756
+17:52:07 INFO    experiment: [era_95] Simple_Class_07 | RIPPER  fold 3/5 | fit     7.3s | prob F1 0.778 AP 0.719
+17:52:07 INFO    experiment: [era_95] Simple_Class_06 | RIPPER  fold 4/5 | fit     5.6s | prob F1 0.807 AP 0.718
+17:52:19 INFO    experiment: [era_95] Simple_Class_06 | RIPPER  fold 5/5 | fit     5.9s | prob F1 0.812 AP 0.757
+17:52:19 INFO    experiment: [era_95] Simple_Class_06: finished in 60s
+17:52:19 INFO    experiment: [era_95] Simple_Class_08: started (18046 individuals, 48 features, 1756 positives)
+17:52:19 INFO    experiment: [era_95] Simple_Class_08: label hiding ρ=0.5 -> labelled positives per training fold: [726, 700, 719, 693, 700] (of [1404, 1405, 1405, 1405, 1405])
+17:52:19 INFO    train_evaluate: [era_95] Simple_Class_06 saved -- 11/15 targets done, 6 min elapsed, ~2 min left
+17:52:22 INFO    experiment: [era_95] Simple_Class_07 | RIPPER  fold 4/5 | fit     8.6s | prob F1 0.738 AP 0.653
+17:52:28 INFO    experiment: [era_95] Simple_Class_08 | RIPPER  fold 1/5 | fit     5.1s | prob F1 0.765 AP 0.643
+17:52:36 INFO    experiment: [era_95] Simple_Class_08 | RIPPER  fold 2/5 | fit     4.3s | prob F1 0.753 AP 0.634
+17:52:37 INFO    experiment: [era_95] Simple_Class_07 | RIPPER  fold 5/5 | fit     9.1s | prob F1 0.757 AP 0.685
+17:52:37 INFO    experiment: [era_95] Simple_Class_07: finished in 67s
+17:52:37 INFO    experiment: [era_95] Simple_Class_09: started (18046 individuals, 48 features, 2471 positives)
+17:52:37 INFO    experiment: [era_95] Simple_Class_09: label hiding ρ=0.5 -> labelled positives per training fold: [1001, 1015, 955, 924, 978] (of [1976, 1977, 1977, 1977, 1977])
+17:52:37 INFO    train_evaluate: [era_95] Simple_Class_07 saved -- 12/15 targets done, 7 min elapsed, ~2 min left
+17:52:44 INFO    experiment: [era_95] Simple_Class_08 | RIPPER  fold 3/5 | fit     4.6s | prob F1 0.748 AP 0.622
+17:52:47 INFO    experiment: [era_95] Simple_Class_09 | RIPPER  fold 1/5 | fit     6.6s | prob F1 0.551 AP 0.454
+17:52:54 INFO    experiment: [era_95] Simple_Class_08 | RIPPER  fold 4/5 | fit     6.3s | prob F1 0.704 AP 0.583
+17:53:02 INFO    experiment: [era_95] Simple_Class_08 | RIPPER  fold 5/5 | fit     4.7s | prob F1 0.665 AP 0.525
+17:53:02 INFO    experiment: [era_95] Simple_Class_08: finished in 43s
+17:53:02 INFO    experiment: [era_95] Simple_Class_10: started (18046 individuals, 48 features, 1761 positives)
+17:53:02 INFO    train_evaluate: [era_95] Simple_Class_08 saved -- 13/15 targets done, 7 min elapsed, ~1 min left
+17:53:02 INFO    experiment: [era_95] Simple_Class_10: label hiding ρ=0.5 -> labelled positives per training fold: [721, 723, 714, 708, 715] (of [1408, 1409, 1409, 1409, 1409])
+17:53:04 INFO    experiment: [era_95] Simple_Class_09 | RIPPER  fold 2/5 | fit    11.3s | prob F1 0.632 AP 0.536
+17:53:10 INFO    experiment: [era_95] Simple_Class_10 | RIPPER  fold 1/5 | fit     5.2s | prob F1 0.753 AP 0.657
+17:53:17 INFO    experiment: [era_95] Simple_Class_09 | RIPPER  fold 3/5 | fit     8.6s | prob F1 0.588 AP 0.462
+17:53:20 INFO    experiment: [era_95] Simple_Class_10 | RIPPER  fold 2/5 | fit     6.1s | prob F1 0.736 AP 0.664
+17:53:24 INFO    experiment: [era_95] Simple_Class_10 | RIPPER  fold 3/5 | fit     2.6s | prob F1 0.788 AP 0.715
+17:53:29 INFO    experiment: [era_95] Simple_Class_09 | RIPPER  fold 4/5 | fit     8.3s | prob F1 0.631 AP 0.495
+17:53:31 INFO    experiment: [era_95] Simple_Class_10 | RIPPER  fold 4/5 | fit     4.0s | prob F1 0.746 AP 0.681
+17:53:38 INFO    experiment: [era_95] Simple_Class_10 | RIPPER  fold 5/5 | fit     4.0s | prob F1 0.749 AP 0.714
+17:53:38 INFO    experiment: [era_95] Simple_Class_10: finished in 36s
+17:53:38 INFO    train_evaluate: [era_95] Simple_Class_10 saved -- 14/15 targets done, 8 min elapsed, ~1 min left
+17:53:40 INFO    experiment: [era_95] Simple_Class_09 | RIPPER  fold 5/5 | fit     6.9s | prob F1 0.669 AP 0.566
+17:53:40 INFO    experiment: [era_95] Simple_Class_09: finished in 63s
+17:53:40 INFO    train_evaluate: [era_95] Simple_Class_09 saved -- 15/15 targets done, 8 min elapsed, ~0 min left
+17:53:40 INFO    train_evaluate: [era_95] results in /Users/navis/Sviluppo/spmjournal/sphm4kg/out/era_95/ripper_mr05_lab05
