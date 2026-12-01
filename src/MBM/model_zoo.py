@@ -39,6 +39,8 @@ from .models.HB import (
     l1_logistic_regression,
 )
 from .models.MBNB import MBNB
+from .models.pu import LogRegPU
+from .models.rules import RipperClassifier
 
 N_COMP = 5        # HB_EM, HB_GD: fixed number of components (unchanged)
 
@@ -88,7 +90,14 @@ HB_PRESETS = {
     },
 }
 
-ALL_MODELS = ["MBNB", "HB_VB", "HB_EM", "HB_GD", "Tree", "LogReg", "HLogReg"]
+ALL_MODELS = ["MBNB", "HB_VB", "HB_EM", "HB_GD", "Tree", "LogReg", "HLogReg"]  # default run
+# Extra baselines, run only when listed explicitly in --models (ablations):
+#   LogReg_PU: LogReg corrected for positive-unlabelled labels (MBM/models/pu.py),
+#              the fair baseline for the label-hiding experiments.
+#   RIPPER:    rule learner (MBM/models/rules.py, wittgenstein defaults), an
+#              interpretable baseline whose model is a DNF; its predictions ARE
+#              its rules, so its "prob" rows are also its rule-set results.
+EXTRA_MODELS = ["LogReg_PU", "RIPPER"]
 AXIOM_MODELS = {"MBNB", "HB_VB", "HB_EM", "HB_GD"}  # models with extract_rule_dnf
 
 
@@ -125,9 +134,11 @@ def build_models(names, preset: str = "effective", seed: int = 42, n_rows: int |
             C=BASELINE_C, random_state=seed),
     }
     models = {}
+    zoo["LogReg_PU"] = lambda: LogRegPU(C=BASELINE_C, max_iter=200, holdout=0.2, random_state=seed)
+    zoo["RIPPER"] = lambda: RipperClassifier(random_state=seed)
     for n in names:
         if n not in zoo:
-            raise KeyError(f"unknown model {n}; available: {ALL_MODELS}")
+            raise KeyError(f"unknown model {n}; available: {ALL_MODELS + EXTRA_MODELS}")
         models[n] = zoo[n]()
 
     if tune_baselines:
