@@ -1,29 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-Friedman test + Nemenyi post-hoc on the per-target results -- JOURNAL VERSION.
-
-[journal refactoring] Changes w.r.t. the conference script:
-* BUG FIX: the old script labelled the models ["MB", "H_VB", "H_EM", "H_GD",
-  "T", "L", "HL"], but the pickles were written in the order MBNB, HB_VB,
-  HB_EM, HB_GD, Tree, HLogReg, LogReg: the "L" and "HL" rows/columns of the
-  files in doc/statistical_evaluation/ are SWAPPED (L is HLogReg, HL is LogReg).
-  Names are now read from the results, never hard-coded.
-* the input path is an argument (it was hard-coded to out/yago_parsed.bin);
-* it works on the new folds.csv (any metric, prob and/or axiom predictions),
-  and still accepts the legacy .bin/.pkl files;
-* average ranks are printed as well (needed for critical-difference diagrams).
-
-The blocks of the test are the targets (fold-averaged), as in the conference
-paper (simple and hard targets are pooled unless --kinds is given).
-
-Usage:
-    python3 src/statistical_test.py out/arco_10/effective_f1_vb5_beta1/folds.csv
-    python3 src/statistical_test.py out/*/effective_f1_vb5_beta1/folds.csv --metrics F1 AP --mode prob axiom
-    python3 src/statistical_test.py out/lubm.bin             # legacy pickle
-"""
-
 import argparse
 import pickle
 from pathlib import Path

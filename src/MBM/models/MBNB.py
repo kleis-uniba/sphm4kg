@@ -1,9 +1,3 @@
-"""
-University of Bari Aldo Moro
-
-@author: Nicola Fanizzi, Ivan Diliso
-"""
-
 import numpy as np
 from scipy.special import logsumexp
 from sklearn.base import BaseEstimator, ClassifierMixin
@@ -15,15 +9,6 @@ from sklearn.utils.validation import check_array, check_is_fitted, check_X_y
 
 class MBNB(BaseEstimator, ClassifierMixin):
     """Multivariate Bernoulli Naive Bayes (paper, Sect. 3).
-
-    [journal refactoring]
-    * `alpha`: optional Laplace/Beta(alpha, alpha) smoothing of the MLE
-      p_bi = (N_bi + alpha) / (N_b + 2 alpha). Default 0.0 = conference
-      behaviour (plain MLE, then clipping in [1e-10, 1 - 1e-10]).
-    * predict_proba is computed in log-space (see below).
-    * `extract_rule_dnf` returns the axiom as feature indices, so that it can be
-      evaluated on the feature matrix (MBM/dnf.py) instead of Owlready2 objects.
-    * the training matrix is no longer stored in `self.X_` (memory on JDSet).
     """
 
     def __init__(self, alpha: float = 0.0):
@@ -105,11 +90,7 @@ class MBNB(BaseEstimator, ClassifierMixin):
         epsilon = 1e-10
         p = np.clip(self.p_, epsilon, 1 - epsilon)
         log_likelihoods = X.dot(np.log(p).T) + (1 - X).dot(np.log(1 - p).T)
-        # [journal refactoring] BUG FIX: the old code computed
-        #   priors * exp(log_likelihoods) / sum(...)
-        # With D features the log-likelihoods are O(-D): for a few hundred
-        # features exp() underflows to 0 for both classes and 0/0 = NaN.
-        # Normalising in log-space (log-sum-exp) is mathematically identical.
+
         log_joint = log_likelihoods + np.log(self.priors_)
         return np.exp(log_joint - logsumexp(log_joint, axis=1, keepdims=True))
 

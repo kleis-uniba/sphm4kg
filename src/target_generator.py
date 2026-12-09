@@ -1,37 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-Generation of the artificial learning problems (target classes) -- v2.
-
-The conference version of this script is kept verbatim in
-`src/legacy/target_generator_v1.py`. The algorithm is implemented in
-`MBM/targets.py` and explained in `doc/TARGET_GENERATION.md`.
-
-For each dataset this script:
-  1. loads the (cached) Boolean encoding of the KG (no reasoner for JDSet);
-  2. takes the FULL set of features of the encoding (optionally restricted to
-     some feature kinds). NO variable reduction is applied here: the reduction
-     is part of the model pipeline and is applied later by train_evaluate.py,
-     so it can be changed without regenerating the learning problems;
-  3. generates SIMPLE (disjunctions of features) and HARD (disjunctions of
-     conjunctions) targets satisfying the constraints C1-C4;
-  4. writes data/targets/<dataset>/{targets.json, labels.npz, targets.ofn,
-     targets_summary.csv} and prints a summary table (positives / negatives).
-
-It does not train any model: it can be run, and its output inspected, before
-the experiments (see also src/inspect_targets.py).
-
-Usage:
-    python3 src/target_generator.py --datasets all
-    python3 src/target_generator.py --datasets arco_10 --n-simple 10 --n-hard 10 --seed 42
-    python3 src/target_generator.py --datasets yago3_10 --kinds class some
-    python3 src/target_generator.py --datasets lubm --target-preset legacy_like --data-props
-
-Existing target folders are NOT overwritten unless --overwrite is given: the
-learning problems of a paper must not change silently.
-"""
-
 import argparse
 import json
 import logging

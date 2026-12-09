@@ -1,28 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-Cross-validated training / evaluation of one target (NEW module).
-
-This is the body of the old train_evaluate.py loop, rewritten as a pure
-function so that targets can be run in parallel (joblib) and checkpointed.
-Differences w.r.t. the conference loop (each one is commented in the code):
-
-1. The models are cloned per FOLD (the old code cloned them per target and
-   re-fitted the same object across folds; harmless for sklearn estimators but
-   fragile).
-2. Axioms are evaluated on the feature matrix (MBM/dnf.py) instead of via
-   Owlready2 `instances()` -- identical result, orders of magnitude faster.
-3. The (θ_μ, θ_p) grid is selected on the TRAINING fold, as before, but with a
-   configurable criterion (default F1 of the positive class; the conference
-   code used accuracy, which favours the empty axiom on imbalanced targets).
-   BUG FIX: the old selection started from best_score = 0 and kept
-   best_params = None if every grid point scored 0, crashing on **None.
-4. Every fold is recorded (long format), with fit time, chosen thresholds and
-   the extracted axiom, so that statistical tests and the qualitative axiom
-   analysis can be redone without re-running the experiments.
-"""
-
 from __future__ import annotations
 
 import logging

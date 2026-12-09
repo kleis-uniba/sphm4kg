@@ -13,8 +13,6 @@ python3 src/target_generator.py  --datasets all            # -> data/targets/<da
 python3 src/inspect_targets.py                             # re-print targets, positives/negatives
 python3 src/train_evaluate.py    --datasets all --n-jobs 8 # -> out/<dataset>/<run>/
 python3 src/statistical_test.py  out/*/effective_f1_vb5_beta1/folds.csv --mode prob axiom
-# incompleteness experiments: hide a share of the input memberships (labels unchanged)
-for r in 0.1 0.2 0.3 0.5; do python3 src/train_evaluate.py --datasets all --missing-rate $r; done
 ```
 
 ```

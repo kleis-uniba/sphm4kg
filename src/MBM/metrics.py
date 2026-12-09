@@ -1,24 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-Evaluation measures (NEW module).
-
-The conference tables report precision, recall and F1 with
-`average="weighted"` over the two classes, and AUC. Two remarks motivated
-adding more measures (the legacy ones are still computed, with the same
-arguments, under the *_w names, so the old tables can be reproduced):
-
-* weighted recall over {0, 1} is mathematically identical to ACCURACY, and
-  weighted P/F1 are dominated by the majority class. With the v1 targets
-  (35-65% positives) this was tolerable; with the v2 targets (down to 5%
-  positives) a trivial "always negative" classifier would get weighted
-  F1 ≈ 0.93. The positive-class (binary) P/R/F1, the balanced accuracy, MCC
-  and the area under the precision-recall curve (average precision) are
-  therefore reported as well, and should be the main measures in the journal.
-* for axioms (hard 0/1 predictions) ROC-AUC equals the balanced accuracy.
-"""
-
 from __future__ import annotations
 
 import numpy as np

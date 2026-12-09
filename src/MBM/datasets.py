@@ -1,24 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-Dataset registry (NEW in the journal version).
-
-WHY THIS FILE EXISTS
---------------------
-In the conference code every script carried its own hard-coded dictionary
-`onto_name_to_filename` and resolved paths relative to the *current working
-directory* ("../data/onto"), so scripts only worked when launched from `src/`.
-The journal experiments run on a server over 11 JDSet (KG-SaF) datasets, so:
-
-* JDSet datasets are discovered automatically from `data/jdset/*.owl`
-  (dataset name = lower-cased file stem, e.g. `ARCO_10.owl` -> `arco_10`);
-* the conference ("legacy") datasets are still registered, so the new pipeline
-  can be run on them too (they are NOT materialised, hence `reasoner="pellet"`);
-* every path is resolved from the repository root (computed from this file),
-  so scripts can be launched from any directory.
-"""
-
 from __future__ import annotations
 
 import os

@@ -1,19 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-One-off preprocessing (NEW): parse each OWL file and cache its Boolean
-encoding in data/cache/<dataset>/ (X.npz + meta.json.gz). Parsing the largest
-JDSet files takes a while, so it is worth doing it once, before the targets
-and the experiments. Both target_generator.py and train_evaluate.py call the
-same loader and reuse the cache automatically.
-
-Usage (from any directory):
-    python3 src/preprocess.py --datasets all            # every JDSet dataset
-    python3 src/preprocess.py --datasets arco_10 era_95
-    python3 src/preprocess.py --list
-"""
-
 import argparse
 import logging
 

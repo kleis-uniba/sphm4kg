@@ -1,20 +1,3 @@
-"""
-Audit of the CONFERENCE (v1) targets in data/onto_target/<onto>-t.nt against the
-criteria of the new generator (MBM/targets.py, doc/TARGET_GENERATION.md).
-
-For every v1 target it reports: prevalence, number of disjuncts, disjuncts that
-are redundant (they uniquely cover < 5% of the positives), literals that are
-redundant (removing them changes the target by < 5%), the maximum Jaccard
-similarity with a single feature, and how many literals are NOT in the feature
-vocabulary actually given to the models (VarianceThreshold(0.1)).
-
-    cd src && python3 legacy/audit_v1_targets.py --dataset lubm
-
-On LUBM this shows, e.g., that every hard target has 3-4 redundant literals
-(conjuncts subsumed by the others) and that 16/45 literals are outside the
-13-feature vocabulary of the models.
-"""
-
 import argparse
 import os
 import sys

@@ -1,38 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-Post-hoc SHORTENING of the extracted axioms (NEW, journal version).
-
-Why. The HB axioms C ⊑ ⊔_j ⊓_{i ∈ F_j} F_i list every feature with p_ji > θ_p.
-On a materialised KG an individual of class A is also a member of all the
-superclasses of A, so a cluster of A-individuals has p ≈ 1 also for every
-superclass of A: each disjunct repeats the whole chain A ⊓ B ⊓ ... ⊓ Thing-like
-classes (e.g. CulturalEntity ⊓ CulturalProperty ⊓ TangibleCulturalProperty ⊓
-Entity ⊓ ...). These literals are redundant w.r.t. the TBox.
-
-What. Two rewritings that use ONLY the TBox implications between features
-already extracted with the encoding (KGDataset.implications: rdfs:subClassOf /
-owl:equivalentClass, rdfs:subPropertyOf, existential completion C ⊑ ∃p.⊤,
-∃p.⊤ ⊑ ∃q.⊤, ...; transitive closure by kg_data.implication_closure):
-
-  1. literal pruning: in a conjunction, drop F if another literal G of the
-     same conjunction has G ⊑ F (G ⊓ F ≡ G). For two equivalent literals the
-     one listed first is kept;
-  2. disjunct pruning: drop a disjunct D1 if another disjunct D2 subsumes it
-     (D1 ⊑ D2, i.e. every literal of D2 is implied by, or equal to, some literal
-     of D1): D1 ⊔ D2 ≡ D2. For two equivalent disjuncts the first is kept.
-
-Both are equivalence-preserving modulo the TBox, so on data closed under it
-(materialised KGs; also the --missing-rate runs, which re-close the data) the
-shortened axiom has EXACTLY the same extension, hence the same metrics. Data
-regularities that are not TBox axioms are NOT used: that would change the
-axiom's meaning, not only its length.
-
-Nothing is changed in the extraction procedure or the selected thresholds:
-the shortened axiom is an additional column (axiom_short, ...).
-"""
-
 from __future__ import annotations
 
 from typing import Sequence

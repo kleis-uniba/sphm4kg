@@ -1,30 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-Post-hoc TBox-based shortening of the axioms of runs ALREADY DONE (NEW).
-
-New runs of train_evaluate.py add the columns below by themselves; this script
-adds them to the folds.csv of existing runs, without re-training anything:
-
-    axiom_short               shortened axiom (MBM/axioms.py)
-    axiom_short_n_disjuncts   its number of disjuncts
-    axiom_short_n_literals    its number of literals
-    axiom_short_same_ext      True iff it has the same extension as `axiom` on
-                              the COMPLETE encoding of the dataset (all
-                              individuals); expected True everywhere
-
-The shortening only removes literals / disjuncts that are redundant w.r.t. the
-TBox, so the metrics of the `axiom` rows hold unchanged for `axiom_short`.
-
-The original file is kept once as folds_before_shortening.csv; re-running the
-script is safe (it always starts from that copy).
-
-Usage
-    python3 src/shorten_axioms.py out/arco_20/full_evaluation out/arco_20/lab05 ...
-    python3 src/shorten_axioms.py out/*/full_evaluation         # every dataset
-"""
-
 from __future__ import annotations
 
 import argparse

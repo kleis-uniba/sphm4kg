@@ -1,17 +1,3 @@
-"""
-University of Bari Aldo Moro
-
-@author: Ivan Diliso, Nicola Fanizzi
-"""
-
-# [journal refactoring] NOTE: this loader is kept UNCHANGED for the legacy scripts
-# (src/legacy/*, src/axiom_compare.py). The new experiments use MBM/kg_data.py,
-# which scales to JDSet (no reasoner on materialised KGs, SQL extraction, sparse
-# matrices). Known issues of this file: features_to_matrix() is O(N^2)
-# (list.index inside a loop) and builds a dense matrix over all features;
-# compute_features() always runs Pellet. See doc/REFACTORING_NOTES.md.
-
-
 import os
 import owlready2
 from owlready2 import *

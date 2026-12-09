@@ -1,30 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-Model definitions and hyper-parameters (NEW module; it replaces the model
-block hard-coded in the old train_evaluate.py).
-
-HYPER-PARAMETER PRESETS -- PLEASE READ
---------------------------------------
-Because of the sklearn.clone bug described in MBM/models/HB.py, the hierarchical
-models of the conference experiments did NOT use the hyper-parameters written in
-the README / paper, but the class defaults of the bottom-tier mixtures. Two
-presets are provided:
-
-* ``effective`` (DEFAULT): the values that were ACTUALLY used to produce the
-  published numbers, EXCEPT for the VB mixtures (HB_VB, HLogReg), which now
-  choose their number of components (K_max = 10, alpha0 = 0.1, see below)
-  instead of using a fixed K = 5.
-* ``documented``: the values declared in the README table. WARNING: for HB_GD
-  they mean Adam with lr=1e-4 for 200 full-batch steps starting from logits
-  ~N(0, 0.1): the parameters barely move from 0.5, so HB_GD would be
-  essentially untrained. Do not use without re-tuning.
-
-Which preset to report in the journal is a decision for the authors (see
-doc/REFACTORING_NOTES.md); the preset name is stored in run_config.json.
-"""
-
 from __future__ import annotations
 
 from sklearn.model_selection import GridSearchCV, StratifiedKFold
@@ -44,31 +17,12 @@ from .models.rules import RipperClassifier
 
 N_COMP = 5        # HB_EM, HB_GD: fixed number of components (unchanged)
 
-# [journal refactoring] Variational Bayes models (HB_VB and the VB mixture of
-# HLogReg): the number of components is CHOSEN BY THE MODEL. `n_components` is
-# only an upper bound K_max; the Dirichlet prior Dir(alpha0) with alpha0 < 1
-# (here 1/K_max) favours sparse mixing weights, so the superfluous components
-# get weight ≈ 0 (requires the prior fix in BernoulliMixtureVB._fit). The
-# number of components actually used (weight > 1%) is stored per fold in
-# folds.csv (k_eff_pos / k_eff_neg / k_eff_all).
 VB_K_MAX = 10
 VB_ALPHA0 = 1.0 / VB_K_MAX
-# Restarts of the VB mixtures (best ELBO kept, no labels used). Reduced from
-# 10 to 5 to halve the cost of the slowest model: on synthetic data a single
-# start sometimes ends in a clearly worse optimum, 10 restarts were stable.
-# Override with train_evaluate.py --vb-restarts. HB_EM / HB_GD: one start.
 VB_N_INIT = 5
-# Beta(c, d) prior on the Bernoulli parameters of the VB mixtures. The value
-# inherited from sklearn-bayes, c = d = 0.01, is an almost improper U-shaped
-# prior (close to Haldane's Beta(0, 0)); on ArCo-20 it went with VB merging
-# disjuncts. The default is now the uniform Beta(1, 1) (Bayes-Laplace,
-# equivalent to Laplace smoothing). Override with train_evaluate.py --vb-prior.
+
 VB_BETA_PRIOR = 1.0
 
-# Regularisation of the logistic-regression baselines (LogReg, HLogReg): the
-# sklearn default C = 1.0, no tuning (no supervised tuning for any model). The
-# conference value C = 0.01 made HLogReg predict only the negative class on
-# 9/20 ArCo-20 targets.
 BASELINE_C = 1.0
 
 HB_PRESETS = {

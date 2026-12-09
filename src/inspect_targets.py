@@ -1,16 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-Print the targets already generated (NEW): definition, positives, negatives,
-prevalence and size of each target, without loading the KG or training any
-model. It reads data/targets/<dataset>/targets.json.
-
-    python3 src/inspect_targets.py                  # every dataset with targets
-    python3 src/inspect_targets.py arco_10 era_95
-    python3 src/inspect_targets.py arco_10 --full   # full definitions + generation log
-"""
-
 import argparse
 import json
 
