@@ -1,16 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-Glue shared by preprocess.py, target_generator.py and train_evaluate.py
-(NEW module). Having a single function that goes from a dataset name to the
-model input guarantees that the target generator and the evaluation always
-use the same individuals and the same encoding (in the conference code the
-two scripts built them differently, see doc/REFACTORING_NOTES.md). The target
-generator uses the full encoding (prepare_kg); the evaluation adds the
-variable reduction (prepare).
-"""
-
 from __future__ import annotations
 
 import logging

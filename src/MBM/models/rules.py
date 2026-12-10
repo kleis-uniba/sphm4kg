@@ -1,32 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-RIPPER rule-learning baseline (NEW, journal version).
-
-RIPPER (Cohen, "Fast effective rule induction", ICML 1995) learns an ordered
-set of rules for the positive class, i.e. a DNF: the model IS its rule set, so
-no translation is needed to compare it with the HB axioms. Implementation:
-`wittgenstein` (already in requirements.txt), with its default settings.
-
-It is NOT in the default model list: it runs only when listed in --models
-(e.g. `--models RIPPER`), so it can be added to existing experiments; with the
-same seed the folds and the hidden labels are the same, hence paired results.
-
-OWA note. On binary features RIPPER may test both `F = 1` and `F = 0`. A
-condition `F = 0` means "F(a) is not entailed", which is not a DL literal
-under the open-world assumption (it would be read as ¬F, rarely entailed).
-The rules are kept AS LEARNT; for every fold folds.csv stores the rule set
-(column `rule`, with `¬F` for the F = 0 conditions) and the counts
-`rule_n_rules`, `rule_n_conditions`, `rule_n_negated`, so that the share of
-OWA-incompatible conditions can be reported.
-
-Speed. wittgenstein predicts row by row in Python; `predict` is therefore
-computed here, vectorised, from the learnt rules (identical result: positive
-iff some rule is satisfied). `predict_proba` is wittgenstein's (rule-based
-class frequencies of the training set), used for AUC / AP.
-"""
-
 from __future__ import annotations
 
 import warnings

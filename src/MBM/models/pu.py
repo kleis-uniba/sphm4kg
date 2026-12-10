@@ -1,30 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-LogReg_PU: logistic regression corrected for positive-unlabelled training
-labels (NEW, journal version). It is the fair baseline for the label-hiding
-experiments (train_evaluate.py --label-hiding): it is NOT in the default model
-list and runs only when requested, e.g.
-
-    python3 src/train_evaluate.py --datasets arco_20 --label-hiding 0.5 \\
-            --models MBNB HB_VB HB_EM HB_GD Tree LogReg LogReg_PU HLogReg
-
-Method (Elkan & Noto, "Learning classifiers from only positive and unlabeled
-data", KDD 2008). With labels "selected completely at random", a classifier g
-trained to separate LABELLED from the rest estimates
-    g(x) = P(s=1 | x) = c * P(y=1 | x),   c = P(s=1 | y=1)
-(c = share of positives that carry a label). Hence P(y=1 | x) = g(x) / c.
-Estimating c uses only the training fold:
-  1. fit g on a stratified `holdout`-complement of the training fold (80%);
-  2. c = mean of g(x) over the LABELLED positives of the held-out part (20%)
-     (estimator e1 of Elkan & Noto);
-  3. refit g on the whole training fold; predict P(y=1 | x) = min(g(x) / c, 1).
-The classifier g is exactly the LogReg baseline (L1, saga, C = BASELINE_C).
-The estimated c is stored in `c_` and saved per fold in folds.csv (column pu_c).
-With complete labels the true c is 1 and the estimate is close to it.
-"""
-
 from __future__ import annotations
 
 import logging

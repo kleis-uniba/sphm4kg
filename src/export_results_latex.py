@@ -1,32 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-LaTeX tables of the full-scale evaluation (NEW, journal version).
-
-Reads out/<dataset>/<run>/folds.csv for the main run (default full_evaluation)
-and for extra runs of single models (default: ripper), and writes
-
-  * the main-text table: F1 on the positive class, one row per KG, simple and
-    hard targets in two blocks, columns grouped into probabilistic predictions
-    and axioms / rules;
-  * the appendix tables, one per KG: every model (rows) with P, R, F1, MCC,
-    AUC, AP (columns) as mean ± std over the targets, as in the conference
-    version; AUC and AP are not reported for the crisp axioms / rules.
-
-Aggregation: folds averaged per target, then targets averaged per KG and kind
-(std: over the targets, ddof = 0, as in the conference version).
-Missing results (e.g. RIPPER not run yet on a KG) are printed as "-".
-Best value per KG (row, over all the models) in bold, second best underlined.
-
-RIPPER predicts with its rule set, so it appears only among the axioms / rules.
-
-Usage
-    python3 src/export_results_latex.py                       # all KGs, default runs
-    python3 src/export_results_latex.py --out-main doc/results_main.tex \
-        --out-appendix doc/results_appendix.tex
-"""
-
 from __future__ import annotations
 
 import argparse

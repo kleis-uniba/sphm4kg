@@ -1,31 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-Training and evaluation of all models on all the targets of the selected
-datasets -- JOURNAL VERSION. The conference script is kept verbatim in
-`src/legacy/train_evaluate_v1.py`; the changes are listed in
-doc/REFACTORING_NOTES.md and commented in MBM/experiment.py.
-
-Prerequisites (once per dataset):
-    python3 src/preprocess.py --datasets all         # parse + cache the KGs
-    python3 src/target_generator.py --datasets all   # learning problems
-
-Usage:
-    python3 src/train_evaluate.py --datasets all --n-jobs 8
-    python3 src/train_evaluate.py --datasets arco_10 era_95 --models MBNB HB_VB Tree
-    python3 src/train_evaluate.py --datasets lubm --selection accuracy   # conference criterion
-    python3 src/train_evaluate.py --datasets arco_20 --max-targets 2 --run-name smoke
-
-Outputs, in out/<dataset>/<run-name>/:
-    per_target/<target>.csv  checkpoint of each target (re-running resumes)
-    folds.csv                one row per (target, model, mode, fold) with all metrics,
-                             fit time, selected thresholds and extracted axiom
-    summary.csv / summary.md mean ± std over targets (as in the paper tables)
-    results_legacy.pkl       same structure as the conference out/*.bin files
-    run_config.json          every setting + library versions
-"""
-
 import argparse
 import json
 import logging

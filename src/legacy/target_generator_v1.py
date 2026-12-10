@@ -1,21 +1,5 @@
-# =============================================================================
-# LEGACY COPY (conference version, v1) -- kept verbatim for reproducibility.
-# This file is NOT used by the new pipeline. The only addition is the sys.path
-# shim below, so that it can still be run from src/ as:
-#     cd src && python3 legacy/target_generator_v1.py --onto lubm
-# See docs/REFACTORING_NOTES.md for the problems identified in this code.
-# =============================================================================
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-# Intended Usage
-python3 target_generator.py --onto ["lubm", "financial", "ntnames", "krkrzeroone"]
-
-"""
-
 import pickle
 import types
 from random import randrange, seed

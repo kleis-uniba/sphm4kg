@@ -1,15 +1,3 @@
-"""
-University of Bari Aldo Moro
-
-@author: Ivan Diliso, Nicola Fanizzi
-"""
-
-# [journal refactoring] NOTE: these Owlready2-based wrappers are used only by the
-# legacy scripts (src/legacy/*, src/axiom_compare.py). The new pipeline evaluates
-# axioms on the feature matrix with MBM/dnf.py (identical result, much faster):
-# see model.extract_rule_dnf(...) and MBM/experiment.py.
-
-
 import numpy as np
 from sklearn.model_selection import KFold, RandomizedSearchCV
 from sklearn.base import BaseEstimator, ClassifierMixin

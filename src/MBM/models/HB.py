@@ -343,19 +343,6 @@ class BernoulliMixtureVB(GeneralMixtureModelExponential):
         c = self.c * rng.random_sample([n_features, self.n_components])
         d = self.d * rng.random_sample([n_features, self.n_components])
 
-        # [journal refactoring] BUG FIX -- prior vs. initialisation.
-        # The code inherited from sklearn-bayes used the RANDOM INITIAL values as
-        # the priors: the Dirichlet update was alpha_K = alpha_init_random + N_k
-        # and the ELBO compared the posteriors with (c_init, d_init, alpha_init).
-        # Hence the hyper-parameter alpha0 had (almost) no effect, and the
-        # automatic pruning of the superfluous components, i.e. the reason for a
-        # Bayesian treatment of the number of components (paper, Sect. 4), was
-        # not controlled. Now:
-        #   * the priors are the hyper-parameters: Dir(alpha0) on the weights,
-        #     Beta(c, d) on the Bernoulli parameters;
-        #   * only the STARTING POINT of the variational parameters is random.
-        # With alpha0 < 1 the prior favours sparse weights: n_components becomes
-        # an upper bound K_max and the unnecessary components get weight ≈ 0.
         c_old = np.full_like(c, self.c)   # Beta prior (used in the ELBO)
         d_old = np.full_like(d, self.d)
         c_prev, d_prev = c, d

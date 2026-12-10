@@ -1,19 +1,3 @@
-"""
-University of Bari Aldo Moro
-@authors: Ivan Diliso, Nicola Fanizzi
-
-Export the generated learning problems as LaTeX tables for the paper appendix
-(NEW, journal version). Reads only data/targets/<dataset>/targets.json.
-
-Output: one summary table over all the KGs + one longtable per KG with, for
-every target, its definition, |P_C|, prevalence and the Jaccard similarity with
-the closest single feature.
-
-Usage
-    python3 src/export_targets_latex.py --out paper/appendix_learning_problems.tex
-    python3 src/export_targets_latex.py --datasets arco_20 yago4_20 --n-features arco_20=124 ...
-"""
-
 from __future__ import annotations
 
 import argparse

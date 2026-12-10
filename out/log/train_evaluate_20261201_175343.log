@@ -1,0 +1,208 @@
+17:53:43 INFO    train_evaluate: Command: src/train_evaluate.py --datasets dbpedia_50k --models LogReg_PU --missing-rate 0.5 --label-hiding 0.5 --run-name pu_mr05_lab05 --n-jobs 2
+17:53:43 INFO    MBM.kg_data: Loaded cached encoding from /Users/navis/Sviluppo/spmjournal/sphm4kg/data/cache/dbpedia_50k
+17:53:43 INFO    MBM.pipeline: KG 'dbpedia_50k': 22264 individuals, 651 features {'class': 373, 'some': 278, 'some_inv': 0, 'some_data': 0}, 196797 memberships, non-empty features: 644
+17:53:43 INFO    MBM.features: Feature selection: {'all': 651, 'kinds': 651, 'support': 376, 'deduplicated': 274, 'max_features': 256, 'selected': 256}
+17:53:43 INFO    train_evaluate: [dbpedia_50k] incompleteness: {'rate': 0.5, 'reclosure': True, 'memberships_available': 99326, 'hidden_raw': 0.50112, 'restored': 18890, 'hidden_effective': 0.31094}
+17:53:43 INFO    train_evaluate: [dbpedia_50k] X = (22264, 256) after variable reduction (jdset), 20 targets
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Simple_Class_01: 4/4 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Simple_Class_02: 3/4 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Simple_Class_03: 3/3 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Simple_Class_04: 3/4 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Simple_Class_05: 2/2 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Simple_Class_06: 2/3 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Simple_Class_07: 1/2 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Simple_Class_08: 3/3 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Simple_Class_09: 2/2 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Simple_Class_10: 2/3 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Hard_Class_01: 4/6 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Hard_Class_02: 2/4 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Hard_Class_03: 4/7 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Hard_Class_04: 5/7 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Hard_Class_05: 2/4 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Hard_Class_06: 5/6 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Hard_Class_07: 2/4 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Hard_Class_08: 4/8 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Hard_Class_09: 5/8 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] Hard_Class_10: 5/8 target literals in the model input
+17:53:43 INFO    train_evaluate: [dbpedia_50k] training 20 targets x 1 models x 5 folds (2 jobs in parallel); progress is logged per model and fold
+17:53:45 INFO    experiment: [dbpedia_50k] Simple_Class_01: started (22264 individuals, 256 features, 3124 positives)
+17:53:45 INFO    experiment: [dbpedia_50k] Simple_Class_02: started (22264 individuals, 256 features, 6601 positives)
+17:53:45 INFO    experiment: [dbpedia_50k] Simple_Class_01: label hiding ρ=0.5 -> labelled positives per training fold: [1245, 1249, 1218, 1225, 1290] (of [2499, 2499, 2499, 2499, 2500])
+17:53:45 INFO    experiment: [dbpedia_50k] Simple_Class_02: label hiding ρ=0.5 -> labelled positives per training fold: [2674, 2569, 2628, 2574, 2588] (of [5281, 5281, 5281, 5280, 5281])
+17:53:50 INFO    experiment: [dbpedia_50k] Simple_Class_02 | LogReg_PU fold 1/5 | fit     4.8s | prob F1 0.863 AP 0.921
+17:53:50 INFO    experiment: [dbpedia_50k] Simple_Class_01 | LogReg_PU fold 1/5 | fit     5.4s | prob F1 0.745 AP 0.858
+17:53:54 INFO    experiment: [dbpedia_50k] Simple_Class_01 | LogReg_PU fold 2/5 | fit     3.6s | prob F1 0.758 AP 0.861
+17:53:54 INFO    experiment: [dbpedia_50k] Simple_Class_02 | LogReg_PU fold 2/5 | fit     4.7s | prob F1 0.859 AP 0.924
+17:53:58 INFO    experiment: [dbpedia_50k] Simple_Class_02 | LogReg_PU fold 3/5 | fit     4.1s | prob F1 0.847 AP 0.920
+17:54:01 INFO    experiment: [dbpedia_50k] Simple_Class_01 | LogReg_PU fold 3/5 | fit     6.8s | prob F1 0.747 AP 0.840
+17:54:02 INFO    experiment: [dbpedia_50k] Simple_Class_02 | LogReg_PU fold 4/5 | fit     3.6s | prob F1 0.845 AP 0.912
+17:54:04 INFO    experiment: [dbpedia_50k] Simple_Class_01 | LogReg_PU fold 4/5 | fit     3.9s | prob F1 0.758 AP 0.859
+17:54:08 INFO    experiment: [dbpedia_50k] Simple_Class_02 | LogReg_PU fold 5/5 | fit     5.8s | prob F1 0.851 AP 0.913
+17:54:08 INFO    experiment: [dbpedia_50k] Simple_Class_02: finished in 23s
+17:54:08 INFO    train_evaluate: [dbpedia_50k] Simple_Class_02 saved -- 1/20 targets done, 0 min elapsed, ~8 min left
+17:54:08 INFO    experiment: [dbpedia_50k] Simple_Class_03: started (22264 individuals, 256 features, 9690 positives)
+17:54:08 INFO    experiment: [dbpedia_50k] Simple_Class_03: label hiding ρ=0.5 -> labelled positives per training fold: [3895, 3867, 3814, 3873, 3859] (of [7752, 7752, 7752, 7752, 7752])
+17:54:11 INFO    experiment: [dbpedia_50k] Simple_Class_03 | LogReg_PU fold 1/5 | fit     3.1s | prob F1 0.927 AP 0.960
+17:54:11 INFO    experiment: [dbpedia_50k] Simple_Class_01 | LogReg_PU fold 5/5 | fit     7.0s | prob F1 0.780 AP 0.879
+17:54:11 INFO    experiment: [dbpedia_50k] Simple_Class_01: finished in 27s
+17:54:11 INFO    train_evaluate: [dbpedia_50k] Simple_Class_01 saved -- 2/20 targets done, 0 min elapsed, ~4 min left
+17:54:12 INFO    experiment: [dbpedia_50k] Simple_Class_04: started (22264 individuals, 256 features, 2013 positives)
+17:54:12 INFO    experiment: [dbpedia_50k] Simple_Class_04: label hiding ρ=0.5 -> labelled positives per training fold: [769, 812, 839, 803, 806] (of [1611, 1610, 1610, 1610, 1611])
+17:54:15 INFO    experiment: [dbpedia_50k] Simple_Class_03 | LogReg_PU fold 2/5 | fit     3.7s | prob F1 0.926 AP 0.967
+17:54:15 INFO    experiment: [dbpedia_50k] Simple_Class_04 | LogReg_PU fold 1/5 | fit     3.4s | prob F1 0.656 AP 0.762
+17:54:18 INFO    experiment: [dbpedia_50k] Simple_Class_04 | LogReg_PU fold 2/5 | fit     3.3s | prob F1 0.694 AP 0.785
+17:54:19 INFO    experiment: [dbpedia_50k] Simple_Class_03 | LogReg_PU fold 3/5 | fit     3.9s | prob F1 0.918 AP 0.957
+17:54:22 INFO    experiment: [dbpedia_50k] Simple_Class_04 | LogReg_PU fold 3/5 | fit     3.4s | prob F1 0.670 AP 0.744
+17:54:22 INFO    experiment: [dbpedia_50k] Simple_Class_03 | LogReg_PU fold 4/5 | fit     3.7s | prob F1 0.923 AP 0.954
+17:54:25 INFO    experiment: [dbpedia_50k] Simple_Class_04 | LogReg_PU fold 4/5 | fit     2.9s | prob F1 0.656 AP 0.769
+17:54:27 INFO    experiment: [dbpedia_50k] Simple_Class_03 | LogReg_PU fold 5/5 | fit     4.5s | prob F1 0.928 AP 0.966
+17:54:27 INFO    experiment: [dbpedia_50k] Simple_Class_03: finished in 19s
+17:54:27 INFO    experiment: [dbpedia_50k] Simple_Class_05: started (22264 individuals, 256 features, 3467 positives)
+17:54:27 INFO    experiment: [dbpedia_50k] Simple_Class_05: label hiding ρ=0.5 -> labelled positives per training fold: [1381, 1376, 1428, 1411, 1379] (of [2774, 2774, 2773, 2773, 2774])
+17:54:27 INFO    train_evaluate: [dbpedia_50k] Simple_Class_03 saved -- 3/20 targets done, 1 min elapsed, ~4 min left
+17:54:28 INFO    experiment: [dbpedia_50k] Simple_Class_04 | LogReg_PU fold 5/5 | fit     3.0s | prob F1 0.697 AP 0.785
+17:54:28 INFO    experiment: [dbpedia_50k] Simple_Class_04: finished in 16s
+17:54:28 INFO    experiment: [dbpedia_50k] Simple_Class_06: started (22264 individuals, 256 features, 10201 positives)
+17:54:28 INFO    train_evaluate: [dbpedia_50k] Simple_Class_04 saved -- 4/20 targets done, 1 min elapsed, ~3 min left
+17:54:28 INFO    experiment: [dbpedia_50k] Simple_Class_06: label hiding ρ=0.5 -> labelled positives per training fold: [4017, 4074, 4077, 4071, 4137] (of [8161, 8161, 8161, 8160, 8161])
+17:54:32 INFO    experiment: [dbpedia_50k] Simple_Class_05 | LogReg_PU fold 1/5 | fit     4.6s | prob F1 0.856 AP 0.930
+17:54:32 INFO    experiment: [dbpedia_50k] Simple_Class_06 | LogReg_PU fold 1/5 | fit     4.4s | prob F1 0.949 AP 0.982
+17:54:35 INFO    experiment: [dbpedia_50k] Simple_Class_05 | LogReg_PU fold 2/5 | fit     3.8s | prob F1 0.850 AP 0.916
+17:54:37 INFO    experiment: [dbpedia_50k] Simple_Class_06 | LogReg_PU fold 2/5 | fit     5.1s | prob F1 0.947 AP 0.983
+17:54:43 INFO    experiment: [dbpedia_50k] Simple_Class_06 | LogReg_PU fold 3/5 | fit     6.0s | prob F1 0.942 AP 0.980
+17:54:47 INFO    experiment: [dbpedia_50k] Simple_Class_05 | LogReg_PU fold 3/5 | fit    11.7s | prob F1 0.856 AP 0.924
+17:54:49 INFO    experiment: [dbpedia_50k] Simple_Class_06 | LogReg_PU fold 4/5 | fit     5.6s | prob F1 0.943 AP 0.982
+17:54:50 INFO    experiment: [dbpedia_50k] Simple_Class_05 | LogReg_PU fold 4/5 | fit     3.2s | prob F1 0.870 AP 0.934
+17:54:53 INFO    experiment: [dbpedia_50k] Simple_Class_06 | LogReg_PU fold 5/5 | fit     4.8s | prob F1 0.943 AP 0.980
+17:54:53 INFO    experiment: [dbpedia_50k] Simple_Class_06: finished in 26s
+17:54:53 INFO    experiment: [dbpedia_50k] Simple_Class_07: started (22264 individuals, 256 features, 3261 positives)
+17:54:53 INFO    train_evaluate: [dbpedia_50k] Simple_Class_06 saved -- 5/20 targets done, 1 min elapsed, ~4 min left
+17:54:53 INFO    experiment: [dbpedia_50k] Simple_Class_07: label hiding ρ=0.5 -> labelled positives per training fold: [1318, 1302, 1303, 1268, 1290] (of [2609, 2609, 2609, 2608, 2609])
+17:54:57 INFO    experiment: [dbpedia_50k] Simple_Class_07 | LogReg_PU fold 1/5 | fit     3.8s | prob F1 0.835 AP 0.911
+17:55:00 INFO    experiment: [dbpedia_50k] Simple_Class_07 | LogReg_PU fold 2/5 | fit     2.8s | prob F1 0.846 AP 0.906
+17:55:02 INFO    experiment: [dbpedia_50k] Simple_Class_05 | LogReg_PU fold 5/5 | fit    11.3s | prob F1 0.863 AP 0.916
+17:55:02 INFO    experiment: [dbpedia_50k] Simple_Class_05: finished in 35s
+17:55:02 INFO    experiment: [dbpedia_50k] Simple_Class_08: started (22264 individuals, 256 features, 5051 positives)
+17:55:02 INFO    experiment: [dbpedia_50k] Simple_Class_08: label hiding ρ=0.5 -> labelled positives per training fold: [1992, 1991, 2015, 2029, 2043] (of [4041, 4041, 4041, 4040, 4041])
+17:55:02 INFO    train_evaluate: [dbpedia_50k] Simple_Class_05 saved -- 6/20 targets done, 1 min elapsed, ~3 min left
+17:55:03 INFO    experiment: [dbpedia_50k] Simple_Class_07 | LogReg_PU fold 3/5 | fit     3.0s | prob F1 0.836 AP 0.908
+17:55:05 INFO    experiment: [dbpedia_50k] Simple_Class_08 | LogReg_PU fold 1/5 | fit     3.7s | prob F1 0.864 AP 0.939
+17:55:07 INFO    experiment: [dbpedia_50k] Simple_Class_07 | LogReg_PU fold 4/5 | fit     3.7s | prob F1 0.847 AP 0.914
+17:55:11 INFO    experiment: [dbpedia_50k] Simple_Class_07 | LogReg_PU fold 5/5 | fit     4.6s | prob F1 0.853 AP 0.920
+17:55:11 INFO    experiment: [dbpedia_50k] Simple_Class_07: finished in 18s
+17:55:11 INFO    experiment: [dbpedia_50k] Simple_Class_09: started (22264 individuals, 256 features, 10582 positives)
+17:55:11 INFO    train_evaluate: [dbpedia_50k] Simple_Class_07 saved -- 7/20 targets done, 1 min elapsed, ~3 min left
+17:55:11 INFO    experiment: [dbpedia_50k] Simple_Class_09: label hiding ρ=0.5 -> labelled positives per training fold: [4234, 4204, 4174, 4137, 4214] (of [8466, 8466, 8465, 8465, 8466])
+17:55:16 INFO    experiment: [dbpedia_50k] Simple_Class_09 | LogReg_PU fold 1/5 | fit     4.1s | prob F1 0.927 AP 0.971
+17:55:17 INFO    experiment: [dbpedia_50k] Simple_Class_08 | LogReg_PU fold 2/5 | fit    11.7s | prob F1 0.868 AP 0.950
+17:55:21 INFO    experiment: [dbpedia_50k] Simple_Class_09 | LogReg_PU fold 2/5 | fit     5.7s | prob F1 0.927 AP 0.973
+17:55:24 INFO    experiment: [dbpedia_50k] Simple_Class_08 | LogReg_PU fold 3/5 | fit     6.8s | prob F1 0.861 AP 0.941
+17:55:27 INFO    experiment: [dbpedia_50k] Simple_Class_09 | LogReg_PU fold 3/5 | fit     5.6s | prob F1 0.930 AP 0.973
+17:55:30 INFO    experiment: [dbpedia_50k] Simple_Class_08 | LogReg_PU fold 4/5 | fit     5.9s | prob F1 0.870 AP 0.954
+17:55:31 INFO    experiment: [dbpedia_50k] Simple_Class_09 | LogReg_PU fold 4/5 | fit     3.8s | prob F1 0.925 AP 0.972
+17:55:34 INFO    experiment: [dbpedia_50k] Simple_Class_08 | LogReg_PU fold 5/5 | fit     3.6s | prob F1 0.860 AP 0.949
+17:55:34 INFO    experiment: [dbpedia_50k] Simple_Class_08: finished in 32s
+17:55:34 INFO    experiment: [dbpedia_50k] Simple_Class_10: started (22264 individuals, 256 features, 1164 positives)
+17:55:34 INFO    experiment: [dbpedia_50k] Simple_Class_10: label hiding ρ=0.5 -> labelled positives per training fold: [477, 471, 457, 452, 473] (of [931, 931, 931, 931, 932])
+17:55:34 INFO    train_evaluate: [dbpedia_50k] Simple_Class_08 saved -- 8/20 targets done, 2 min elapsed, ~3 min left
+17:55:37 INFO    experiment: [dbpedia_50k] Simple_Class_09 | LogReg_PU fold 5/5 | fit     6.0s | prob F1 0.917 AP 0.969
+17:55:37 INFO    experiment: [dbpedia_50k] Simple_Class_09: finished in 25s
+17:55:37 INFO    experiment: [dbpedia_50k] Hard_Class_01: started (22264 individuals, 256 features, 1197 positives)
+17:55:37 INFO    experiment: [dbpedia_50k] Hard_Class_01: label hiding ρ=0.5 -> labelled positives per training fold: [464, 490, 490, 481, 476] (of [958, 958, 957, 957, 958])
+17:55:37 INFO    train_evaluate: [dbpedia_50k] Simple_Class_09 saved -- 9/20 targets done, 2 min elapsed, ~2 min left
+17:55:39 INFO    experiment: [dbpedia_50k] Simple_Class_10 | LogReg_PU fold 1/5 | fit     4.9s | prob F1 0.763 AP 0.807
+17:55:40 INFO    experiment: [dbpedia_50k] Hard_Class_01 | LogReg_PU fold 1/5 | fit     3.7s | prob F1 0.532 AP 0.524
+17:55:44 INFO    experiment: [dbpedia_50k] Simple_Class_10 | LogReg_PU fold 2/5 | fit     5.1s | prob F1 0.781 AP 0.804
+17:55:44 INFO    experiment: [dbpedia_50k] Hard_Class_01 | LogReg_PU fold 2/5 | fit     3.8s | prob F1 0.536 AP 0.538
+17:55:48 INFO    experiment: [dbpedia_50k] Hard_Class_01 | LogReg_PU fold 3/5 | fit     3.4s | prob F1 0.527 AP 0.501
+17:55:49 INFO    experiment: [dbpedia_50k] Simple_Class_10 | LogReg_PU fold 3/5 | fit     5.6s | prob F1 0.803 AP 0.843
+17:55:52 INFO    experiment: [dbpedia_50k] Hard_Class_01 | LogReg_PU fold 4/5 | fit     4.7s | prob F1 0.553 AP 0.516
+17:55:54 INFO    experiment: [dbpedia_50k] Simple_Class_10 | LogReg_PU fold 4/5 | fit     5.1s | prob F1 0.801 AP 0.823
+17:55:55 INFO    experiment: [dbpedia_50k] Hard_Class_01 | LogReg_PU fold 5/5 | fit     2.9s | prob F1 0.559 AP 0.583
+17:55:55 INFO    experiment: [dbpedia_50k] Hard_Class_01: finished in 19s
+17:55:55 INFO    experiment: [dbpedia_50k] Hard_Class_02: started (22264 individuals, 256 features, 1712 positives)
+17:55:55 INFO    experiment: [dbpedia_50k] Hard_Class_02: label hiding ρ=0.5 -> labelled positives per training fold: [675, 699, 702, 684, 691] (of [1370, 1370, 1369, 1369, 1370])
+17:55:55 INFO    train_evaluate: [dbpedia_50k] Hard_Class_01 saved -- 10/20 targets done, 2 min elapsed, ~2 min left
+17:55:58 INFO    experiment: [dbpedia_50k] Simple_Class_10 | LogReg_PU fold 5/5 | fit     3.4s | prob F1 0.811 AP 0.828
+17:55:58 INFO    experiment: [dbpedia_50k] Simple_Class_10: finished in 24s
+17:55:58 INFO    experiment: [dbpedia_50k] Hard_Class_03: started (22264 individuals, 256 features, 1654 positives)
+17:55:58 INFO    train_evaluate: [dbpedia_50k] Simple_Class_10 saved -- 11/20 targets done, 2 min elapsed, ~2 min left
+17:55:58 INFO    experiment: [dbpedia_50k] Hard_Class_03: label hiding ρ=0.5 -> labelled positives per training fold: [665, 687, 660, 663, 691] (of [1323, 1323, 1323, 1323, 1324])
+17:55:58 INFO    experiment: [dbpedia_50k] Hard_Class_02 | LogReg_PU fold 1/5 | fit     2.9s | prob F1 0.531 AP 0.561
+17:56:01 INFO    experiment: [dbpedia_50k] Hard_Class_03 | LogReg_PU fold 1/5 | fit     2.8s | prob F1 0.585 AP 0.646
+17:56:04 INFO    experiment: [dbpedia_50k] Hard_Class_03 | LogReg_PU fold 2/5 | fit     2.8s | prob F1 0.662 AP 0.705
+17:56:04 INFO    experiment: [dbpedia_50k] Hard_Class_02 | LogReg_PU fold 2/5 | fit     5.5s | prob F1 0.613 AP 0.630
+17:56:06 INFO    experiment: [dbpedia_50k] Hard_Class_03 | LogReg_PU fold 3/5 | fit     2.7s | prob F1 0.652 AP 0.696
+17:56:08 INFO    experiment: [dbpedia_50k] Hard_Class_02 | LogReg_PU fold 3/5 | fit     4.1s | prob F1 0.585 AP 0.634
+17:56:09 INFO    experiment: [dbpedia_50k] Hard_Class_03 | LogReg_PU fold 4/5 | fit     3.1s | prob F1 0.642 AP 0.685
+17:56:13 INFO    experiment: [dbpedia_50k] Hard_Class_03 | LogReg_PU fold 5/5 | fit     3.2s | prob F1 0.645 AP 0.703
+17:56:13 INFO    experiment: [dbpedia_50k] Hard_Class_03: finished in 15s
+17:56:13 INFO    experiment: [dbpedia_50k] Hard_Class_04: started (22264 individuals, 256 features, 1268 positives)
+17:56:13 INFO    train_evaluate: [dbpedia_50k] Hard_Class_03 saved -- 12/20 targets done, 2 min elapsed, ~2 min left
+17:56:13 INFO    experiment: [dbpedia_50k] Hard_Class_04: label hiding ρ=0.5 -> labelled positives per training fold: [510, 493, 503, 490, 526] (of [1015, 1014, 1014, 1014, 1015])
+17:56:15 INFO    experiment: [dbpedia_50k] Hard_Class_02 | LogReg_PU fold 4/5 | fit     6.8s | prob F1 0.557 AP 0.595
+17:56:17 INFO    experiment: [dbpedia_50k] Hard_Class_04 | LogReg_PU fold 1/5 | fit     4.1s | prob F1 0.722 AP 0.749
+17:56:21 INFO    experiment: [dbpedia_50k] Hard_Class_04 | LogReg_PU fold 2/5 | fit     4.0s | prob F1 0.733 AP 0.793
+17:56:21 INFO    experiment: [dbpedia_50k] Hard_Class_02 | LogReg_PU fold 5/5 | fit     6.4s | prob F1 0.605 AP 0.648
+17:56:21 INFO    experiment: [dbpedia_50k] Hard_Class_02: finished in 26s
+17:56:21 INFO    experiment: [dbpedia_50k] Hard_Class_05: started (22264 individuals, 256 features, 1296 positives)
+17:56:21 INFO    experiment: [dbpedia_50k] Hard_Class_05: label hiding ρ=0.5 -> labelled positives per training fold: [559, 522, 502, 522, 543] (of [1037, 1037, 1037, 1036, 1037])
+17:56:21 INFO    train_evaluate: [dbpedia_50k] Hard_Class_02 saved -- 13/20 targets done, 3 min elapsed, ~1 min left
+17:56:25 INFO    experiment: [dbpedia_50k] Hard_Class_05 | LogReg_PU fold 1/5 | fit     3.5s | prob F1 0.800 AP 0.830
+17:56:25 INFO    experiment: [dbpedia_50k] Hard_Class_04 | LogReg_PU fold 3/5 | fit     4.2s | prob F1 0.714 AP 0.769
+17:56:28 INFO    experiment: [dbpedia_50k] Hard_Class_05 | LogReg_PU fold 2/5 | fit     3.6s | prob F1 0.805 AP 0.816
+17:56:29 INFO    experiment: [dbpedia_50k] Hard_Class_04 | LogReg_PU fold 4/5 | fit     4.1s | prob F1 0.748 AP 0.778
+17:56:31 INFO    experiment: [dbpedia_50k] Hard_Class_05 | LogReg_PU fold 3/5 | fit     3.1s | prob F1 0.805 AP 0.835
+17:56:35 INFO    experiment: [dbpedia_50k] Hard_Class_05 | LogReg_PU fold 4/5 | fit     4.1s | prob F1 0.805 AP 0.807
+17:56:38 INFO    experiment: [dbpedia_50k] Hard_Class_04 | LogReg_PU fold 5/5 | fit     8.5s | prob F1 0.723 AP 0.718
+17:56:38 INFO    experiment: [dbpedia_50k] Hard_Class_04: finished in 25s
+17:56:38 INFO    experiment: [dbpedia_50k] Hard_Class_06: started (22264 individuals, 256 features, 1183 positives)
+17:56:38 INFO    train_evaluate: [dbpedia_50k] Hard_Class_04 saved -- 14/20 targets done, 3 min elapsed, ~1 min left
+17:56:38 INFO    experiment: [dbpedia_50k] Hard_Class_06: label hiding ρ=0.5 -> labelled positives per training fold: [481, 468, 466, 473, 462] (of [947, 946, 946, 946, 947])
+17:56:39 INFO    experiment: [dbpedia_50k] Hard_Class_05 | LogReg_PU fold 5/5 | fit     3.5s | prob F1 0.769 AP 0.806
+17:56:39 INFO    experiment: [dbpedia_50k] Hard_Class_05: finished in 18s
+17:56:39 INFO    train_evaluate: [dbpedia_50k] Hard_Class_05 saved -- 15/20 targets done, 3 min elapsed, ~1 min left
+17:56:39 INFO    experiment: [dbpedia_50k] Hard_Class_07: started (22264 individuals, 256 features, 1268 positives)
+17:56:39 INFO    experiment: [dbpedia_50k] Hard_Class_07: label hiding ρ=0.5 -> labelled positives per training fold: [469, 516, 491, 482, 522] (of [1015, 1014, 1014, 1014, 1015])
+17:56:41 INFO    experiment: [dbpedia_50k] Hard_Class_06 | LogReg_PU fold 1/5 | fit     3.4s | prob F1 0.695 AP 0.756
+17:56:42 INFO    experiment: [dbpedia_50k] Hard_Class_07 | LogReg_PU fold 1/5 | fit     2.6s | prob F1 0.765 AP 0.777
+17:56:45 INFO    experiment: [dbpedia_50k] Hard_Class_07 | LogReg_PU fold 2/5 | fit     3.2s | prob F1 0.814 AP 0.848
+17:56:48 INFO    experiment: [dbpedia_50k] Hard_Class_07 | LogReg_PU fold 3/5 | fit     3.2s | prob F1 0.774 AP 0.777
+17:56:51 INFO    experiment: [dbpedia_50k] Hard_Class_07 | LogReg_PU fold 4/5 | fit     2.6s | prob F1 0.803 AP 0.840
+17:56:52 INFO    experiment: [dbpedia_50k] Hard_Class_06 | LogReg_PU fold 2/5 | fit    11.1s | prob F1 0.685 AP 0.764
+17:56:54 INFO    experiment: [dbpedia_50k] Hard_Class_07 | LogReg_PU fold 5/5 | fit     2.7s | prob F1 0.761 AP 0.800
+17:56:54 INFO    experiment: [dbpedia_50k] Hard_Class_07: finished in 15s
+17:56:54 INFO    experiment: [dbpedia_50k] Hard_Class_08: started (22264 individuals, 256 features, 1283 positives)
+17:56:54 INFO    train_evaluate: [dbpedia_50k] Hard_Class_07 saved -- 16/20 targets done, 3 min elapsed, ~1 min left
+17:56:54 INFO    experiment: [dbpedia_50k] Hard_Class_08: label hiding ρ=0.5 -> labelled positives per training fold: [476, 506, 503, 515, 527] (of [1027, 1026, 1026, 1026, 1027])
+17:56:56 INFO    experiment: [dbpedia_50k] Hard_Class_08 | LogReg_PU fold 1/5 | fit     2.8s | prob F1 0.674 AP 0.709
+17:56:59 INFO    experiment: [dbpedia_50k] Hard_Class_08 | LogReg_PU fold 2/5 | fit     2.9s | prob F1 0.687 AP 0.737
+17:57:03 INFO    experiment: [dbpedia_50k] Hard_Class_08 | LogReg_PU fold 3/5 | fit     3.8s | prob F1 0.688 AP 0.753
+17:57:03 INFO    experiment: [dbpedia_50k] Hard_Class_06 | LogReg_PU fold 3/5 | fit    11.1s | prob F1 0.625 AP 0.735
+17:57:07 INFO    experiment: [dbpedia_50k] Hard_Class_06 | LogReg_PU fold 4/5 | fit     3.7s | prob F1 0.681 AP 0.777
+17:57:10 INFO    experiment: [dbpedia_50k] Hard_Class_08 | LogReg_PU fold 4/5 | fit     7.3s | prob F1 0.662 AP 0.692
+17:57:11 INFO    experiment: [dbpedia_50k] Hard_Class_06 | LogReg_PU fold 5/5 | fit     4.1s | prob F1 0.709 AP 0.755
+17:57:11 INFO    experiment: [dbpedia_50k] Hard_Class_06: finished in 33s
+17:57:11 INFO    experiment: [dbpedia_50k] Hard_Class_09: started (22264 individuals, 256 features, 1633 positives)
+17:57:11 INFO    experiment: [dbpedia_50k] Hard_Class_09: label hiding ρ=0.5 -> labelled positives per training fold: [668, 678, 677, 659, 657] (of [1307, 1306, 1306, 1306, 1307])
+17:57:11 INFO    train_evaluate: [dbpedia_50k] Hard_Class_06 saved -- 17/20 targets done, 3 min elapsed, ~1 min left
+17:57:14 INFO    experiment: [dbpedia_50k] Hard_Class_08 | LogReg_PU fold 5/5 | fit     3.4s | prob F1 0.678 AP 0.723
+17:57:14 INFO    experiment: [dbpedia_50k] Hard_Class_08: finished in 20s
+17:57:14 INFO    experiment: [dbpedia_50k] Hard_Class_10: started (22264 individuals, 256 features, 1223 positives)
+17:57:14 INFO    experiment: [dbpedia_50k] Hard_Class_10: label hiding ρ=0.5 -> labelled positives per training fold: [499, 511, 498, 506, 493] (of [979, 978, 978, 978, 979])
+17:57:14 INFO    train_evaluate: [dbpedia_50k] Hard_Class_08 saved -- 18/20 targets done, 4 min elapsed, ~0 min left
+17:57:14 INFO    experiment: [dbpedia_50k] Hard_Class_09 | LogReg_PU fold 1/5 | fit     3.0s | prob F1 0.652 AP 0.741
+17:57:17 INFO    experiment: [dbpedia_50k] Hard_Class_09 | LogReg_PU fold 2/5 | fit     2.9s | prob F1 0.652 AP 0.731
+17:57:18 INFO    experiment: [dbpedia_50k] Hard_Class_10 | LogReg_PU fold 1/5 | fit     4.1s | prob F1 0.521 AP 0.521
+17:57:21 INFO    experiment: [dbpedia_50k] Hard_Class_09 | LogReg_PU fold 3/5 | fit     3.4s | prob F1 0.649 AP 0.730
+17:57:22 INFO    experiment: [dbpedia_50k] Hard_Class_10 | LogReg_PU fold 2/5 | fit     4.1s | prob F1 0.542 AP 0.507
+17:57:24 INFO    experiment: [dbpedia_50k] Hard_Class_09 | LogReg_PU fold 4/5 | fit     3.9s | prob F1 0.639 AP 0.749
+17:57:26 INFO    experiment: [dbpedia_50k] Hard_Class_10 | LogReg_PU fold 3/5 | fit     3.9s | prob F1 0.592 AP 0.550
+17:57:28 INFO    experiment: [dbpedia_50k] Hard_Class_09 | LogReg_PU fold 5/5 | fit     3.8s | prob F1 0.628 AP 0.695
+17:57:28 INFO    experiment: [dbpedia_50k] Hard_Class_09: finished in 17s
+17:57:28 INFO    train_evaluate: [dbpedia_50k] Hard_Class_09 saved -- 19/20 targets done, 4 min elapsed, ~0 min left
+17:57:30 INFO    experiment: [dbpedia_50k] Hard_Class_10 | LogReg_PU fold 4/5 | fit     4.0s | prob F1 0.533 AP 0.492
+17:57:35 INFO    experiment: [dbpedia_50k] Hard_Class_10 | LogReg_PU fold 5/5 | fit     4.8s | prob F1 0.550 AP 0.508
+17:57:35 INFO    experiment: [dbpedia_50k] Hard_Class_10: finished in 21s
+17:57:35 INFO    train_evaluate: [dbpedia_50k] Hard_Class_10 saved -- 20/20 targets done, 4 min elapsed, ~0 min left
+17:57:35 INFO    train_evaluate: [dbpedia_50k] results in /Users/navis/Sviluppo/spmjournal/sphm4kg/out/dbpedia_50k/pu_mr05_lab05
